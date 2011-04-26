@@ -117,6 +117,96 @@ sub post_save_entry {
 
 h3. 解説
 
+<pre>
+package MyPlugin17::Callbacks;
+use strict;
+</pre>
+
+* パッケージ宣言と @use strict;@
+
+<pre>
+use constant YAHOO_API_URI => 'http://jlp.yahooapis.jp/KeyphraseService/V1/extract';
+use constant TAG_SCORE => 50;
+</pre>
+
+* YAHOO_API_URI : キーフレーズ抽出 API のエンドポイントのURIの定数宣言
+* TAG_SCORE : タグとして追加するスコアの下限の定数宣言
+
+<pre>
+sub post_save_entry {
+    my ($cb, $app, $obj, $org_obj) = @_;
+    my $plugin = MT->component('MyPlugin17');
+</pre>
+
+* ハンドラ関数の関数宣言
+* 引数（コールバック、アプリケーション情報、保存オブジェクト、保存前オブジェクト）
+* プラグインオブジェクトの取得（プラグイン：MyPlugin17）
+
+<pre>
+    my $api_id = $plugin->get_config_value('yahoo_japan_api_id', 'system');
+    return 1 unless $api_id;
+</pre>
+
+* プラグイン設定から @yahoo_japan_api_id@ を @$api_id@ として取得
+* @yahoo_japan_api_id@ が設定されていない場合、処理を抜ける
+
+<pre>
+    require LWP::UserAgent;
+    require HTTP::Request::Common;
+
+    my $text = $obj->title . ' ' . $obj->text . ' ' . $obj->text_more;
+    my %data = ( 'appid' => $api_id,
+                 'sentence' => $text,
+               );
+    my $req = HTTP::Request::Common::POST(YAHOO_API_URI, [%data]);
+    my $ua = LWP::UserAgent->new;
+    my $res = $ua->request($req);
+</pre>
+
+* @LWP::UserAgent@ と @HTTP::Request::Common@ の利用宣言
+* 「タイトル」「本文」「続き」を結合し、 @$text@ に代入
+* @%data@ に @$api_id@ と @$text@ を設定
+* POSTリクエストを @HTTP::Request::Common::POST@ で作成し、 @$req@ に代入
+* @LWP::UserAgent@ オブジェクトを @$ua@ として作成
+* リクエストを行い、結果を @$res@ に代入
+
+<pre>
+    require XML::Simple;
+    my $results = XML::Simple::XMLin($res->content)->{'Result'};
+</pre>
+
+* @XML::Simple@ の利用宣言
+* リクエスト結果のコンテント（ @$res->content@ ）を @XML::Simple::XMLin()@ でパースし、 @Result@ 要素を取得
+** @$results@ に設定されるのは @Score@ と @Keyphrase@ を要素に持つハッシュの配列のリファレンス
+
+<pre>
+    my @tags = ();
+    foreach my $i (0..$#$results) {
+        my $result = $results->[$i];
+        my $score = $result->{'Score'};
+        my $keyphrase = $result->{'Keyphrase'};
+        push(@tags, $keyphrase) if $score >= TAG_SCORE;
+    }
+    return 1 unless @tags;
+</pre>
+
+* @@tags@ を追加するタグを設定する配列として準備
+* @foreach@ 文で @$results@ をループ処理
+* 処理対象の @$result@ を取得
+* @$score@ と @$keyphrase@ を @$result@ から取得
+* @$score@ が @TAG_SCORE (50)@ 以上であれば @@tags@ に @$keyphrase@ をpush
+* @@tags@ が空だったら処理を抜ける
+
+<pre>
+    $obj->add_tags(@tags);
+    $obj->save
+        or die $obj->errstr;
+</pre>
+
+* ブログ記事オブジェクト（ @$obj@ ）の @add_tags@ 関数に @@tags@ を渡す
+** @add_tags@ 関数は渡されたタグの配列のうち、ブログ記事に設定されていないタグを設定
+* タグを改変したブログ記事オブジェクトを保存
+
 h1. +ファイルの配置+
 
 <pre>
