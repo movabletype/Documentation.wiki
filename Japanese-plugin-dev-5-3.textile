@@ -37,7 +37,85 @@ Yahoo! Japan デベロッパーネットワークのページには多くの Web
 
 h2. config.yaml
 
+<pre>
+id: MyPlugin17
+key: MyPlugin17
+name: <__trans phrase="Sample Plugin API">
+version: 1.0
+description: <__trans phrase="_PLUGIN_DESCRIPTION">
+author_name: <__trans phrase="_PLUGIN_AUTHOR">
+author_link: http://www.example.com/about/
+doc_link: http://www.example.com/docs/
+l10n_class: MyPlugin17::L10N
+
+system_config_template: yahoo_japan_api_id_setting.tmpl
+settings:
+    yahoo_japan_api_id:
+        default:
+        scope: system
+
+callbacks:
+    MT::App::CMS::cms_post_save.entry: $MyPlugin17::MyPlugin17::Callbacks::post_save_entry
+</pre>
+
+h3. 解説
+
+* プラグイン設定（システム）のテンプレートは @yahoo_japan_api_id_setting.tmpl@
+* プラグイン設定 @settings@
+** 設定名： @yahoo_japan_api_id@
+*** デフォルト値：（空）
+*** 表示：システム
+* コールバックのフックポイントは @MT::App::CMS::cms_post_save.entry@ ブログ記事の保存後
+** ハンドラは @$MyPlugin17::MyPlugin17::Callbacks::post_save_entry@
+
 h2. Callbacks.pm
+
+<pre>
+package MyPlugin17::Callbacks;
+use strict;
+
+use constant YAHOO_API_URI => 'http://jlp.yahooapis.jp/KeyphraseService/V1/extract';
+use constant TAG_SCORE => 50;
+
+sub post_save_entry {
+    my ($cb, $app, $obj, $org_obj) = @_;
+    my $plugin = MT->component('MyPlugin17');
+
+    my $api_id = $plugin->get_config_value('yahoo_japan_api_id', 'system');
+    return 1 unless $api_id;
+
+    require LWP::UserAgent;
+    require HTTP::Request::Common;
+
+    my $text = $obj->title . ' ' . $obj->text . ' ' . $obj->text_more;
+    my %data = ( 'appid' => $api_id,
+                 'sentence' => $text,
+               );
+    my $req = HTTP::Request::Common::POST(YAHOO_API_URI, [%data]);
+    my $ua = LWP::UserAgent->new;
+    my $res = $ua->request($req);
+
+    require XML::Simple;
+    my $results = XML::Simple::XMLin($res->content)->{'Result'};
+
+    my @tags = ();
+    foreach my $i (0..$#$results) {
+        my $result = $results->[$i];
+        my $score = $result->{'Score'};
+        my $keyphrase = $result->{'Keyphrase'};
+        push(@tags, $keyphrase) if $score >= TAG_SCORE;
+    }
+    return 1 unless @tags;
+
+    $obj->add_tags(@tags);
+    $obj->save
+        or die $obj->errstr;
+}
+
+1;
+</pre>
+
+h3. 解説
 
 h1. +ファイルの配置+
 
