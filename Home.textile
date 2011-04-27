@@ -9,8 +9,7 @@ h3. English
 * [[http://forums.movabletype.org/ Movable Type Community Forums]]
 
 h3. Japanese
-*[]
-*[http://communities.movabletype.jp/ MTQ - a Japanese MT user's community]
+*[[http://communities.movabletype.jp/ MTQ - a Japanese MT user's community]]
 
 h2. Releases
 
