@@ -4,9 +4,9 @@ We are currently migrating the existing wiki from [[wiki.movabletype.org|http://
 h2. Documents and Communities
 
 h3. English
-* [http://www.movabletype.org/opensource/mailing-lists.html Movable Type Mailing LIsts]
-* '''[http://www.movabletype.com/support/ Official Movable Type Support]''' - [https://secure.sixapart.com/t/account Support Account Login]
-* [http://forums.movabletype.org/ Movable Type Community Forums]
+* [[http://www.movabletype.org/opensource/mailing-lists.html Movable Type Mailing LIsts]]
+* '''[[http://www.movabletype.com/support/ Official Movable Type Support]]''' - [https://secure.sixapart.com/t/account Support Account Login]]
+* [[http://forums.movabletype.org/ Movable Type Community Forums]]
 
 h3. Japanese
 *[]
