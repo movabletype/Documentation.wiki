@@ -1,11 +1,11 @@
-== Top Level Categories, Subcategories, and Sub-Category-Monthly Archives ==
+h2. Top Level Categories, Subcategories, and Sub-Category-Monthly Archives ==
 
 * Option 1 below used on the Archive Index template of the MTCS Forums template set, Option 2 was previous solution.
 * Assumes there are no entries in the top-level categories, only second-level categories.
 
-=== Option 1 ===
+h3. Option 1
 
-==== Pseudo Code ====
+h4. Pseudo Code
 
 For each top level category, output:
 * Category Label
@@ -13,7 +13,7 @@ For each top level category, output:
 ** Category Label linked to the Category Archive.
 ** list and link to each Category-Monthly archive, and display category archive counts.
 
-==== Code ====
+h4. Code
 
 <pre>
 <mt:TopLevelCategories>
@@ -39,17 +39,17 @@ For each top level category, output:
 </mt:TopLevelCategories>
 </pre></code>
 
-=== Option 2 ===
+h4. Option 2
 
-==== Pseudo Code ====
+h4. Pseudo Code
 
 For each Category containing entries:
 * Parent Category Label and archive title (in this case, Category Label)
 * List and link to Category-Monthly archives, and display category archive counts.
 
-==== Code ====
+h4. Code
 
-<code><pre>
+<pre>
 <mt:ArchiveList archive_type="Category">
 <div class="archive">
     <h2 class="archive-header"><mt:ParentCategory><$mt:CategoryLabel$>: </mt:ParentCategory><$mt:ArchiveTitle$></h2>
@@ -67,6 +67,3 @@ For each Category containing entries:
 </div>
 </mt:ArchiveList>
 </pre>
-
-[[Category: Template Tag Recipes]]
-
