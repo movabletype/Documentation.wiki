@@ -2,7 +2,6 @@ Phil: Su, I took the liberty of adding support for Page Archives and correcting 
 
 Su: My last working version(0.7) below. Will be checking shortly that it doesn't generate any errors via Google's webmaster tools(once it crawls the output again).
 
-<code>
     <?xml version="1.0" encoding="UTF-8"?>
     <MTIgnore>
     Canonical sitemap.xml template v0.8
@@ -161,4 +160,3 @@ Su: My last working version(0.7) below. Will be checking shortly that it doesn't
         </MTIfArchiveTypeEnabled>
         <MTIgnore>### END PAGE ARCHIVES ###</MTIgnore>
     </urlset>
-</code>
