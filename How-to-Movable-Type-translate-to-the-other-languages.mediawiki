@@ -1,8 +1,8 @@
 All the phrases MT4 is using and needs translation can be found in MT_DIR/lib/MT/L10N/LANG.pm. You can start by picking up a file from fr, nl, de, es or ja.pm, and replace all the right hand side phrases which are translated into your language. We are not using translation specific tool to do this, so you only need a good editor to start. 
 
 There are bracketed parameter placeholders here and there. They are replaced with certain values at runtime. I believe you can assume how they will be replaced many of those parameters by guessing from the phrases, but if you can't, you can find the phrase in the file which is commented out in the translation files. So for example, you see this:
- 
-<code><nowiki>  'By [_1] on [_2]' => '[_2] [_1]',</nowiki></code >
+
+<pre><nowiki>  'By [_1] on [_2]' => '[_2] [_1]',</nowiki></pre>
 
 In the translation file, you can find in which file the phrase is: 
 
