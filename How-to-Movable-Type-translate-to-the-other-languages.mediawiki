@@ -6,23 +6,23 @@ There are bracketed parameter placeholders here and there. They are replaced wit
 
 In the translation file, you can find in which file the phrase is: 
 
-<code>   ## default_templates/entry_metadata.mtml<br>
+<pre>   ## default_templates/entry_metadata.mtml<br>
 <nowiki>  'By [_1] on [_2]' => '[_2] [_1]',
-</nowiki></code>
+</nowiki></pre>
 
 
 When you look at the file, you find this: 
 
-<code><nowiki>  <__trans phrase="By [_1] on [_2]" params="<$MTEntryAuthorLink show_email="0"$>%%<$MTEntryDate format="%x %X"$>">
-</nowiki></code>
+<pre><nowiki>  <__trans phrase="By [_1] on [_2]" params="<$MTEntryAuthorLink show_email="0"$>%%<$MTEntryDate format="%x %X"$>">
+</nowiki></pre>
 
 That means that [_1] will be replaced by author name (anchored to author's profile), and [_2] will be replaced by the date entry was authored on. 
 
 There are a few phrase which starts with an underscore and all capital letters. You can find what phrase is that in MT_DIR/lib/MT/L10N/en_us.pm. For example, translation files have this: 
 
-<code>  '_NOTIFY_REQUIRE_CONFIRMATION' => 'translated phrase here',</code>
+<pre><nowiki>  '_NOTIFY_REQUIRE_CONFIRMATION' => 'translated phrase here',</nowiki></pre>
 You can find this in en_us.pm: 
-<code>   '_NOTIFY_REQUIRE_CONFIRMATION' => 'An email has been sent to [_1]. To complete your subscription,
-please follow the link contained in that email. This will verify that the address you provided is correct and belongs to you.', </code>
+<pre><nowiki>   '_NOTIFY_REQUIRE_CONFIRMATION' => 'An email has been sent to [_1]. To complete your subscription,
+please follow the link contained in that email. This will verify that the address you provided is correct and belongs to you.', </nowiki></pre>
 
 This is the English phrase to show up when you are using English language in MT.
