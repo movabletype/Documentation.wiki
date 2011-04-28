@@ -29,7 +29,7 @@ There are two ways to do this.
 #	Set up a custom field called '''noticeexpirydate''' and set its format to date only.
 #	Use the following code
 
-<pre><code><nowiki>
+<code><pre><nowiki>
 	<mt:entries category="Notices" lastn="1">
 	<mt:setvarblock name="todaydate"><mt:date format="%Y%m%d" strip_linefeeds="1"$></mt:setvarblock>
 	<mt:setvarblock name="noticeexpdate"><mt:noticeexpirydate format="%Y%m%d" strip_linefeeds="1"$></mt:setvarblock>
@@ -37,7 +37,7 @@ There are two ways to do this.
 		<!-- do something -->
 	</mt:if>
 	</mt:entries>
-</nowiki></code></pre>
+</nowiki></pre></code>
 
 ==== Explanation ====
 
