@@ -1,5 +1,5 @@
 Welcome to the Documentation wiki !
-We are currently migrating the existing wiki from [[wiki.movabletype.org|http://wiki.movabletype.org/]] and [[FogBugz|http://bugs.movabletype.org/default.asp?W5]]to here.
+We are currently migrating the existing wiki from [[wiki.movabletype.org|Main-Page]] and [[FogBugz|http://bugs.movabletype.org/default.asp?W5]]to here.
 
 h2. Releases
 
