@@ -29,6 +29,3 @@ This is in use on mt.org for the [http://www.movabletype.org/documentation/chang
     </entry>
     </MTPages>
     </feed>
-
-[[Category: Template Tag Recipes]]
-
