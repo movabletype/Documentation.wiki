@@ -1,6 +1,6 @@
 ==Disclaimer==
 In case someone happens to stumble across this...<br />
-This is a collection of preliminary notes on how to get the [http://code.sixapart.com/trac/mtplugins/browser/trunk/PostOffice PostOffice] plugin working, and what it does. It is '''not''' intended to be final end-user documentation yet, or possibly ever in this form.
+This is a collection of preliminary notes on how to get the [https://github.com/movabletype/mt-plugin-post-office PostOffice] plugin working, and what it does. It is '''not''' intended to be final end-user documentation yet, or possibly ever in this form.
 
 <!-- ahem -->
 
