@@ -1,6 +1,6 @@
 Actually, this can be used to apply text filters to anything. In my Entry Summary and Entry Detail templates, I originally had this:
 
- &lt;h1><a href="<$MTEntryPermalink$>"><mt:entrytitle></a></h1>
+ <h1><a href="<$MTEntryPermalink$>"><mt:entrytitle></a></h1>
 
 Which works fine, but what I really wanted was to apply Smartypants to get proper punctuation. So I came up with this:
 
