@@ -4,7 +4,6 @@ h2. Movable Type 5.1
 
 h2. Miscellaneous Tips
 
-* [[Template Recipe]]
+* [[Template Tag Recipes|Template-Tag-Recipes]]
 * [[Developers Recipe]]
-* [[ ]]
 
