@@ -1,5 +1,6 @@
 This is in use on mt.org for the [http://www.movabletype.org/documentation/changes.xml Documentation Change Log Atom Feed]. This could easily be adopted to produce HTML as well.
 
+<pre>
     <$MTHTTPContentType type="application/atom+xml"$><?xml version="1.0" encoding="<$MTPublishCharset$>"?>
     <feed xmlns="http://www.w3.org/2005/Atom">
     <title><$MTBlogName remove_html="1" encode_xml="1"$></title>
@@ -29,3 +30,4 @@ This is in use on mt.org for the [http://www.movabletype.org/documentation/chang
     </entry>
     </MTPages>
     </feed>
+</pre>
