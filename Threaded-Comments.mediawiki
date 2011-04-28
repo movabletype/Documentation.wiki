@@ -1,5 +1,3 @@
-[[Category: Template Tag Recipes]]
-
 This page contains examples of Comment Threading in Movable Type and is complimentary to this the Comment Threading documentation:
 
 http://www.movabletype.org/documentation/mt42/threading.html
