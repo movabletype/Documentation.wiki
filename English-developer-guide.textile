@@ -5,6 +5,7 @@ h2. Movable Type 5.1
 h2. Translation and Localization
 * [[Steps for the creation of a translation file]]
 * [[How to Movable Type translate to the other languages]]
+*[[Translation Resources(migrated from old wiki)|Translation-and-Localization]]
 
 h2. Miscellaneous Tips
 
