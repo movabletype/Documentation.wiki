@@ -31,9 +31,4 @@ Movable Type is available in many languages.
 == Translating Movable Type ==
 
 * [[Steps for the creation of a translation file]]
-
 * [[How to Movable Type translate to the other languages]]
-
-* [http://www.designerevaluation.com/logo-design/ logo design]
-* [http://www.designerevaluation.com/ website design]
-
