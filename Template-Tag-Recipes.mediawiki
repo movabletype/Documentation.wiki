@@ -5,6 +5,7 @@ Effectively using Movable Type's template tag system can be both easy and daunti
 Absolutely essential references:
 
  [http://movabletype.org/documentation/appendices/tags/ Movable Type Template Tag Reference]
+
  [http://movabletype.org/documentation/appendices/modifiers/ Template Tag Modifiers]
 
 
