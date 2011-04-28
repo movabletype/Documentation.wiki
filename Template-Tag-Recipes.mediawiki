@@ -6,7 +6,7 @@ Absolutely essential references:
 
 [[Movable Type Template Tag Reference|http://movabletype.org/documentation/appendices/tags/]]
 
-[[http://movabletype.org/documentation/appendices/modifiers/ Template Tag Modifiers]]
+[[Template Tag Modifiers|http://movabletype.org/documentation/appendices/modifiers/]]
 
 
 * A
