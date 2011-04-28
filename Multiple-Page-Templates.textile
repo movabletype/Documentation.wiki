@@ -25,7 +25,7 @@
 
 Here's another example from Lanre Pedro based upon the folder names he created:
 
-<code><pre>
+<pre>
 <mt:setvarblock name="PageFolder"><mt:PageFolder><$mt:FolderLabel$></mt:PageFolder></mt:setvarblock>
 <mt:ifFolder name="about">
 <$mt:include module="About Page"$>
@@ -38,5 +38,5 @@ Here's another example from Lanre Pedro based upon the folder names he created:
 <mt:else>
 <$mt:include module="Default Page"$>
 </mt:ifFolder>
-</pre></code>
+</pre>
 
