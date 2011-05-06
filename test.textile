@@ -1,0 +1,58 @@
+Current development
+
+    * Movable Type 5.1 : Iliad 
+
+
+Bug Report and Feedback
+How to
+
+    * How to report your issue and feedback in FogBugz ( in Japanese | 日本語  )
+
+Requests by category
+
+Feature request cases those are assigned to "A Future Release", and "The Next Release". These cases will be triaged by the development team at the requirement phase of each release.
+
+    * Patches to be reviewed 
+    * Entry, Page
+    * Category, Folder
+    * Editor WYSIWYG
+    * Comment, Trackback 
+    * Theme, Templates, Styles 
+    * Asset
+    * Website, Blog
+    * User
+    * Search
+    * Import/Export, Backup/Restore, Clone 
+    * Rebuild, Publishing 
+    * Dynamic Publishing
+    * Revision History
+    * Email 
+    * L10n, wording
+    * Custom Fields 
+    * Community Solution
+    * UI, Dashboard, Usability
+    * Core, API
+    * Plugin 
+    * Database 
+    * Installation
+    * FastCGI
+    * Mobile 
+    * Other 
+
+Movable Type Internationalization Project
+
+    * Movable Type 5 Designer's Guide
+    * Internationalize Plugins  
+
+Released
+
+ 
+
+    * Movable Type 5.03 : H2
+
+
+ 
+Other Discussion
+
+    * Movable Type wiki migration 
+    * Memory Usage of Movable Type 
