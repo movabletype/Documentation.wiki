@@ -19,6 +19,3 @@ Enables user icon pictures from the Gravatar service.
     <mt:Else>
         <img src="<$MTGravatar rating="g" default="static-URL/images/default-userpic-36.jpg" size="32"$>" alt="<mt:CommentAuthor />" width="32" height="32" class="avatar" />
     </mt:IfNonEmpty>
-
-[[Category: Template Tag Recipes]]
-

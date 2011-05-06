@@ -1,5 +1,3 @@
-[[Category: Template Tag Recipes]]
-
 <pre>
 <mt:IfArchiveTypeEnabled archive_type="Category">
 <div class="widget-archive widget-archive-category widget">

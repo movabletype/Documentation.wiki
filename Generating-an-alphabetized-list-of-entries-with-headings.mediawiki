@@ -21,7 +21,7 @@ This is the code used on movabletype.org to generate the list of template tags i
 </ul>
 
 </pre>
-[[Category: Template Tag Recipes]]
+
 
 
 == Small mod ==
@@ -36,23 +36,22 @@ The code above will generate a list in '''reverse''' order (Z at the top, A at t
 The following generates a list of pages. I have removed the "new to MT4" and other embellishments. This list is folder-independent (it will list ALL pages in ALL folders):
 
 <pre>
-&lt;mt:setvar name="current_letter" value="" /&gt;
-&lt;MTPages sort_by="title" sort_order="ascend"&gt;
-&lt;mt:setvarblock name="first_letter"&gt;&lt;mt:PageTitle regex_replace="/(?&lt;=^.).*$/",""&gt;&lt;/mt:setvarblock&gt;
-&lt;mt:if name="current_letter" ne="$first_letter"&gt;
-&lt;mt:if name="current_letter" ne=""&gt;&lt;/ul&gt;&lt;/mt:if&gt;
-&lt;h3 id="&lt;mt:getvar name="first_letter"&gt;" 
-  style="border-bottom: 1px solid black; margin: 0 0 5px 0;"&gt;
-    &lt;mt:getvar name="first_letter"&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;mt:setvarblock name="current_letter"&gt;&lt;mt:getvar name="first_letter" /&gt;&lt;/mt:setvarblock&gt;
-&lt;/mt:if&gt;
-&lt;li&gt;&lt;a href="&lt;$MTPagePermalink$&gt;"&gt;&lt;$MTPageTitle$&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;/MTPages&gt;
-&lt;/ul&gt;
+<mt:setvar name="current_letter" value="" />
+<MTPages sort_by="title" sort_order="ascend">
+<mt:setvarblock name="first_letter"><mt:PageTitle regex_replace="/(?<=^.).*$/",""></mt:setvarblock>
+<mt:if name="current_letter" ne="$first_letter">
+<mt:if name="current_letter" ne=""></ul></mt:if>
+<h3 id="<mt:getvar name="first_letter">" 
+  style="border-bottom: 1px solid black; margin: 0 0 5px 0;">
+    <mt:getvar name="first_letter"></h3>
+<ul>
+<mt:setvarblock name="current_letter"><mt:getvar name="first_letter" /></mt:setvarblock>
+</mt:if>
+<li><a href="<$MTPagePermalink$>"><$MTPageTitle$></a></li>
+</MTPages>
+</ul>
 </pre>
 
 --[[User:Gspatel|Gautam Patel]] 21:26, 15 December 2007 (PST)
 
-[[Category: Template Tag Recipes]]
 

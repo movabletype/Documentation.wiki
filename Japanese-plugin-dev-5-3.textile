@@ -4,7 +4,7 @@ h1. +はじめに+
 
 これまでMT内部での機能拡張、外観変更などを題材にしてきました。
 
-今回は外部のWeb APIを使ってMTを拡張する方法を解説します。
+今回は外部Web APIを使ってMTを拡張する方法を解説します。
 
 h1. +外部Web APIとは？+
 
@@ -18,7 +18,7 @@ h1. +外部Web APIと連携するプラグインの開発+
 
 h2. 仕様
 
-* プラグイン設定からYahoo! Japan アプリケーションID（api_id）を設定できる。
+* プラグイン設定からYahoo! Japan アプリケーションID（api_id）を設定できる
 * エントリーの保存時にコールバックをフック（POST SAVE）
 ** api_idが設定されていない場合、なにもせず処理を抜ける
 ** 「タイトル」、「本文」、「続き」をまとめ、api_idと一緒にYahoo! Japan キーフレーズ抽出 API にアクセスする
@@ -147,7 +147,7 @@ sub post_save_entry {
     return 1 unless $api_id;
 </pre>
 
-* プラグイン設定から @yahoo_japan_api_id@ を @$api_id@ として取得
+* システムプラグイン設定から @yahoo_japan_api_id@ を @$api_id@ として取得
 * @yahoo_japan_api_id@ が設定されていない場合、処理を抜ける
 
 <pre>

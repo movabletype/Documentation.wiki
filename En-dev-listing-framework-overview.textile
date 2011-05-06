@@ -7,7 +7,7 @@ The listing Framework provides a common listing user interface for objects that 
 h3. Backward compatibility 
 
 This new listing framework doesn't use @mtapp:listing@ template tag. @mtapp:listing@ is still supported for the backward compatibility, but it does not provide new functions such as filtering or sorting.
-Existing @list_actions@ and URL links ( such as http://example.com/mt.cgi?__mode=list&_type=entry&filter=status&filter_val=2 ) should work fine in most cases.
+Existing @list_actions@ and URL links ( such as @http://example.com/mt.cgi?__mode=list&_type=entry&filter=status&filter_val=2@ ) should work fine in most cases.
 
 
 h3. Adding to the Registry

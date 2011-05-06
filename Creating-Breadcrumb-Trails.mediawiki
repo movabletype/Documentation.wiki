@@ -6,6 +6,3 @@ Taken from [http://www.movabletweak.com/ MovableTweak] ([http://www.movabletweak
     </mt:ParentCategories>  »
  </mt:HasParentCategory>
  <mt:ArchiveTitle />
-
-[[Category: Template Tag Recipes]]
-
