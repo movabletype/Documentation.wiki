@@ -8,6 +8,8 @@ h1. +権限の詳細+
 
 h1. +参考資料ダウンロード+
 
+[[mt_5_privileges.xls(78.00KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/mt_5_privileges.xls]]
+
 h1. +まとめ+
 
 h1. +プラグイン開発ガイド インデックス+
