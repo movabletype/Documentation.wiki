@@ -1,11 +1,11 @@
 == Simplified example ==
 
   <mt:SetVarBlock name="tags"><mt:EntryTags glue=" OR "><mt:TagName></mt:EntryTags></mt:SetVarBlock>
-  &lt;ul>
+  <ul>
     <mt:Entries tags="$tags">
-        &lt;li><a href="<mt:EntryPermalink>"><mt:EntryTitle></a>&lt;/li>
+        <li><a href="<mt:EntryPermalink>"><mt:EntryTitle></a>&lt;/li>
     </mt:Entries>
-  &lt;/ul>
+  </ul>
 
 In MT4, the above code (used in an entry context) would output a list of entries with the same tags as the current entries. Note that there is no "weighting" happening here, meaning that an entry that has 5 tags in common is not scored higher than an entry with only one tag in common, and entries will be sorted by date, not by "related-ness".
 
@@ -78,6 +78,3 @@ To use this recipe for Pages, simply convert the following:
 * EntryTags => PageTags
 * EntryTitle => PageTitle
 * EntryPermalink => PagePermalink
-
-[[Category: Template Tag Recipes]]
-

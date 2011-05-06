@@ -18,7 +18,7 @@ Absolutely essential references:
 
 *C
 **[[Commenter List]]
-**[[Cookbook:Category Archive Listing]]
+**[[Category Archive Listing]]
 **[[Create a List of Authors in a Category]]
 **[[Creating Breadcrumb Trails]]
 **[[Creating Multiple Sizes of Thumbnail Images]]

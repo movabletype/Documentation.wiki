@@ -20,9 +20,9 @@ Replace with this (adding show_blog attribute):
 
 Look for this:
 
-  &lt;span class="byline">
+  <span class="byline">
   <MTIfNonEmpty tag="EntryAuthorDisplayName">
-    By &lt;span class="vcard author"><$MTEntryAuthorLink show_hcard="1"$></span> on <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
+    By <span class="vcard author"><$MTEntryAuthorLink show_hcard="1"$></span> on <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
   <MTElse>
     <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
   </MTIfNonEmpty>
@@ -31,7 +31,7 @@ Look for this:
 
 Replace with this (adding conditional if show_blog is true):
 
-  &lt;span class="byline">
+  <span class="byline">
   <MTIf name="show_blog">
       <MTIfNonEmpty tag="EntryAuthorDisplayName">
       From <$MTEntryBlogName$> by &lt;span class="vcard author"><$MTEntryAuthorLink show_hcard="1"$></span> on <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
@@ -40,12 +40,10 @@ Replace with this (adding conditional if show_blog is true):
       </MTIfNonEmpty>
   <MTElse>
       <MTIfNonEmpty tag="EntryAuthorDisplayName">
-      By &lt;span class="vcard author"><$MTEntryAuthorLink show_hcard="1"$></span> on <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
+      By <span class="vcard author"><$MTEntryAuthorLink show_hcard="1"$></span> on <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
       <MTElse>
       <abbr class="published" title="<$MTEntryDate format_name="iso8601"$>"><$MTEntryDate format="%x %X"$></abbr>
       </MTIfNonEmpty>
   </MTIf>
   </span>
-
-[[Category: Template Tag Recipes]]
 

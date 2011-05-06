@@ -1,5 +1,3 @@
-[[Category: Template Tag Recipes]]
-
 You can use simple date comparisons to condition the load of a special stylesheet based on the date of the entry.
 
 First, create a variable, storing the date of the entry in a numerical form (ie, January 15, 2007 would be represented as '20070115'):

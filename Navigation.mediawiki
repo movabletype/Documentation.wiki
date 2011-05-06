@@ -1,5 +1,3 @@
-[[Category: Template Tag Recipes]]
-
 Here are some recipes for creating navigation within Movable Type templates.
 
 All the recipes should produce an html formatted list of linked items. The current item should be marked.

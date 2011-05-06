@@ -1,4 +1,6 @@
-= Getting Help =
+These pages were migrated from old wiki data. (http://wiki.movabletype.org)
+
+== Getting Help ==
 
 * [http://www.movabletype.org/opensource/mailing-lists.html Movable Type Mailing LIsts]
 * '''[http://www.movabletype.com/support/ Official Movable Type Support]''' - [https://secure.sixapart.com/t/account Support Account Login]
