@@ -72,13 +72,72 @@ h1. +権限とロールとは？+
 ** 「システムメニュー」＞「設定」＞「権限」＞「権限を付与」から、各ユーザーにサイト、ブログのロールを設定できます
 ** 「システムメニュー」＞「設定」＞「ロール」＞「新しいロールを作成」から、ブログ権限を組み合わせて新しいロールを作成できます
 
+これらのシステム権限、ブログ権限、ロールをユーザーに割り当てる事によりユーザーの挙動を制御します。
+
 h1. +権限の詳細+
+
+上で説明した権限には、さらに詳細に権限が分かれています。
+
+h2. 詳細権限のマトリックス
+
+参考資料の「system.privileges」「blog.privileges」に権限と詳細権限のマトリックスが記載されています。
+
+例えば「ウェブサイトと所属ブログの管理（blog.manage_member_blogs）」には「access_to_asset_list」という詳細権限が付与されていますが、これはアイテムのリスト画面を表示するのに必要な権限です。
+
+こういった内容が、MT::Coreモジュールの中に記載されています。
+
+h2. MT::Coreモジュールを紐解く
+
+MT::Coreモジュール（$MT_DIR/lib/MT/Core.pm）の @load_core_permissions@ 関数に権限と詳細権限についての記述があります。
+
+<pre>
+sub load_core_permissions {
+    return {
+        'blog.administer_website' => {
+            'group'            => 'blog_admin',
+            'inherit_from'     => ['blog.administer_blog'],
+            'label'            => 'Manage Website',
+            'order'            => 200,
+            'permitted_action' => {
+                'save_all_settings_for_website' => 1,
+                'access_to_website_list'        => 1,
+                'administer_website'            => 1,
+                'clone_blog'                    => 1,
+                'delete_website'                => 1,
+                'remove_user_assoc'             => 1,
+            },
+        },
+（後略）
+</pre>
+
+ここから以下の事が分かります。
+
+* 権限名： @blog.administer_website@
+** グループ： @blog_admin@ （管理）
+** 親権限： @blog.administer_blog@
+** 表示名： @Manage Website@ （ウェブサイトの管理）
+** 表示順： @200@
+** 詳細権限（追加）
+*** @save_all_settings_for_website@
+*** @access_to_website_list@
+*** @administer_website@
+*** @clone_blog@
+*** @delete_website@
+*** @remove_user_assoc@
+
+これらを表にしたのが、参考資料の「system.privileges」と「blog.privileges」です。
+
+こういった詳細権限に基づいてMTは動作します。例を挙げると「 [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]] 」で「ツール」メニューを@administer@ 権限を持った人間にのみ開放するといった場合に利用します。
 
 h1. +参考資料ダウンロード+
 
 [[mt_5_privileges.xls(78.00KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/mt_5_privileges.xls]]
 
 h1. +まとめ+
+
+権限はコードに記載されているため可視性は悪いですが、考え方と読み方さえ解れば簡単に理解できます。
+
+参考資料も見ながら理解を深めて下さい。
 
 h1. +プラグイン開発ガイド インデックス+
 
