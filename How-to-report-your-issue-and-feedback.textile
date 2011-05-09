@@ -10,6 +10,7 @@ FogBugz is a project management system for Movable Type development.  It helps t
 Everyone is welcome to join the system to contribute to the project. [Please sign up to FogBugz from this page](http://bugs.movabletype.org/default.asp?pg=pgLogon&dest=W44).
 
 h2. Enter a new case
+
 Please follow the steps to enter a new case for Movable Type.
 
 # Sign in to FogBugz
@@ -31,7 +32,8 @@ Please follow the steps to enter a new case for Movable Type.
 *  You can subscribe the case and receive a email notification by clicking "subscribe" button
 
 h2. How to write a good report
-[Fogbugz's guide](http://bugs.movabletype.org/help/topics/basics/Thebasicsofbugtracking.html) provides a good instruction on writing an effective report.
+
+"Fogbugz's guide":http://bugs.movabletype.org/help/topics/basics/Thebasicsofbugtracking.html provides a good instruction on writing an effective report.
 You can easily insert the template formats by typing a short-code in the textarea.
 
 *  Type "bug`" to insert a bug report template
