@@ -36,12 +36,8 @@ Textarea
  Attach a file
 	You can attach a screen capture image or your patch code.
 
-    *
-
-      Please do NOT change any other fields.
-    *
-
-      You can subscribe the case and receive a email notification by clicking "subscribe" button
+*  Please do NOT change any other fields.
+*  You can subscribe the case and receive a email notification by clicking "subscribe" button
 
 
 ## How to write a good report
