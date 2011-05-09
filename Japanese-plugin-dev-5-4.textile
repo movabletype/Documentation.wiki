@@ -127,7 +127,7 @@ sub load_core_permissions {
 
 これらを表にしたのが、参考資料の「system.privileges」と「blog.privileges」です。
 
-こういった詳細権限に基づいてMTは動作します。例を挙げると「 [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]] 」で「ツール」メニューを@administer@ 権限を持った人間にのみ開放するといった場合に利用します。
+こういった詳細権限に基づいてMTは動作します。例を挙げると「 [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]] 」で「ツール」メニューを @administer@ 権限を持った人間にのみ開放するといった場合に利用します。
 
 h1. +参考資料ダウンロード+
 
