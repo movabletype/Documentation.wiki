@@ -16,29 +16,19 @@ Please follow the steps to enter a new case for Movable Type.
 2. Click "New Case" in the navigation
 3. Enter the required fields and click "OK" to submit the case
 
-Title
-	Describe your content briefly
-Project
-	Select "Movable Type"Area
-	The area of your case. Please select "Feedback" if you are not sure which one to choose.
-Fix For
-	Select "Undecided". Please do NOT select the other "Fix For" since the development team only check "Undecided" for the public submission cases.
-Category
-	"Bug" to report, or "Feature" to request.
-Assigned To
-	Select "Primary Contact (Bug Triage User)". The development team only check the cases assigned to this user.
- Priority
-	Priority of your issue. "3 - Important" is fine for most cases.
-Version
-	Your Movable Type version which you see the issue.
-Textarea
-	Describe your issue precisely.
- Attach a file
-	You can attach a screen capture image or your patch code.
+|Title|	Describe your content briefly|
+|Project||Select "Movable Type"|
+|Area|The area of your case. Please select "Feedback" if you are not sure which one to choose.|
+|Fix For|Select "Undecided". Please do NOT select the other "Fix For" since the development team only check "Undecided" for the public submission cases.|
+|Category|"Bug" to report, or "Feature" to request.|
+|Assigned To|Select "Primary Contact (Bug Triage User)". The development team only check the cases assigned to this user.|
+|Priority|Priority of your issue. "3 - Important" is fine for most cases.|
+|Version|Your Movable Type version which you see the issue.|
+|Textarea|Describe your issue precisely.|
+|Attach a file|You can attach a screen capture image or your patch code.|
 
 *  Please do NOT change any other fields.
 *  You can subscribe the case and receive a email notification by clicking "subscribe" button
-
 
 ## How to write a good report
 [Fogbugz's guide](http://bugs.movabletype.org/help/topics/basics/Thebasicsofbugtracking.html) provides a good instruction on writing an effective report.
