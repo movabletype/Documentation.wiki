@@ -7,7 +7,7 @@ FogBugz is a project management system for Movable Type development.  It helps t
 * Send a patch to fix the bug
 * Submit a feature request
 
-Everyone is welcome to join the system to contribute to the project. [Please sign up to FogBugz from this page](http://bugs.movabletype.org/default.asp?pg=pgLogon&dest=W44).
+Everyone is welcome to join the system to contribute to the project. "Please sign up to FogBugz from this page":http://bugs.movabletype.org/default.asp?pg=pgLogon&dest=W44 .
 
 h2. Enter a new case
 
@@ -18,15 +18,15 @@ Please follow the steps to enter a new case for Movable Type.
 # Enter the required fields and click "OK" to submit the case
 
 |Title|	Describe your content briefly|
-|Project|Select "Movable Type"|
-|Area|The area of your case. Please select "Feedback" if you are not sure which one to choose.|
-|Fix For|Select "Undecided". Please do NOT select the other "Fix For" since the development team only check "Undecided" for the public submission cases.|
-|Category|"Bug" to report, or "Feature" to request.|
-|Assigned To|Select "Primary Contact (Bug Triage User)". The development team only check the cases assigned to this user.|
-|Priority|Priority of your issue. "3 - Important" is fine for most cases.|
-|Version|Your Movable Type version which you see the issue.|
-|Textarea|Describe your issue precisely.|
-|Attach a file|You can attach a screen capture image or your patch code.|
+|_. Project|Select "Movable Type"|
+|_. Area|The area of your case. Please select "Feedback" if you are not sure which one to choose.|
+|_. Fix For|Select "Undecided". Please do NOT select the other "Fix For" since the development team only check "Undecided" for the public submission cases.|
+|_. Category|"Bug" to report, or "Feature" to request.|
+|_. Assigned To|Select "Primary Contact (Bug Triage User)". The development team only check the cases assigned to this user.|
+|_. Priority|Priority of your issue. "3 - Important" is fine for most cases.|
+|_. Version|Your Movable Type version which you see the issue.|
+|_. Textarea|Describe your issue precisely.|
+|_. Attach a file|You can attach a screen capture image or your patch code.|
 
 *  Please do NOT change any other fields.
 *  You can subscribe the case and receive a email notification by clicking "subscribe" button
