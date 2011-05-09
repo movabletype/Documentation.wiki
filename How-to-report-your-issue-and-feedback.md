@@ -12,9 +12,9 @@ Everyone is welcome to join the system to contribute to the project. Please sign
 ## Enter a new case
 Please follow the steps to enter a new case for Movable Type.
 
-   1. Sign in to FogBugz
-   2. Click "New Case" in the navigation
-   3. Enter the required fields and click "OK" to submit the case
+1. Sign in to FogBugz
+2. Click "New Case" in the navigation
+3. Enter the required fields and click "OK" to submit the case
 
 Title
 	Describe your content briefly
