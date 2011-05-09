@@ -11,4 +11,5 @@ h2. Miscellaneous Tips
 
 * [[Template Tag Recipes|Template-Tag-Recipes]]
 * [[Developers Recipe]]
+* [[How to report your issue and feedback]]
 
