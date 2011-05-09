@@ -2,10 +2,10 @@
 
 FogBugz is a project management system for Movable Type development.  It helps teams work together by tracking, prioritizing, and coordinating the thousands of small tasks a development team has to do. With FogBugz, you can
 
-    * Report a bug
-    * Track when and how the bug is fixed
-    * Send a patch to fix the bug
-    * Submit a feature request
+* Report a bug
+* Track when and how the bug is fixed
+* Send a patch to fix the bug
+* Submit a feature request
 Everyone is welcome to join the system to contribute to the project. Please sign up to FogBugz from this page.
 
 ## Enter a new case
