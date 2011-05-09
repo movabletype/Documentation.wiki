@@ -17,7 +17,7 @@ Please follow the steps to enter a new case for Movable Type.
 # Click "New Case" in the navigation
 # Enter the required fields and click "OK" to submit the case
 
-|Title|	Describe your content briefly|
+|_. Title|	Describe your content briefly|
 |_. Project|Select "Movable Type"|
 |_. Area|The area of your case. Please select "Feedback" if you are not sure which one to choose.|
 |_. Fix For|Select "Undecided". Please do NOT select the other "Fix For" since the development team only check "Undecided" for the public submission cases.|
