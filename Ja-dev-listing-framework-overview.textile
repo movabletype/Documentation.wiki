@@ -14,6 +14,16 @@ h3. リスト画面の起動
 
 リスティングフレームワークは、 @mt.cgi?__mode=list&_type=foo@ というリクエストに対し、対応するメソッド @applications/cms/methods/list_foo@ が存在しない場合、 レジストリの @listing_screens/foo@ および @list_properties/foo@ から情報を収集して、自動的にリスト画面を生成します。
 
+h4. フィルタを指定してリスト画面を開く
+
+クエリパラメータ @filter_key@ を使って、ビルトインフィルタを指定することで、直接フィルタが適用された状態のリスト画面を開く事が出来ます。
+
+    <pre><code>http://example.com/mt.cgi?__mode=list&_type=entry&blog_id=0&filter_key=published</code></pre>
+
+また、一部のフィルタアイテムについては、クエリパラメータ @filter@ と @filter_val@ を使って、フィルタ条件を指定する事も出来ます。
+
+    <pre><code>http://example.com/mt.cgi?__mode=list&_type=entry&blog_id=0&filter=status&filter_val=2</code></pre>
+
 h3. リスト画面の構造
 
 リスティングフレームワークが作成するリスト画面では、XMLHttpRequestを利用してリストの内容を動的に取得します。以下、リスト画面全体のHTMLページを「リスト画面」と呼びます。また、リスト画面がXHRでリクエストするオブジェクトの内容を「リストの内容」または「フィルタされたリスト」と呼びます。コールバックを作成し、カスタマイズを行う場合には、カスタマイズを行う対象が「リスト画面」なのか「リストの内容」なのかを把握し、適切なコールバックを選択する必要があります。
