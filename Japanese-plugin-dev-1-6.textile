@@ -298,3 +298,7 @@ h1. +プラグイン開発ガイド インデックス+
 # [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
 # [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
 # [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
+# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
+# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
+# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
+# [[権限とロール|Japanese-plugin-dev-5-4]]
