@@ -26,6 +26,10 @@ h2(#tutorial-plugin). プラグイン開発ガイド
 # [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
 # [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
 # [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
+# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
+# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
+# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
+# [[権限とロール|Japanese-plugin-dev-5-4]]
 
 自作プラグインが完成しましたら[[MTQのプラグイン・ディレクトリ|http://communities.movabletype.jp/plugins/]]に登録してみて下さい。
 
