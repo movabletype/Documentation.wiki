@@ -9,7 +9,7 @@ FogBugz の利用には、アカウントの作成が必要です。下記の手
 1. FogBugz のアカウント作成画面を開きます。
 2. Full name、Email address、Password、Retype Password は必須項目となりますので、必ず入力してください。その他、必要と思われる項目があれば設定してください。
 
-!create-account.png!
+!/create-account.png/!
 
 3. "OK"ボタンをクリックします。
 
