@@ -35,7 +35,7 @@ sub doLog {
     my $log = new MT::Log;
     $log->message($msg);
     $log->level(MT::Log::DEBUG());
-    $log->class($class);
+    $log->class($class) if $class;
     $log->save or die $log->errstr;
 }
 </pre>
