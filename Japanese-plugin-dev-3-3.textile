@@ -40,7 +40,7 @@ h2. config.yaml
 id: MyPlugin10
 key: MyPlugin10
 name: <__trans phrase="Sample Plugin Scheduled Tasks">
-version: 1.0
+version: 1.1
 description: <__trans phrase="_PLUGIN_DESCRIPTION">
 author_name: <__trans phrase="_PLUGIN_AUTHOR">
 author_link: http://www.example.com/about/
@@ -86,7 +86,7 @@ sub doLog {
     my $log = new MT::Log;
     $log->message($msg);
     $log->level(MT::Log::DEBUG());
-    $log->class($class);
+    $log->class($class) if $class;
     $log->save or die $log->errstr;
 }
 
