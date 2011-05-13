@@ -12,7 +12,7 @@ h2. Data Type
 * "FogBugz 103990: FB: Expand storage area of URL custom fields":http://bugs.movabletype.org/default.asp?103990
 * "Case 104214":http://bugs.movabletype.org/default.asp?104214 Requiring drop-down custom fields is meaningless
 * "Case 104215":http://bugs.movabletype.org/default.asp?104215 It's possible to set a drop-down custom field default value unintentionally
-* "Case 104216:http://bugs.movabletype.org/default.asp?104216 Impossible to remove default value of radio custom fields 
+* "Case 104216":http://bugs.movabletype.org/default.asp?104216 Impossible to remove default value of radio custom fields 
 
 h2. Sort
 
