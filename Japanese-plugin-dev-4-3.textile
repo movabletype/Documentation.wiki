@@ -71,6 +71,7 @@ sub hdlr_template_source_edit_entry {
                         </div>
 EOF
     $old = quotemeta($old);
+    $old =~ s!(\\ )+!\\s+!g;
 
     my $new = "";
 
@@ -243,7 +244,7 @@ $MT_DIR/
 
 h1. +プラグインダウンロード+
 
-[[MyPlugin13.zip(2.63KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin13.zip]]
+[[MyPlugin14.zip(2.63KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin13.zip]]
 
 h1. +まとめ+
 
