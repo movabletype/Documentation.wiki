@@ -3,7 +3,7 @@
 * mt:Include to include parent website template such as blog_id="parent"
 * "Case 103195":http://bugs.movabletype.org/default.asp?103195 Include template helper widget is not recognized if BLOG_ID is specified by mt:var
 * include_blogs="children" with exclude_blogs attribute 
-* Display multiblog search result with the website template （"81820":http://bugs.movabletype.org/default.asp?81820 , "81819":http://bugs.movabletype.org/default.asp?81819）
+* Display multiblog search result with the website template （ "81820":http://bugs.movabletype.org/default.asp?81820 , "81819":http://bugs.movabletype.org/default.asp?81819）
 * "Case 104286":http://bugs.movabletype.org/default.asp?104286  Improve cascading mt:Include and its context switching
 
 
