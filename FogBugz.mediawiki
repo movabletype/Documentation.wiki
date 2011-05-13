@@ -26,7 +26,7 @@ This is just a stub made to hold the links below but we really need to compile m
 
 Feature request cases those are assigned to "A Future Release", and "The Next Release". These cases will be triaged by the development team at the requirement phase of each release.
 
-* [[FogBugz/Patches_to_be_reviewed|Patches to be reviewed]]
+* [[Patches to be reviewed]]
 * [[Entry, Page]]
 * [[Category, Folder]]
 * [[Editor WYSIWYG]]
