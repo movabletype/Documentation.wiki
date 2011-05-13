@@ -48,7 +48,7 @@ h3. バグレポートの書き方
 * 再現手順: 現象が再現するまでの、具体的な手順を記入してください。
 * 期待する動作: 本来あるべき期待される動作を記入してください。
 * 実際の動作: 実際の動作結果を記入してください。
-* 環境情報: 現象が発生した環境の情報をお知らせください ("サーバーのシステム情報":http://www.movabletype.jp/documentation/mt5/installation/mt-check.html　や、ご利用のデータベースなど)。
+* 環境情報: 現象が発生した環境の情報をお知らせください ("サーバーのシステム情報":http://www.movabletype.jp/documentation/mt5/installation/mt-check.html や、ご利用のデータベースなど)。
 
 h3. 機能要望の書き方
 
