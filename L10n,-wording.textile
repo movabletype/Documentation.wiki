@@ -1,0 +1,7 @@
+* privilege と permission の両方が"権限"と翻訳されている。privilege は操作権限がよい？
+* Asset と File の区別があったほうがよい。日本語もアイテムからファイルに。
+* "Case 21794":http://bugs.movabletype.org/default.asp?21794 Daylight savings time not taken into account when calculating Timezone offset?
+* "Case 104119":http://bugs.movabletype.org/default.asp?104119 Support  multi-byte domain names
+* "Case 104186":http://bugs.movabletype.org/default.asp?104186 Improve sort to allow for proper sorting beyond ASCII
+* "Case 104411":http://bugs.movabletype.org/default.asp?104411 Spanish default language for several bundled plugins/packs when using Italian language file
+* "Case 104514":http://bugs.movabletype.org/default.asp?104514 Custom MT object name is set to lower case in MT:App:Listing's "no object" message
