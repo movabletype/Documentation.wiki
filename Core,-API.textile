@@ -4,4 +4,4 @@
 * "Case 65176":http://bugs.movabletype.org/default.asp?65176 Support for a page collection for Atom
 * "Case 100351":http://bugs.movabletype.org/default.asp?100351 Use of uninitialized value in scalar assignment at build/exportmt.pl line 30.
 * "Case 79658":http://bugs.movabletype.org/default.asp?79658 E-mail template errors not reported in Activity Log
-* "Case 100404"http://bugs.movabletype.org/default.asp?100404 Extend Entries filter functionality to other Core objects 
+* "Case 100404":http://bugs.movabletype.org/default.asp?100404 Extend Entries filter functionality to other Core objects 
