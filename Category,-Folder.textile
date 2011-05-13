@@ -5,4 +5,5 @@
 ** Specify the basename as well as the label when creating a new category. This is important especially if the label is ing multibyte. The basename is automatically assigned such as "cat1" which is not good for SEO.
 ** Next/Prev navigation between categories when editing the information
 ** Batch edit
-** "Case 104687":http://bugs.movabletype.org/default.asp?104687 Category selector usability improvement : wider area 
+
+* "Case 104687":http://bugs.movabletype.org/default.asp?104687 Category selector usability improvement : wider area 
