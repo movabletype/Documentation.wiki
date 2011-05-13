@@ -1,4 +1,4 @@
- h2. Include template
+h2. Include template
 
 * mt:Include to include parent website template such as blog_id="parent"
 * "Case 103195":http://bugs.movabletype.org/default.asp?103195 Include template helper widget is not recognized if BLOG_ID is specified by mt:var
