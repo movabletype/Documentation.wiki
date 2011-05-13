@@ -1,4 +1,4 @@
-FogBugzへようこそ
+h2. FogBugzへようこそ
 
 Movable Type 開発チームでは、 FogBugz をバグ管理システムとして利用しています。Movable Type や Movable Type Open Source へのバグレポートや、機能要望、過去に投稿されたケースの閲覧がどなたにでも行えます。このページでは、FogBugz の利用方法を説明します。
 
