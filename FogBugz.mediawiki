@@ -20,7 +20,7 @@ This is just a stub made to hold the links below but we really need to compile m
 == Bug Report and Feedback ==
 === How to ===
 
-* [[How-to-report-your-issue-and-feedback|How to report your issue and feedback in FogBugz]] ( [[How-to-report-your-feedback-to-FogBugz-Japanese | in Japanese | 日本語]]  )
+* [[How-to-report-your-issue-and-feedback|How to report your issue and feedback in FogBugz]] ( [[How-to-report-your-feedback-to-FogBugz-Japanese | in Japanese / 日本語]]  )
 
 == Requests by category ==
 
