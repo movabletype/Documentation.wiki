@@ -1,0 +1,6 @@
+* "FogBugz 90248: Take a fresh look at how to segregate default and user-created files in MT":http://bugs.movabletype.org/default.asp?pgx=EV&ixBug=90248&=#459974
+* "FogBugz 82227: break down upgrade process to allow for less downtime on upgrades":http://bugs.movabletype.org/default.asp?pgx=EV&ixBug=82227&=#459252
+* "FogBugz 58273: Problem with upgrade_functions, version_limit and no plugin version.":http://bugs.movabletype.org/default.asp?pgx=EV&ixBug=58273&=#459250
+* "FogBugz 103026: mt-check.cgi contains checks for SQLite and PostgreSQL":http://bugs.movabletype.org/default.asp?103026
+* "FogBugz 103058: Wizard "Database Configuration" screen offers "SQLite" as an option under "Database Types" ":http://bugs.movabletype.org/default.asp?103058
+* "Case 104436":http://bugs.movabletype.org/default.asp?104436 add "PublishCharset" directives when the system is running on Oracle and Windows environment 
