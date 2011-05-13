@@ -152,7 +152,7 @@ sub hdlr_template_output_edit_entry {
 </pre>
 
 * @sub hdlr_template_output_edit_entry {}@
-** この関数も @template_source@ と同じくテンプレートの修正をしますが、 @template_source@ が手を入れる前のテンプレートに大して行うのと違い、テンプレートの構築処理が終わった後の出力（ @$tmpl_str_ref@ ）に大して修正を行います。
+** この関数も @template_source@ と同じくテンプレートの修正をしますが、 @template_source@ が手を入れる前のテンプレートに大して行うのと違い、テンプレートの構築処理が終わった後の出力（ @$tmpl_str_ref@ ）に対して修正を行います。
 ** それ以外の説明は @template_source@ と同じなので省略します。
 
 <pre>
