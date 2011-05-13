@@ -1,0 +1,39 @@
+
+* "FogBugz 81803: Make assets 'shareable' between blogs":http://bugs.movabletype.org/default.asp?81803
+* "Case 45693":http://bugs.movabletype.org/default.asp?45693 Should we add asset MultiBlog rebuild trigger?
+* "Case 49753":http://bugs.movabletype.org/default.asp?49753 How should Assets be cloned?
+* "Case 50342":http://bugs.movabletype.org/default.asp?50342 Support for enclosure markup for embedding assets
+* "Case 51873":http://bugs.movabletype.org/default.asp?51873 Feeds should support enclosures
+* "Case 52822":http://bugs.movabletype.org/default.asp?52822 access to ObjectAsset via the MT tags
+* "Case 63638":http://bugs.movabletype.org/default.asp?63638 Provide option to rebuild thumbnailed versions of an asset
+* "Case 64335":http://bugs.movabletype.org/default.asp?64335 Media resources in Atompub API
+* "Case 67164":http://bugs.movabletype.org/default.asp?67164 Nice to have a directive to disable automatic creation of thumbnails
+* "Case 68755":http://bugs.movabletype.org/default.asp?68755 Remove inline styles information from inserted assets - rely on CSS and classnames 
+
+h2. Editor
+
+* "Case 104151":http://bugs.movabletype.org/default.asp?104151 Filter assets by folders when inserting on the editor
+* "Case 54731":http://bugs.movabletype.org/default.asp?54731 Inserting Images from URL
+
+h2. Upload
+
+* "Case 82206":http://bugs.movabletype.org/default.asp?82206 Per-user upload limits on assets
+* "Case 104165":http://bugs.movabletype.org/default.asp?104165 FR: Optional config directive or Upload callback to dirify asset filenames
+* "FogBugz 82390":http://bugs.movabletype.org/default.asp?82390 : Bulk asset importing
+* limit the dimensions of uploaded images "100525":http://bugs.movabletype.org/default.asp?100525
+* "Case 29628":http://bugs.movabletype.org/default.asp?29628 Ability to set a default upload location for file uploads
+* "Case 100637":http://bugs.movabletype.org/default.asp?100637 multiple file uploading
+* "Case 67783":http://bugs.movabletype.org/default.asp?67783 Convert userpic thumbnails to 24 bpp
+
+h2. UI, Usability
+
+* "Case 55350":http://bugs.movabletype.org/default.asp?55350 Asset preview screen is hard to dismiss
+* "Case 63849":http://bugs.movabletype.org/default.asp?63849 Asset listing icon for document assets is very small
+* "Case 81259":http://bugs.movabletype.org/default.asp?81259 Feedback: Pop-uped image link doesn't have scroll bar 
+
+h2. Thumbnails
+
+* "Case 104518":http://bugs.movabletype.org/default.asp?104518 Implement simple crop for MT::Asset::Image::thumbnail_* methods
+* "Case 64654":http://bugs.movabletype.org/default.asp?64654 Better thumbnails management in asset listing
+* "Case 67163":http://bugs.movabletype.org/default.asp?67163 AssetThumbnailURL needs "square" modifier
+* "Case 104105":http://bugs.movabletype.org/default.asp?104105 Delete image profile (EXIF) properly when creating a thumbnail 
