@@ -10,30 +10,19 @@ h3. 既存のリスト画面との互換性
 新しいリスティングフレームワークでは、テンプレートタグ @mtapp:listing@ は使用していません。 @mtapp:listing@ タグは後方互換性のため引き続きサポートされますが、リスティングフレームワークの各種機能を利用することは出来ません。
 既存の @list_actions@ や、フィルタ設定を含むリスト画面へのリンク[1]は可能な限り動作するようになっています。
 
-h3. レジストリからの拡張
-
-エントリ一覧画面に新しいカラムを追加する例
-
-```yaml
-# In config.yaml of your plugin.
-list_properties:
-    entry:
-        my_column1: My Column #データベースのカラム定義からフィルタ/ソート/表示を自動作成
-        my_column2:           #ソートとカラムの表示を独自に定義
-            base: __common.string
-            sort: |
-                sub {
-                    #do something
-                } 
-            html: |
-                sub {
-                    return qq{<a href="$foo">$bar <img src="$buz" /></a>};
-                }
-```
-
 h3. リスト画面の起動
 
 リスティングフレームワークは、 @mt.cgi?__mode=list&_type=foo@ というリクエストに対し、対応するメソッド @applications/cms/methods/list_foo@ が存在しない場合、 レジストリの @listing_screens/foo@ および @list_properties/foo@ から情報を収集して、自動的にリスト画面を生成します。
+
+h4. フィルタを指定してリスト画面を開く
+
+クエリパラメータ @filter_key@ を使って、ビルトインフィルタを指定することで、直接フィルタが適用された状態のリスト画面を開く事が出来ます。
+
+    <pre><code>http://example.com/mt.cgi?__mode=list&_type=entry&blog_id=0&filter_key=published</code></pre>
+
+また、一部のフィルタアイテムについては、クエリパラメータ @filter@ と @filter_val@ を使って、フィルタ条件を指定する事も出来ます。
+
+    <pre><code>http://example.com/mt.cgi?__mode=list&_type=entry&blog_id=0&filter=status&filter_val=2</code></pre>
 
 h3. リスト画面の構造
 
@@ -68,6 +57,8 @@ list_actions:
         buzz:
             # リストfooにアクションbuzzを追加
 ```
+
+レジストリに設定可能な値については、以下のページを参照してください。
 
 * [[Registry: listing-screens|Ja-dev-registry-listing-screens]]
 * [[Registry: list_properties|Ja-dev-registry-list-properties]]

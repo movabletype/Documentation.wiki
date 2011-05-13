@@ -33,7 +33,7 @@ h2. config yaml
 id: MyPlugin09
 key: MyPlugin09
 name: <__trans phrase="Sample Plugin callback">
-version: 1.0
+version: 1.1
 description: <__trans phrase="_PLUGIN_DESCRIPTION">
 author_name: <__trans phrase="_PLUGIN_AUTHOR">
 author_link: http://www.example.com/about/
@@ -83,7 +83,7 @@ sub doLog {
     my $log = new MT::Log;
     $log->message($msg);
     $log->level(MT::Log::DEBUG());
-    $log->class($class);
+    $log->class($class) if $class;
     $log->save or die $log->errstr;
 }
 
@@ -239,3 +239,7 @@ h1. +プラグイン開発ガイド インデックス+
 # [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
 # [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
 # [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
+# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
+# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
+# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
+# [[権限とロール|Japanese-plugin-dev-5-4]]

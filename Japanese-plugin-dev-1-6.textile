@@ -17,7 +17,7 @@ h1. +プラグインの仕様とテストケースの作成+
 h2. プラグインの仕様
 
 # タグによって与えられた文章を "rot13暗号":http://ja.wikipedia.org/wiki/ROT13 を用いて暗号化するグローバル・モディファイアを実装する。
-# 呼び出し時の引数が1のときのみ動作する
+# 呼び出し時の引数が1のときのみ動作する @rot13="1"@
 
 h2. テストケース（00-compile.t）
 
@@ -298,3 +298,7 @@ h1. +プラグイン開発ガイド インデックス+
 # [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
 # [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
 # [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
+# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
+# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
+# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
+# [[権限とロール|Japanese-plugin-dev-5-4]]
