@@ -1,0 +1,26 @@
+ 
+ * "FogBugz 80692: Anonymous Comment attributed to Native user logged into app":http://bugs.movabletype.org/default.asp?80692
+ * "FogBugz 102037: option to handle GETs differently, in mt-tb.cgi?":http://bugs.movabletype.org/default.asp?102037
+ * "FogBugz 101706: ability to manipulate links, individually 103796":http://bugs.movabletype.org/default.asp?101706#481662
+ * "FogBugz 53757: Option wanted to mandate commenter's name in anonymous comments":http://bugs.movabletype.org/default.asp?53757
+ * "FogBugz 79310: New Comment Template's message":http://bugs.movabletype.org/default.asp?79310 
+ * "Case 100443":http://bugs.movabletype.org/default.asp?100443 Add automatic fallback from Ajax to 'normal' methods in all default templates
+ * "Case 104152":http://bugs.movabletype.org/default.asp?104152 Hide "comments" widget on "Create Entry/Page" when the comment is disabled 
+
+h2. Privacy
+
+ * "Case 98097":http://bugs.movabletype.org/default.asp?98097 Add option to prevent commenter e-mail adresses to go out in notification mails 
+
+h2. Commenter Sign-in
+
+* "FogBugz 82194: Set TypeKey per site, not per blog":http://bugs.movabletype.org/default.asp?82194
+* "Case 79619":http://bugs.movabletype.org/default.asp?79619 MT should support "autologin" of commenters
+* "Case 104149":http://bugs.movabletype.org/default.asp?104149 FR: Comment with a Twitter account via oAuth
+* "FogBugz 100362: Comment authentication option is not respected if you are signing in other blogs":http://bugs.movabletype.org/default.asp?100362
+* "FogBugz 81536: Registration Settings has confusing language":http://bugs.movabletype.org/default.asp?81536
+* "Case 80712":http://bugs.movabletype.org/default.asp?80712 Add OpenID as a default comment authentication setting? 
+
+h2. Spam
+
+* "FogBugz 100520: SpamLookup: Lookup Whitelist field is too small in width":http://bugs.movabletype.org/default.asp?100520
+* "FogBugz 50598: Put Spam Lookup Settings on Spam Settings Page":http://bugs.movabletype.org/default.asp?50598
