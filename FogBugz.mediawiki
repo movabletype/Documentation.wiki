@@ -53,16 +53,16 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 * [[Mobile]] 
 * [[Other]] 
 
-Movable Type Internationalization Project
+== Movable Type Internationalization Project ==
 
 * Movable Type 5 Designer's Guide
 * Internationalize Plugins  
 
-Released
+== Released ==
 
 * Movable Type 5.03 : H2
  
-Other Discussion
+== Other Discussion ==
 
 * Movable Type wiki migration 
 * Memory Usage of Movable Type 
