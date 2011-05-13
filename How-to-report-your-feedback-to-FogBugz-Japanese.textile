@@ -6,7 +6,7 @@ h2. アカウントを作成する
 
 FogBugz の利用には、アカウントの作成が必要です。下記の手順で、アカウントを作成してください。
 
-1. "FogBugz のアカウント作成画面":http://bugs.movabletype.org/default.asp?pg=pgCreateAccount"を開きます。
+1. "FogBugz のアカウント作成画面":http://bugs.movabletype.org/default.asp?pg=pgCreateAccount を開きます。
 2. Full name、Email address、Password、Retype Password は必須項目となりますので、必ず入力してください。その他、必要と思われる項目があれば設定してください。
 
 !create-account.png!
