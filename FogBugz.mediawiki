@@ -51,7 +51,7 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 * [[Installation]]
 * [[FastCGI]]
 * [[Mobile]] 
-* [[Other]] 
+* [[FogBugz::Other]] 
 
 == Movable Type Internationalization Project ==
 
