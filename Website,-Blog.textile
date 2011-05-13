@@ -21,7 +21,7 @@ h2. Website
 * "Case 102644":http://bugs.movabletype.org/default.asp?102644 Post entries at the website
 * "Case 104064":http://bugs.movabletype.org/default.asp?104064 Entry Listing Archive in Website
 * "FogBugz 6476: Enable an MT Web root setting/restriction":http://bugs.movabletype.org/default.asp?6476
-* "FogBugz 102368: Disable feature to create pages in the blog with a website in MT52:http://bugs.movabletype.org/default.asp?102368
+* "FogBugz 102368: Disable feature to create pages in the blog with a website in MT5":http://bugs.movabletype.org/default.asp?102368
 * "FogBugz 102631: Inherited permissions on "Blog" from "Website" parent":http://bugs.movabletype.org/default.asp?102631
 * "Case 104064":http://bugs.movabletype.org/default.asp?104064 Entry Listing Archive in Website
 * "Case 103597":http://bugs.movabletype.org/default.asp?103597 Usability feedback :  Website
