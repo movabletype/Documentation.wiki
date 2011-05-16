@@ -6,17 +6,17 @@ The goal of this project is to translate Movable Type 5 Designer's Guide written
 
 h2. Movable Type 5 Designer's Guide
 
-* "http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html":Designing Website and Blog Themes
-** "http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#aggregating-website-and-blog-content":Aggregating Website and Blog Content
-** "http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#excluding-specific-blogs":Excluding Specific Blogs
-** "http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#displaying-website-information-on-individual-blogs":Displaying Website Information on Individual Blogs
-** "http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#displaying-information-about-other-blogs-within-the-same-website":Displaying Information about other Blogs within the Same Website
-* "http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html":Managing Template Modules at Website Level 
-** "http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#the-context-of-the-website-and-the-blogs":The "Context" of the Website and the Blogs
-** "http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#identifying-website-and-blog-context":Identifying Website and Blog Context
-** "http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#identifying-website-and-blog-context":Managing Widgets and Widget Sets on Website Level
-** "http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#managing-cascading-style-sheets-css-at-website-level":Managing Cascading Style Sheets (CSS) at Website Level
-* "http://www.movabletype.org/documentation/designer/website-template-modules.html":Sharing Template Modules between a website and its blogs
+* "Designing Website and Blog Themes":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html
+** "Aggregating Website and Blog Content":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#aggregating-website-and-blog-content
+** "Excluding Specific Blogs:"http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#excluding-specific-blogs
+** "Displaying Website Information on Individual Blogs":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#displaying-website-information-on-individual-blogs
+** "Displaying Information about other Blogs within the Same Website":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#displaying-information-about-other-blogs-within-the-same-website
+* "Managing Template Modules at Website Level":http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html
+** "The \"Context\" of the Website and the Blogs":http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#the-context-of-the-website-and-the-blogs
+** "Identifying Website and Blog Context:"http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#identifying-website-and-blog-context
+** "Managing Widgets and Widget Sets on Website Level":http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#identifying-website-and-blog-context
+** "Managing Cascading Style Sheets (CSS) at Website Level":http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html#managing-cascading-style-sheets-css-at-website-level
+* "Sharing Template Modules between a website and its blogs":http://www.movabletype.org/documentation/designer/website-template-modules.html
 ** Using Website Information on Individual Blogs
 ** Sharing "Banner Header"
 ** Sharing "Sidebar Modules"
@@ -24,7 +24,7 @@ h2. Movable Type 5 Designer's Guide
 ** Including shared modules on Individual Blogs
 ** Rebuild Trigger
 * Pagination
-** "http://www.movabletype.org/documentation/designer/paginating-the-main-index-template.html":Paginating the Main Index template
+** "Paginating the Main Index template":http://www.movabletype.org/documentation/designer/paginating-the-main-index-template.html
 ** Paginating Website Main Index ( translating )
 ** Paginating Comments (translating )
 * Template Modules and Widgets ( Translating )
