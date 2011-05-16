@@ -124,7 +124,7 @@ h3. Custom Fileds
 
 h3. Comments
 
-* "5 Star Comment Rating"http://www.tinybeans.net/blog/2010/01/12-125351.html
+* "5 Star Comment Rating":http://www.tinybeans.net/blog/2010/01/12-125351.html
 * "MailForm":http://www.h-fj.com/blog/mt5plgdoc/#plg_mail_form
 * "SecretComment":http://www.h-fj.com/blog/mt5plgdoc/#plg_secret_comment
 
@@ -159,7 +159,7 @@ h3. Plugins
 * "StyledFields":http://tec.toi-planning.net/mt/styledfields/about/
 * "UploadUser":http://powercms.alfasado.net/blog/2010/01/movable_type.html
 * "Uptime":http://www.magicvox.net/archive/2010/01300449/
-* "TableSelectEnabler:http://www.koikikukan.com/archives/2009/12/10-013000.php
+* "TableSelectEnabler":http://www.koikikukan.com/archives/2009/12/10-013000.php
 * "MTTruncateURL_Plugin":http://code.google.com/p/ogawa/wiki/MTTruncateURL_Plugin
 * "Manage links as MT Object":http://powercms.alfasado.net/blog/2010/05/link.html
 * "CategoryMaker":http://www.skyarc.co.jp/engineerblog/entry/categorymaker.html
