@@ -14,7 +14,7 @@ This is just a stub made to hold the links below but we really need to compile m
 * [http://bugs.movabletype.org/default.asp?pg=pgList&pre=preSaveFilter&fOpenBugs=ON&sSearchFor=%28FixFor%3A%22Undecided%22+OR+FixFor%3A%22TheNextRelease%22+OR+FixFor%3A%22AFutureRelease%22%29&ixCategory=-1&ixGroup=-1&ixProject=42&ixArea=558&ixPersonOpenedBy=-1&ixPersonAssignedTo=-1&ixPersonResolvedBy=-1&ixPersonClosedBy=-1&ixPersonLastEditedBy=-1&ixStatus=1&ixFixFor=-1&priorityRange=0&ixPriority=-1&openInLast=-1&resolvedInLast=-1&closedInLast=-1&dueInNext=-1&sentBy=&sVersion=&sComputer=&sort1=113&sort2=-1&sort3=-1&maxrecords=0&fGridView=1&gridCol_0=1&gridPix_0=16&gridCol_1=29&gridPix_1=15&gridCol_2=2&gridPix_2=50&gridCol_3=23&gridPix_3=453&gridCol_4=22&gridPix_4=119&gridCol_5=5&gridPix_5=124&gridCol_6=16&gridPix_6=148&gridCol_7=15&gridPix_7=170&gridCol_8=-1&gridPix_8=0&gridCol_9=-1&gridPix_9=0&gridCol_10=-1&gridPix_10=0&gridCol_11=-1&gridPix_11=0&gridCol_12=-1&gridPix_12=0&gridCol_13=-1&gridPix_13=0&gridCol_14=-1&gridPix_14=0&gridCol_15=-1&gridPix_15=0&gridCol_16=-1&gridPix_16=0&gridCol_17=-1&gridPix_17=0&gridCol_18=-1&gridPix_18=0&gridCol_19=-1&gridPix_19=0&gridCol_20=-1&gridPix_20=0&gridCol_21=-1&gridPix_21=0&gridCol_22=-1&gridPix_22=0&sFilterName=&btnShow=OK All untriaged or unscheduled cases with patches]
 
 == Current development ==
-* [[https://github.com/movabletype/Documentation/wiki/Movable-type-5.1|Movable Type 5.1 : Iliad]] 
+* [https://github.com/movabletype/Documentation/wiki/Movable-type-5.1 Movable Type 5.1 : Iliad]
 
 
 == Bug Report and Feedback ==
