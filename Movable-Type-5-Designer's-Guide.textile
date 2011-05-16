@@ -8,7 +8,7 @@ h2. Movable Type 5 Designer's Guide
 
 * "Designing Website and Blog Themes":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html
 ** "Aggregating Website and Blog Content":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#aggregating-website-and-blog-content
-** "Excluding Specific Blogs:"http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#excluding-specific-blogs
+** "Excluding Specific Blogs":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#excluding-specific-blogs
 ** "Displaying Website Information on Individual Blogs":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#displaying-website-information-on-individual-blogs
 ** "Displaying Information about other Blogs within the Same Website":http://www.movabletype.org/documentation/designer/designing-website-and-blog-themes.html#displaying-information-about-other-blogs-within-the-same-website
 * "Managing Template Modules at Website Level":http://www.movabletype.org/documentation/designer/managing-template-modules-at-website-level.html
