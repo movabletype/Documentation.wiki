@@ -1,0 +1,172 @@
+* "How to internationalize plugins and themes":http://bugs.movabletype.org/default.asp?W49  
+
+h2. Candidates 
+h3. Assets
+
+* "ArchiveUploader":http://tec.toi-planning.net/mt/archiveuploader/
+* "AssetArchives":http://tec.toi-planning.net/mt/assetarchives/
+* "EasyPodcasting":http://labs.m-logic.jp/2009/11/mt50compat1.html
+* "ImageSizeGenerator":http://www.koikikukan.com/archives/2009/11/11-000300.php
+* "ResizeImage":http://www.morisitaya.com/mtplugins/resizeimage/
+* "TrimEx":http://www.h-fj.com/blog/mt5plgdoc/#plg_trim_ex
+* "UploadDir":http://labs.m-logic.jp/cat2/uploaddir/
+* "MultiFileUploader":http://www.skyarc.co.jp/engineerblog/entry/multifileuploader.html
+** Upload multiple files. MT4 / MT5
+* "AssetThumbnailURLLimitSize":http://www.skyarc.co.jp/engineerblog/entry/assetthumbnailurllimitsize.html
+** Specify width and height to fit the assets
+
+h3. Customize CMS
+
+* "CMSContext":http://alfasado.net/contents/labs.html#labs03
+* "CMSHead":http://www.koikikukan.com/archives/2010/03/05-130000.php
+* "DefaultValueSetter":http://www.koikikukan.com/archives/2009/12/16-002020.php
+* "AutoOptimizeDB":http://www.magicvox.net/archive/2009/12201517/
+* "BypassDashboard":http://tec.toi-planning.net/mt-column/tips/bypass-dashboard/
+* "DirectiveViewer":http://www.koikikukan.com/archives/2009/09/18-005555.php
+* "Dumper":http://tec.toi-planning.net/mt/dumper/
+* "EnhancedBlogCreating":http://tec.toi-planning.net/mt/enhancedblogcreating/
+* "EntryIDViewer":http://www.koikikukan.com/archives/2009/11/18-005555.php
+* "InvalidateBlogNameCSS":http://www.koikikukan.com/archives/2010/03/01-025555.php
+* "InvalidateCodeMirror":http://www.koikikukan.com/archives/2009/09/11-005555.php
+* "ExpandCategoryAreaCSS":http://www.koikikukan.com/archives/2010/03/04-025555.php
+* "AdditionalEditButtons":http://www.skyarc.co.jp/engineerblog/entry/additionaleditbuttons.html
+* "RenameLabel":http://labs.m-logic.jp/cat2/renamelabel/
+* "TinyLPO":http://www.magicvox.net/archive/2008/10061124/
+* "EasyWorkflow":http://smallworld.west-tokyo.com/200811/easyworkflow.html
+* "UserDashboard":http://junnama.alfasado.net/online/2009/11/mt5.html
+* "ViewSite":http://junnama.alfasado.net/online/2010/02/mt4_3.html
+* "MTAppjQuery":http://www.tinybeans.net/blog/download/mt-plugin/mtapp-jquery.html
+** Customize MT CMS screen with jQuery. MT5
+* "MostlyUsedMenu":http://www.skyarc.co.jp/engineerblog/entry/mostlyusedmenu.html
+** Bookmark frequently used menus
+** "Another Bookmark plugin":http://www.skyarc.co.jp/engineerblog/entry/movabletypebookmark.html 
+* "TemplateType":http://www.skyarc.co.jp/engineerblog/entry/TemplateType.html
+** Display a global template icon in "Included Templates" widget
+* "TemplateRefer":http://www.skyarc.co.jp/engineerblog/entry/templaterefer.html
+** Display a list templates those include the current template module
+* "Include Map":http://blog.aklaswad.com/2010/000477.html
+** Display template include structure by tree map
+* "CategoryNavigator":http://www.skyarc.co.jp/engineerblog/entry/category_navigator.html
+** Add category navigation menu to "Edit Category" page
+* "TinyurlUtil":http://www.magicvox.net/archive/2010/04030941/
+** Display TinyURL in "Edit Entry"
+* "Must have Movable Type 5 plugins to customize CMS (article)":http://c-brains.jp/blog/wsg/10/04/16-121002.php
+
+h3. Template / Tags
+
+* "ApplyModifier":http://www.h-fj.com/blog/mt5plgdoc/#plg_apply_modifier"
+* "BlogLoadContextEx":http://www.h-fj.com/blog/mt5plgdoc/blogloadcontextext.php
+* "BMQuote":http://labs.m-logic.jp/cat2/bmquote/
+* "Breadcrumbs":http://www.skyarc.co.jp/engineerblog/entry/breadcrumbs.html
+* "ChangeThemeID":http://www.h-fj.com/blog/archives/2010/02/22-134659.php
+* "DivPages":http://www.h-fj.com/blog/mt5plgdoc/#plg_div_pages
+* "EntryImExporter":http://www.skyarc.co.jp/engineerblog/entry/entryimexporter.html
+* "EntryImporter":http://www.koikikukan.com/archives/2010/02/09-015555.php
+* "EscapeCode":http://junnama.alfasado.net/online/2010/01/escape_htmlescapecodemt.html
+* "EasyQuote":http://www.magicvox.net/archive/2010/02131254/
+* "IncludeTemplateViewer":http://www.koikikukan.com/archives/2010/01/18-015555.php
+* "FileInfo/Template":http://www.magicvox.net/archive/2010/02131700/
+* "ForceTemplateContext:http://tec.toi-planning.net/mt-column/plugin/post-8/
+* AltTemplatePreview
+** Switch templates during an entry preview
+* MT > Tablize > Tablize - ToI
+* IndexFileName
+
+Post entry, Editor, Rebuild
+
+* CKEditorForMT
+* PubSubHubbub
+* QuickRebuild
+* RealtimeRebuild
+* rebuildlet
+* rebuild_all
+* MT Zen-Coding
+* RunPeriodicTasks
+* ReleaseDate
+* ShortCode
+* TinyMCE-MTPlugin
+* PowerEdit 
+* RebuildFinishNotifier
+** Notify by email when MT completes rebuilding
+* PerlDynamic
+** Perl based dynamic publishing
+* RebildAt1stView
+** Rebuilding by Perl and publishing by PHP
+* Dynamic MTML
+* DuplicateEntry 1.2
+** Copy or move entries/pages
+* FutureRebuild
+
+Web Services
+
+* PostToTwitter
+* PostTwiOAuth
+* HashTag Plugin
+* ReTweet
+* MovableType PostTweet
+* TweetFlickrPhotostream
+* AtomSync : Cross Post by Atom
+* XmlrpcSync : Cross Post by XML-RPC
+
+Search / Sort
+
+* CategorySearch
+* SearchEntries
+* SharedCategoriesSortCatFld
+* SuperSort
+
+Custom Fileds
+
+* CustomFieldsSearch
+* NumericCustomFields
+* CustomFieldExtensionTags
+
+Comments
+
+* 5 Star Comment Rating
+* MailForm
+* SecretComment
+
+Plugins
+
+* PluginDataExporter
+* MTPlugin-Starter
+* AtOncePluginSwitcher
+** Enable / Disable plugin at once
+* FillInForm-MTPlugin
+* GetQueryParam
+* GoogleDocs
+* GoogleSafeBrowsing
+* IndentFolderTree
+* InsertIcon
+* InsertLink
+* Locator
+* MultiCalendar
+* OptimizeParent
+* OptionalActionStreams
+* ParentalInclude
+* Period
+* PreloadTemplate
+* Protection
+* RandomCategories
+* RandomFeed
+* Recents
+* Replacer
+* ScriptInjection
+* SpeedySystemMenu
+* Split
+* StyledFields
+* UploadUser
+* Uptime
+* TableSelectEnabler
+* http://code.google.com/p/ogawa/wiki/MTTruncateURL_Plugin
+* Manage links as MT Object
+* CategoryMaker
+** Create categories by YAML
+* RoleList
+** Export permissions/roles by CVS
+* EntryPrefsFixer
+** Unify entry/page display options between users
+* Movable Type プラグイン一覧（MT5対応）: 小粋空間
+* LogSummary
+** Send daily log by email
