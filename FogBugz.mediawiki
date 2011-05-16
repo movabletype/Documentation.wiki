@@ -1,5 +1,3 @@
-
-
 == Useful links to ... ==
 
 * [http://bugs.movabletype.org/default.asp?command=new&pg=pgEditBug&ixCategory=1 Submit a bug]
@@ -8,7 +6,6 @@
 * [http://bugs.movabletype.org/default.asp?command=new&pg=pgEditBug&ixCategory=2&ixArea=558 Submit a feature request with patch]
 
 Please read this instruction before submitting your case.
-
 * [[FogBugz:How-to-report-your-issue-and-feedback|How to report your issue and feedback in FogBugz]] ( [[FogBugz:How-to-report-your-feedback-to-FogBugz-Japanese | in Japanese / 日本語]]  )
 
 == Useful FogBugz filters  ==
