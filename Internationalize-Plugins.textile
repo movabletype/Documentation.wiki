@@ -67,10 +67,10 @@ h3. Template / Tags
 * "EasyQuote":http://www.magicvox.net/archive/2010/02131254/
 * "IncludeTemplateViewer":http://www.koikikukan.com/archives/2010/01/18-015555.php
 * "FileInfo/Template":http://www.magicvox.net/archive/2010/02131700/
-* "ForceTemplateContext:http://tec.toi-planning.net/mt-column/plugin/post-8/
+* "ForceTemplateContext":http://tec.toi-planning.net/mt-column/plugin/post-8/
 * "AltTemplatePreview":http://www.skyarc.co.jp/engineerblog/entry/alttemplatepreview.html
 ** Switch templates during an entry preview
-* "MT > Tablize > Tablize - ToI":http://tec.toi-planning.net/mt/tablize/about/
+* "Tablize":http://tec.toi-planning.net/mt/tablize/about/
 * "IndexFileName":http://www.koikikukan.com/archives/2010/06/01-005555.php
 
 h3. Post entry, Editor, Rebuild
@@ -86,7 +86,7 @@ h3. Post entry, Editor, Rebuild
 * "ReleaseDate":http://www.h-fj.com/blog/mt5plgdoc/#plg_release_date
 * "ShortCode":http://www.h-fj.com/blog/mt5plgdoc/#plg_short_code
 * "TinyMCE-MTPlugin":http://tec.toi-planning.net/mt/tinymce/
-* "PowerEdit ":http://www.koikikukan.com/archives/2010/07/01-015555.php
+* "PowerEdit":http://www.koikikukan.com/archives/2010/07/01-015555.php
 * "RebuildFinishNotifier":http://www.skyarc.co.jp/engineerblog/entry/RebuildFinishNotifier.html
 ** Notify by email when MT completes rebuilding
 * "PerlDynamic":http://www.h-fj.com/blog/mt5plgdoc/#plg_perl_dynamic
@@ -102,72 +102,72 @@ h3. Web Services
 
 * "PostToTwitter":http://labs.m-logic.jp/cat2/posttotwitter/
 * "PostTwiOAuth":http://www.macminiosx.com/2010/07/movable_typeoauthtwitter_postt_3.html
-* "HashTag Plugin"http://www.composing-stick.net/2010/02/hashtag-25-released.html
-* ReTweet
-* MovableType PostTweet
-* TweetFlickrPhotostream
-* AtomSync : Cross Post by Atom
-* XmlrpcSync : Cross Post by XML-RPC
+* "HashTag Plugin":http://www.composing-stick.net/2010/02/hashtag-25-released.html
+* "ReTweet":http://www.macminiosx.com/2009/08/retweet_03_movable_type.html
+* "MovableType PostTweet":http://labs.m-logic.jp/2010/06/movabletypeposttweet_v101.html
+* "TweetFlickrPhotostream":http://weeeblog.net/blog/2010/05/05_1733.php
+* "AtomSync":http://www.magicvox.net/archive/2010/04110943/ : Cross Post by Atom
+* "XmlrpcSync":http://www.magicvox.net/archive/2010/04101503/ : Cross Post by XML-RPC
 
-Search / Sort
+h3. Search / Sort
 
-* CategorySearch
-* SearchEntries
-* SharedCategoriesSortCatFld
-* SuperSort
+* "CategorySearch":http://tec.toi-planning.net/mt/categorysearch/
+* "SearchEntries":http://www.h-fj.com/blog/mt5plgdoc/searchentries.php
+* "SharedCategoriesSortCatFld":http://tec.toi-planning.net/mt/sharedcategories/
+* "SuperSort":http://www.h-fj.com/blog/mt5plgdoc/#plg_super_sort
 
-Custom Fileds
+h3. Custom Fileds
 
-* CustomFieldsSearch
-* NumericCustomFields
-* CustomFieldExtensionTags
+* "CustomFieldsSearch":http://tec.toi-planning.net/mt/customfieldssearch/
+* "NumericCustomFields":http://www.h-fj.com/blog/mt5plgdoc/#plg_numeric_custom_fields
+* "CustomFieldExtensionTags":http://www.koikikukan.com/archives/2010/04/15-015555.php
 
-Comments
+h3. Comments
 
-* 5 Star Comment Rating
-* MailForm
-* SecretComment
+* "5 Star Comment Rating"http://www.tinybeans.net/blog/2010/01/12-125351.html
+* "MailForm":http://www.h-fj.com/blog/mt5plgdoc/#plg_mail_form
+* "SecretComment":http://www.h-fj.com/blog/mt5plgdoc/#plg_secret_comment
 
-Plugins
+h3. Plugins
 
-* PluginDataExporter
-* MTPlugin-Starter
-* AtOncePluginSwitcher
+* "PluginDataExporter":http://tec.toi-planning.net/mt/plugindataexporter/about/
+* "MTPlugin-Starter":http://sourceforge.jp/projects/mtpluginstarter/
+* "AtOncePluginSwitcher":http://www.skyarc.co.jp/engineerblog/entry/movabletypemovabletypeatoncepluginswitcher.html
 ** Enable / Disable plugin at once
-* FillInForm-MTPlugin
-* GetQueryParam
-* GoogleDocs
-* GoogleSafeBrowsing
-* IndentFolderTree
-* InsertIcon
-* InsertLink
-* Locator
-* MultiCalendar
-* OptimizeParent
-* OptionalActionStreams
-* ParentalInclude
-* Period
-* PreloadTemplate
-* Protection
-* RandomCategories
-* RandomFeed
-* Recents
-* Replacer
-* ScriptInjection
-* SpeedySystemMenu
-* Split
-* StyledFields
-* UploadUser
-* Uptime
-* TableSelectEnabler
-* http://code.google.com/p/ogawa/wiki/MTTruncateURL_Plugin
-* Manage links as MT Object
-* CategoryMaker
+* "FillInForm-MTPlugin":http://tec.toi-planning.net/mt/fillinform/
+* "GetQueryParam":http://www.h-fj.com/blog/mt5plgdoc/#plg_get_query_param
+* "GoogleDocs":http://tec.toi-planning.net/mt/googledocs/
+* "GoogleSafeBrowsing":http://www.magicvox.net/archive/2010/02211853/
+* "IndentFolderTree":http://www.skyarc.co.jp/engineerblog/entry/IndentFolderTree.html
+* "InsertIcon":http://www.h-fj.com/blog/mt5plgdoc/#plg_insert_icon
+* "InsertLink":http://www.h-fj.com/blog/mt5plgdoc/#plg_insert_link
+* "Locator":http://tec.toi-planning.net/mt/locator/
+* "MultiCalendar":http://www.koikikukan.com/archives/2009/03/18-005555.php
+* "OptimizeParent":http://chibatch.jp/blog/archives/mt-plugin-include.html
+* "OptionalActionStreams":http://chibatch.jp/blog/archives/mt-plugin-optional-action-streams.html
+* "ParentalInclude":http://www.skyarc.co.jp/engineerblog/entry/parentalinclude.html
+* "Period":http://tec.toi-planning.net/mt/period/
+* "PreloadTemplate":http://tec.toi-planning.net/mt/preloadtemplate/about/
+* "Protection":http://junnama.alfasado.net/online/2010/02/movable_type_8.html
+* "RandomCategories":http://hirumeshi.dip.jp/movabletype-plugin/RandomCategories.html
+* "RandomFeed":http://junnama.alfasado.net/online/2010/03/post_221.html
+* "Recents":http://www.h-fj.com/blog/mt5plgdoc/#plg_recents
+* "Replacer":http://powercms.alfasado.net/blog/2010/01/replacer.html
+* "ScriptInjection":http://tec.toi-planning.net/mt/scriptinjection/
+* "SpeedySystemMenu":http://www.skyarc.co.jp/engineerblog/entry/speedysystemmenu.html
+* "Split":http://www.koikikukan.com/archives/2009/01/20-015555.php
+* "StyledFields":http://tec.toi-planning.net/mt/styledfields/about/
+* "UploadUser":http://powercms.alfasado.net/blog/2010/01/movable_type.html
+* "Uptime":http://www.magicvox.net/archive/2010/01300449/
+* "TableSelectEnabler:http://www.koikikukan.com/archives/2009/12/10-013000.php
+* "MTTruncateURL_Plugin":http://code.google.com/p/ogawa/wiki/MTTruncateURL_Plugin
+* "Manage links as MT Object":http://powercms.alfasado.net/blog/2010/05/link.html
+* "CategoryMaker":http://www.skyarc.co.jp/engineerblog/entry/categorymaker.html
 ** Create categories by YAML
-* RoleList
+* "RoleList":http://www.skyarc.co.jp/engineerblog/entry/rolelist.html
 ** Export permissions/roles by CVS
-* EntryPrefsFixer
+* "EntryPrefsFixer":http://junnama.alfasado.net/online/2010/05/09/EntryPrefsFixer.zip
 ** Unify entry/page display options between users
-* Movable Type プラグイン一覧（MT5対応）: 小粋空間
-* LogSummary
+* "Movable Type プラグイン一覧（MT5対応）: 小粋空間":http://www.koikikukan.com/archives/2010/05/01-005555.php
+* "LogSummary":http://www.skyarc.co.jp/engineerblog/entry/logsummary.html
 ** Send daily log by email
