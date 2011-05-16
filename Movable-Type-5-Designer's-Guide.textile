@@ -1,0 +1,89 @@
+The g**al **f this pr**ject is t** translate M**vable Type 5 Designer's Guide written by Mr Hajime Fujim**t**. He kindly **ffered t** c**ntribute his f**ll**wing M**vable Type t** the c**mmunity if s**me**ne c**uld help in translating.
+
+* M**vable Type Devel**per Guide
+* MT5 User Guide
+* MT5 Designer's Guide
+
+M**vable Type 5 Designer's Guide
+
+* Designing Website and Bl**g Themes
+** Aggregating Website and Bl**g C**ntent
+** Excluding Specific Bl**gs
+** Displaying Website Inf**rmati**n **n Individual Bl**gs
+** Displaying Inf**rmati**n ab**ut **ther Bl**gs within the Same Website
+* Managing Template M**dules at Website Level 
+** The "C**ntext" **f the Website and the Bl**gs
+** Identifying Website and Bl**g C**ntext
+** Managing Widgets and Widget Sets **n Website Level
+** Managing Cascading Style Sheets (CSS) at Website Level
+* Sharing Template M**dules between a website and its bl**gs
+** Using Website Inf**rmati**n **n Individual Bl**gs
+** Sharing "Banner Header"
+** Sharing "Sidebar M**dules"
+** Sharing "Gl**bal Navigati**n"
+** Including shared m**dules **n Individual Bl**gs
+** Rebuild Trigger
+* Paginati**n
+** Paginating the Main Index template
+** Paginating Website Main Index ( translating )
+** Paginating C**mments (translating )
+* Template M**dules and Widgets ( Translating )
+** Detail
+** Creating Cust**m Template M**dules
+** Creating Cust**m Widgets
+* Template Variables and C**nditi**nal Tags (Translating)
+** Learning Template Variables
+** Template Bl**cks, Attributes, **perat**rs
+** Template variables, Iterati**n
+** mt:If c**nditi**nal tags basics
+** mt:If in depth, nested, attributes, regex
+** Using variables in Template M**dules
+* Array and Hash (TBD)
+* Advanced Cust**m Fields (TBD)
+* Creating a new Theme (TBD)
+* Template Examples (TBD)
+** Bread crumbs
+** Nested Categ**ry tree
+
+
+M**vable Type Devel**per's Guide
+
+* L**ading M**vable Type **bject
+** MT::Bl**g
+** MT::Entry
+** MT::Page
+** MT::Categ**ry
+** MT::F**lder
+** MT::C**mment
+** MT:Trackback
+** MT::Asset, MT::**bjectAsset
+** MT::Tag, MT::**bjectTag
+** MT::Auth**r
+* Dealing MT **bjects and its utilites
+** MT::**bject class
+** L**ad meth**d
+** **bject pr**perties
+** **bject c**unt
+** Creating, Editing, Saving, Deleting **bjects
+** **bject relati**ns
+** MT::Util, MT::I18N
+* Extending Template Tags
+** Create a first plugin
+** c**nfig.yaml
+** Gl**bal M**difier
+** Creating a Functi**n Tag
+** C**ntext and Attributes
+** Creating a Bl**ck Tag
+** C**nditi**nal Tags
+** L****p Tags
+** Archive Types
+** include_bl**gs attribute
+** Example **f the cust**m tags
+* Internati**nalize y**ur plugins
+* Textfilter plugin
+* Spam Filter plugin
+* L**gging
+* Sending Mail
+* Rebuild
+* C**mmand line t****ls
+* Debugging
