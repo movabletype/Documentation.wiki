@@ -1,0 +1,7 @@
+* "Case 104063":http://bugs.movabletype.org/default.asp?104063 Easy way to find and install User Dashboard widget
+* "Case 103339":http://bugs.movabletype.org/default.asp?103339 Display option settings should be saved in database, not in cookies
+* "Case 92825":http://bugs.movabletype.org/default.asp?92825 Reset sort order of the Display Options
+* "Case 100514":http://bugs.movabletype.org/default.asp?100514 Make it more obvious that field order can be changed in display options on edit entry screen
+* "Case 103866":http://bugs.movabletype.org/default.asp?103866 MT on the iPad via Safari
+* "Case 52838":http://bugs.movabletype.org/default.asp?52838 An "MT Message Center" (for notifications, alerts and feeds)
+* "Case 104989":http://bugs.movabletype.org/default.asp?104989 Permission: about the unavailable items 

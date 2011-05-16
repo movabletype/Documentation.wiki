@@ -1,0 +1,5 @@
+* "Case 104080":http://bugs.movabletype.org/default.asp?104080 Plugin callback during the installation wizard
+* "Case 103481":http://bugs.movabletype.org/default.asp?103481 Plugin Manager that collaborates with the distributed repositres such as Git
+* "Case 104244":http://bugs.movabletype.org/default.asp?104244  Enable/Disable plugins in each blog, and be able to view plugin settings if it's disabled.
+* "Case 104824":http://bugs.movabletype.org/default.asp?104824 type of config_settings is not loaded
+* "Case 103929":http://bugs.movabletype.org/default.asp?103929 Move build/l10n/validate.pl to under t/ 

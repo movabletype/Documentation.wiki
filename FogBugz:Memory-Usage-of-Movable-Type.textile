@@ -1,0 +1,18 @@
+Investigating the memory usage and the potential memory leak of Movable Type.
+
+h2. MTOS-dev threads
+
+* "http://www.sixapart.com/pipermail/mtos-dev/2010-August/004179.html":http://www.sixapart.com/pipermail/mtos-dev/2010-August/004179.html 
+* "http://www.sixapart.com/pipermail/mtos-dev/2008-January/000265.html":http://www.sixapart.com/pipermail/mtos-dev/2008-January/000265.html  
+
+
+Tools and Reports
+
+* Adding the Devel::Leak::Object to mt-rebuild
+** "Reporting from Tim":http://www.sixapart.com/pipermail/mtos-dev/2010-August/004201.html
+** "Reporting from Mark":http://www.sixapart.com/pipermail/mtos-dev/2010-August/004219.html
+
+ 
+h2. Steps to reproduce the "out of memory"
+
+ 

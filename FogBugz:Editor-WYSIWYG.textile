@@ -1,0 +1,32 @@
+h2. Feature requests
+
+* "Case 102400":http://bugs.movabletype.org/default.asp?102400 Resizable textarea, Full Screen editing
+* "Case 102399":http://bugs.movabletype.org/default.asp?102399 Publish from the preview
+* "Case 81164":http://bugs.movabletype.org/default.asp?81164 , "Case 103161":http://bugs.movabletype.org/default.asp?103161 Support Webkit ( Safari, Chrome ) 
+* "Case 102667":http://bugs.movabletype.org/default.asp?102667 Color Picker
+* "Case 47519":http://bugs.movabletype.org/default.asp?47519 Paste JavaScript, Flash, embed objects
+* "Case 100760":http://bugs.movabletype.org/default.asp?100760 Return key inserts &lt;p&gt; and &lt;br /&gt; properly at supported browsers
+* "Case 100260":http://bugs.movabletype.org/default.asp?102600 Clicking on inserted image thumbnail in rich-text editor renders rich-text editor inoperable 
+* "Case 100416":http://bugs.movabletype.org/default.asp?100416 URL is rewritten when switching editor mode on create page screen
+* "Case 102238":http://bugs.movabletype.org/default.asp?102238 Saving a draft without reloading the page
+* "Case 104066":http://bugs.movabletype.org/default.asp?104066 Simple Textarea and extra Rich text editor
+* "Case 47519":http://bugs.movabletype.org/default.asp?47519 Implement Rich Text Media/Asset Integration
+* "Case 103638":http://bugs.movabletype.org/default.asp?103638 New WYSIWYG editor
+* "Case 51525":http://bugs.movabletype.org/default.asp?51525 Remove Rich text warning pop-up 
+
+h2. For developer
+
+* "Case 80747":http://bugs.movabletype.org/default.asp?80747 text editing issues
+* "Case 101121":http://bugs.movabletype.org/default.asp?101121 Refactor DefaultEntryPrefs for extensibility, non-config-directiveness
+
+h2. Bugs
+
+* "Case 86679":http://bugs.movabletype.org/default.asp?86679 Basenames with multiple hyphens confuse HTML comments in Firefox
+* "Case 51525":http://bugs.movabletype.org/default.asp?51525 Rich text warning pop-up needs more explanation as to why the user might not be sure
+* "Case 100631":http://bugs.movabletype.org/default.asp?100631 IE6/IE7: form tag is sometimes removed from asset in the rich text editor
+* "Case 100539":http://bugs.movabletype.org/default.asp?100539 IE: Switching input format rewrite code
+* "Case 100506":http://bugs.movabletype.org/default.asp?100506 "Cancel" button should be removed from Entry Preview screen
+* "Case 53078":http://bugs.movabletype.org/default.asp?53078 Clicking save button should stop timer for auto-saving in entry and template edit
+* "Case 100539":http://bugs.movabletype.org/default.asp?100539 IE: Body HTML is modified when switching the format between "Rich Text" and "None"
+* "Case 103878":http://bugs.movabletype.org/default.asp?103878 Inlince CSS is modified by switching to WYSIWYG mode.
+* "Case 104019":http://bugs.movabletype.org/default.asp?104019 Nested lists created with invalid XHTML in rich-text editor 
