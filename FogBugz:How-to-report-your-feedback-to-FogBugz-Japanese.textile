@@ -11,7 +11,8 @@ FogBugz の利用には、アカウントの作成が必要です。下記の手
 1. "FogBugz のアカウント作成画面":http://bugs.movabletype.org/default.asp?pg=pgCreateAccount を開きます。
 2. Full name、Email address、Password、Retype Password は必須項目となりますので、必ず入力してください。その他、必要と思われる項目があれば設定してください。
 
-!images/create-account.jpg!
+[!images/create-account.png!]
+
 3. "OK"ボタンをクリックします。
 
 h2. ケースを作成する
@@ -20,28 +21,35 @@ h3. 手順
 
 1. "FogBugz":http://bugs.movabletype.org/ を開き、メールアドレス(または、"Full name")とパスワードを入力してログインします。
 
+[!images/login.png!]
+
 2. 管理画面の上部にある "New Case" メニューをクリックします。
 
+[!images/new-case.png!]
 
 3. フィードバックの内容を入力します。
 
-* Title: フィードバックの概要を簡潔に入力します。
-* Project: "Movable Type" を選択します。
-* Area: フィードバックの内容にあてはまるものを選択します。 (わからない場合は "Feedback" を選択してください。)
-* Fix For: 必ず、"Undecided" を選択してください。
-* Category: バグレポートの場合は "Bug" 、機能要望の場合は "Feature" を選択します。
-* Assigned To: 必ず、"Primary Contact (Bug Triage User)"を選択してください。
-* Priority: バグや機能要望の重要度を選択してください。通常は、"3 - Important" で構いません。
-* Version: ご利用の Movable Type のバージョンを入力します。(例: MT 5.02)
-* 本文: フィードバックの内容を入力します。詳細については下記の "バグレポートの書き方" または "機能要望の書き方" を参照してください。
-* Attach a file: ケースにファイルを添付できます。
-* 注意: 上記以外の項目には何も入力しないでください。
+[!images/create-case.png!]
+
+* *Title*: フィードバックの概要を簡潔に入力します。
+* *Project*: "Movable Type" を選択します。
+* *Area*: フィードバックの内容にあてはまるものを選択します。 (わからない場合は "Feedback" を選択してください。)
+* *Fix For*: 必ず、"Undecided" を選択してください。
+* *Category*: バグレポートの場合は "Bug" 、機能要望の場合は "Feature" を選択します。
+* *Assigned To*: 必ず、"Primary Contact (Bug Triage User)"を選択してください。
+* *Priority*: バグや機能要望の重要度を選択してください。通常は、"3 - Important" で構いません。
+* *Version*: ご利用の Movable Type のバージョンを入力します。(例: MT 5.02)
+* *本文*: フィードバックの内容を入力します。詳細については下記の "バグレポートの書き方" または "機能要望の書き方" を参照してください。
+* *Attach a file*: ケースにファイルを添付できます。
+* *注意*: 上記以外の項目には何も入力しないでください。
 
 4. "OK"ボタンをクリックします。
 
 ケースの作成後は、本文の編集やケースの削除はできません。追記が必要な場合は、"Edit" のリンクをクリックしてケースにコメントを追加してください。
 
 また、ケースの作成後に左のサイドバーに表示される "Subscribe" のリンクをクリックすると、登録したケースの状況に動きがあった場合、登録メールアドレスに通知されます。
+
+[!images/subscribe.png!]
 
 h3. バグレポートの書き方
 
@@ -62,7 +70,10 @@ h3. 機能要望の書き方
 h2. ケースを閲覧する
 
 FogBugzでは、自分や他の利用者が過去に登録したケースを閲覧することができます。ケースは、キーワード検索や、フィルタによる絞り込みで探すことができます。
+
 h3. キーワード検索で探す
+
+[!images/keyword-search.png!]
 
 管理画面の上部にある検索ボックスにキーワードを入力して、検索することができます。また、検索ボックスにケース番号(新規に登録したケースの場合は6桁の番号)を指定することもできます。
 
@@ -70,6 +81,8 @@ h3. キーワード検索で探す
 h3. フィルタによる絞り込みで探す
 
 フィ ルタには、FogBugz の利用者の誰もが使うことができる "Shared Filters" と、自分専用に作成、保存できる "My Filters"の2つがあります。どちらのフィルタも、管理画面の上部にある "Filters" メニューから利用します。
+
+[!images/filters.png!]
 
 h4. Shared Filters
 
@@ -81,13 +94,13 @@ FogBugzでは、任意の条件を指定してケースの一覧をフィルタ�
 
 フィルタは、下記の手順で作成することができます。
 
-1. 管理画面の上部にある "Filters" メニューをクリックして、 "Customize ..." を選択します。
+1.  管理画面の上部にある "Filters" メニューをクリックして、 "Customize ..." を選択します。
 
- 
+[!images/customize-filter-menu.png!] 
 
 2. フィルタの条件を入力します。また、フィルタを保存するには "Save As" にフィルタ名を入力します。
 
- 
+ [!images/customize-filter.png!]
 
 3. "OK" ボタンをクリックします。
 
