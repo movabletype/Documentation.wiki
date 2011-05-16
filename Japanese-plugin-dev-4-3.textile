@@ -71,6 +71,7 @@ sub hdlr_template_source_edit_entry {
                         </div>
 EOF
     $old = quotemeta($old);
+    $old =~ s!(\\ )+!\\s+!g;
 
     my $new = "";
 
@@ -125,6 +126,7 @@ sub hdlr_template_source_edit_entry {
                         </div>
 EOF
     $old = quotemeta($old);
+    $old =~ s!(\\ )+!\\s+!g;
 
     my $new = "";
 
@@ -136,6 +138,7 @@ EOF
 ** @$cb@ コールバック、 @$app@ アプリケーション情報、 @$tmp_ref@ テンプレートのリファレンスです。
 ** @$old@ に修正したい文字列を代入します。今回は削除したい箇所（続きタブ）になります。
 ** 後で利用する置換の文字列に'(', ')'が入っているため、 @quotemeta()@ に通します。
+** MT5.0とMT5.1両方に対応するため、空白文字を @\s+@ に入れ替えます。
 ** 今回削除なので置換する文字列（ @$new@ ）は空文字です。
 ** テンプレートのリファレンスからテンプレートを引出し（ @$$tmpl_ref@ ）、置換を行います。
 ** これを行うことで「本文」タブの横の「続き」タブが消えます。
@@ -149,7 +152,7 @@ sub hdlr_template_output_edit_entry {
 </pre>
 
 * @sub hdlr_template_output_edit_entry {}@
-** この関数も @template_source@ と同じくテンプレートの修正をしますが、 @template_source@ が手を入れる前のテンプレートに大して行うのと違い、テンプレートの構築処理が終わった後の出力（ @$tmpl_str_ref@ ）に大して修正を行います。
+** この関数も @template_source@ と同じくテンプレートの修正をしますが、 @template_source@ が手を入れる前のテンプレートに大して行うのと違い、テンプレートの構築処理が終わった後の出力（ @$tmpl_str_ref@ ）に対して修正を行います。
 ** それ以外の説明は @template_source@ と同じなので省略します。
 
 <pre>
@@ -243,7 +246,7 @@ $MT_DIR/
 
 h1. +プラグインダウンロード+
 
-[[MyPlugin13.zip(2.63KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin13.zip]]
+[[MyPlugin14.zip(2.63KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin13.zip]]
 
 h1. +まとめ+
 

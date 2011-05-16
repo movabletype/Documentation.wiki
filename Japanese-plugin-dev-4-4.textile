@@ -32,7 +32,7 @@ h2. config.yaml
 id: MyPlugin14
 key: MyPlugin14
 name: <__trans phrase="Sample Plugin Menu Customize">
-version: 1.0
+version: 1.1
 description: <__trans phrase="_PLUGIN_DESCRIPTION">
 author_name: <__trans phrase="_PLUGIN_AUTHOR">
 author_link: http://www.example.com/about/
@@ -174,7 +174,7 @@ $MT_DIR/
 
 h1. +プラグインダウンロード+
 
-[[MyPlugin14.zip(2.01KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin14.zip]]
+[[MyPlugin14.zip(1.99KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin14.zip]]
 
 h1. +まとめ+
 
