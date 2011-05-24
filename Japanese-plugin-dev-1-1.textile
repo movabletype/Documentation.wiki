@@ -132,10 +132,12 @@ Movable Type は、Ver.3系からVer.4系へのアップグレード時にプラ
 * config.yamlによるプラグインの設定
 ** 従来のxxx.plでのプラグインの設定も可能ですが、あたらしくonfig.yamlでの設定も可能になりました。
 ** xxx.plで可能だったperl関数を直接書き込むといったテクニックはconfig.yamlでも利用可能です。しかし、エラーになった場合にどの部分でエラーが発生しているかが解りにくいためお勧めしません。
+
 <pre>tags:
     function:
         HelloWorld: sub { return "Hello, world!" }
 </pre>
+
 * 今後プラグインの作成例にはconfig.yamlを利用します。
 
 h1. +プラグイン開発のベストプラクティス+
