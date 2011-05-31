@@ -22,7 +22,10 @@ h1. +ウィジェット 「Powered By」+
 </div>
 ​</pre>
 
-
+* [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]]
+** システムが利用する HTML ファイルを置いたディレクトリを表示します。環境設定ファイル (mt-config.cgi) の StaticWebPath の値を表示します。
+* [[&lt;$mt:Version$&gt;|http://www.movabletype.jp/documentation/appendices/tags/version.html]]
+** Movable Type のバージョン名を表示します。
 
 h1. +ウィジェット「Technorati Search」+
 
