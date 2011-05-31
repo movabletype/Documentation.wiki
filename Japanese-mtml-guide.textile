@@ -51,4 +51,4 @@ h1. +MTMLの初歩+
 h1. +章立て+
 
 * ウィジェット
-** 
+** [[「Powered By」「Technorati Search」「OpenID対応」「クリエイティブ・コモンズ」|Japanese-mtml-guide-1-1]]
