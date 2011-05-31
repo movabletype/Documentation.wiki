@@ -1,5 +1,7 @@
 h1. ウィジェット 「Powered By」「Technorati Search」「OpenID対応」「クリエイティブ・コモンズ」
 
+[[Back To Top|Japanese-mtml-guide]]
+
 h1. +ウィジェット 「Powered By」+
 
 <pre>
