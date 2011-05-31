@@ -12,7 +12,7 @@ h1. +ウィジェット 「Powered By」+
 
 シックス・アパートのMovable Typeを利用している事を表示するウィジェットです。
 
-単純な構成で、 [[@<$mt:StaticWebPath$>@|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] と [[@<$mt:Version$>@|http://www.movabletype.jp/documentation/appendices/tags/version.html]] の２つのMTタグを使用しています。
+単純な構成で、 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] と [[@&lt;$mt:Version$&gt;@|http://www.movabletype.jp/documentation/appendices/tags/version.html]] の２つのMTタグを使用しています。
 
 <pre>
 <div class="widget-powered widget">
