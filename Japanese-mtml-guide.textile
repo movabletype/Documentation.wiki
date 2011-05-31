@@ -27,7 +27,7 @@ h1. +MTMLの初歩+
 
 ここで使われているMTタグは @<mt:IfRegistrationAllowed type="OpenID">@ と、 @<__trans phrase="foobar">@ です。
 
-@<__trans phrase="foobar">@ はMovable Typeで広く利用されるローカライゼーションのためのタグです。ローカライゼーションとは元々英語をベースに作成されているMovable Typeを日本語やオランダ語などといった違う言語に訳す事を指します。 [[参考|Japanese-plugin-dev-1-4]]
+@<__trans phrase="foobar">@ はMovable Typeで広く利用されるローカライゼーションのためのタグです。ローカライゼーションとは元々英語をベースに作成されているMovable Typeを日本語やオランダ語などといった違う言語に訳す事を指します。 [[参考：プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
 
 クラシックブログを作成すると、これらのMTMLファイルはローカライゼーションされたテンプレートとしてMovable Typeのシステムに読み込まれ、ブログ管理画面の「デザイン」＞「テンプレート」メニューから閲覧編集することが可能になります。
 
