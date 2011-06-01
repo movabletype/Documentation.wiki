@@ -58,3 +58,9 @@ h1. +ウィジェット「クリエイティブ・コモンズ」+
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-04.png]]
 
+* ４行目、５行目 [[&lt;$mt:BlogCCLicenseURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]]
+** 選択したクリエイティブ・コモンズ・ライセンスにあわせた内容が書かれている URL を表示します。
+* [[&lt;$mt:BlogCCLicenseImage$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]]
+** ブログの設定で選択したクリエイティブコモンズライセンスのバナー画像の URL を表示します。
+* １行目～８行目 [[&lt;mt:BlogIfCCLicense&gt;&lt;/mt:BlogIfCCLicense&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogifcclicense.html]]
+** クリエイティブ・コモンズ・ライセンスを選択しているときに実行する条件タグです。クリエイティブ・コモンズ・ライセンスを選択していないときは実行されません。
