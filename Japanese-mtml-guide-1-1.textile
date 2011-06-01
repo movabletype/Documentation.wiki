@@ -27,16 +27,7 @@ h1. +ウィジェット「Technorati Search」+
 
 h1. +ウィジェット「OpenID対応」+
 
-<pre>
-<mt:IfRegistrationAllowed type="OpenID">
-<div class="widget-openid widget">
-    <div class="widget-content">
-        <em><strong>OpenID</strong>対応しています</em>
-        <a href="http://www.movabletype.jp/openid/">OpenIDについて</a>
-    </div>
-</div>
-</mt:IfRegistrationAllowed>
-​</pre>
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-02.png]]
 
 h1. +ウィジェット「クリエイティブ・コモンズ」+
 
