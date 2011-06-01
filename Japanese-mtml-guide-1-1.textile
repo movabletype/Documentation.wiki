@@ -29,8 +29,6 @@ Technoratiタグ検索をするためのウィジェットです。
 
 こちらも単純な構成で、 [[&lt;$mt:BlogName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogname.html]] と [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]] の２つのMTタグを使用しています。
 
-これらの「設定値などを表示するタグ」もファンクションタグと呼びます。
-
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-02.png]]
 
 * １０行目、１６行目 [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]]
