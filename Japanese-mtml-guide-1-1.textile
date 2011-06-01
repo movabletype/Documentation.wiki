@@ -23,6 +23,8 @@ h1. +ウィジェット 「Powered By」+
 
 h1. +ウィジェット「Technorati Search」+
 
+Technoratiタグ検索をするためのウィジェットです。
+
 こちらも単純な構成で、 [[&lt;$mt:BlogName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogname.html]] と [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]] の２つのMTタグを使用しています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-02.png]]
