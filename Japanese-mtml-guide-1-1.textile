@@ -23,7 +23,14 @@ h1. +ウィジェット 「Powered By」+
 
 h1. +ウィジェット「Technorati Search」+
 
+こちらも単純な構成で、 [[&lt;$mt:BlogName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogname.html]] と [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]] の２つのMTタグを使用しています。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-02.png]]
+
+* １０行目、１６行目 [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]]
+** ブログの URL (サイト URL) を http:// から始まる絶対 URL で表示します。
+* １１行目 [[&lt;$mt:BlogName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogname.html]]
+** ブログの名前を表示します。
 
 h1. +ウィジェット「OpenID対応」+
 
