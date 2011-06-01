@@ -14,6 +14,8 @@ h1. +ウィジェット 「Powered By」+
 
 単純な構成で、 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] と [[&lt;$mt:Version$&gt;|http://www.movabletype.jp/documentation/appendices/tags/version.html]] の２つのMTタグを使用しています。
 
+これらの「設定値などを表示するタグ」をファンクションタグと呼びます。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-01.png]]
 
 * ３行目[[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]]
@@ -27,6 +29,8 @@ Technoratiタグ検索をするためのウィジェットです。
 
 こちらも単純な構成で、 [[&lt;$mt:BlogName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogname.html]] と [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]] の２つのMTタグを使用しています。
 
+これらの「設定値などを表示するタグ」もファンクションタグと呼びます。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-02.png]]
 
 * １０行目、１６行目 [[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]]
@@ -36,7 +40,17 @@ Technoratiタグ検索をするためのウィジェットです。
 
 h1. +ウィジェット「OpenID対応」+
 
+サイトのサインインにOpenIDが利用できる場合、表示されます。
+
+こちらも単純な構成で [[&lt;mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]] を利用しています。
+
+このタグはコンディショナルタグといわれ、条件によって表示・非表示を変更するタグです。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-03.png]]
+
+* １行目～８行目  [[&lt;mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]]
+** コメントの投稿について、投稿者認証を利用できる場合のみに実行する条件タグです。
+*** ここでは、 @type="OpenID"@ が指定されているため、ブログ設定でOpenIDによる投稿者認証が可能な場合にタグで囲われた部分が表示されます。
 
 h1. +ウィジェット「クリエイティブ・コモンズ」+
 
