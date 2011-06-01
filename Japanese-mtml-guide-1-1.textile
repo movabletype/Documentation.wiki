@@ -14,7 +14,7 @@ h1. +ウィジェット 「Powered By」+
 
 単純な構成で、 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] と [[&lt;$mt:Version$&gt;|http://www.movabletype.jp/documentation/appendices/tags/version.html]] の２つのMTタグを使用しています。
 
-```HtmlLexer
+```Html
 <div class="widget-powered widget">
     <div class="widget-content">
         <a href="http://www.sixapart.jp/movabletype/"><img src="<$mt:StaticWebPath$>images/bug-pbmt-white.png" alt="Powered by Movable Type <$mt:Version$>" width="120" height="75" /></a>
