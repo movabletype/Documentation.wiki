@@ -52,3 +52,4 @@ h1. +章立て+
 
 * ウィジェット
 ** [[「Powered By」「Technorati Search」「OpenID対応」「クリエイティブ・コモンズ」|Japanese-mtml-guide-1-1]]
+** [[ウィジェット「ホームページウィジェットグループ」「購読」「アイテム」「タグクラウド」「最近のコメント」「最近のブログ記事」|Japanese-mtml-guide-1-2]]
