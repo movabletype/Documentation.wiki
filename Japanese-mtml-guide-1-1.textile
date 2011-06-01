@@ -75,3 +75,9 @@ h2. タグの種類
 ** &lt;$mt:foo$&gt;等と記述するとMovable Typeの設定やデータなどが表示されます。
 * コンディショナルタグ
 ** &lt;mt:ifbar&gt;～&lt;\mt:ifbar&gt;等と記述すると条件に応じて囲われた内部の処理（今回は表示の可否）を行います。
+
+h2. タグの引数
+
+タグに引数を渡す事ができます。今回は [[&lt;mt:IfRegistrationAllowed&gt;&lt;/mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]] に引数として @type="OpenID"@ を渡しています。
+
+MTタグにはこれ以外にも引数を渡しタグの挙動を制御したり、出力個数や順番などを変更するような引数を渡す事ができます。実際の内容は実際に利用する段階で解説させていただきます。
