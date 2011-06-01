@@ -56,7 +56,7 @@ h1. +ウィジェット「クリエイティブ・コモンズ」+
 
 [[クリエイティブコモンズ|http://creativecommons.jp/licenses/]] によるライセンスを行う設定をしている場合表示されます。
 
-この例では、ファンクションタグ [[&lt;$mt:BlogCCLicenseImage$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]] と [[&lt;$mt:BlogCCLicenseURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]] 、コンディショナルタグ [[&lt;mt:BlogIfCCLicense&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogifcclicense.html]] を利用しています。
+この例では、ファンクションタグ [[&lt;$mt:BlogCCLicenseImage$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]] と [[&lt;$mt:BlogCCLicenseURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]] 、コンディショナルタグ [[&lt;mt:BlogIfCCLicense&gt;&lt;/mt:BlogIfCCLicense&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogifcclicense.html]] を利用しています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-04.png]]
 
