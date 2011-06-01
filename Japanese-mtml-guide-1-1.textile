@@ -63,4 +63,4 @@ h1. +ウィジェット「クリエイティブ・コモンズ」+
 * ４行目 [[&lt;$mt:BlogCCLicenseImage$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogcclicenseurl.html]]
 ** ブログの設定で選択したクリエイティブコモンズライセンスのバナー画像の URL を表示します。
 * １行目～８行目 [[&lt;mt:BlogIfCCLicense&gt;&lt;/mt:BlogIfCCLicense&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogifcclicense.html]]
-** クリエイティブ・コモンズ・ライセンスを選択しているときに実行する条件タグです。クリエイティブ・コモンズ・ライセンスを選択していないときは実行されません。
+** クリエイティブ・コモンズ・ライセンスを選択しているときに実行する条件タグです。クリエイティブ・コモンズ・ライセンスを選択していないときはタグに囲われた内容は表示されません。
