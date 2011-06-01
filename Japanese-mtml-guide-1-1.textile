@@ -42,13 +42,13 @@ h1. +ウィジェット「OpenID対応」+
 
 サイトのサインインにOpenIDが利用できる場合、表示されます。
 
-こちらも単純な構成で [[&lt;mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]] を利用しています。
+こちらも単純な構成で [[&lt;mt:IfRegistrationAllowed&gt;&lt;/mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]] を利用しています。
 
 このタグはコンディショナルタグといわれ、条件によって表示・非表示を変更するタグです。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-03.png]]
 
-* １行目～８行目  [[&lt;mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]]
+* １行目～８行目  [[&lt;mt:IfRegistrationAllowed&gt;&lt;/mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]]
 ** コメントの投稿について、投稿者認証を利用できる場合のみに実行する条件タグです。
 *** ここでは、 @type="OpenID"@ が指定されているため、ブログ設定でOpenIDによる投稿者認証が可能な場合にタグで囲われた部分が表示されます。
 
