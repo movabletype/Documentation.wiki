@@ -27,7 +27,7 @@ h1. +ウィジェット「Technorati Search」+
 
 h1. +ウィジェット「OpenID対応」+
 
-[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-02.png]]
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-03.png]]
 
 h1. +ウィジェット「クリエイティブ・コモンズ」+
 
