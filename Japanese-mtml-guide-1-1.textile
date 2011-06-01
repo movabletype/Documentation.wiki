@@ -31,13 +31,5 @@ h1. +ウィジェット「OpenID対応」+
 
 h1. +ウィジェット「クリエイティブ・コモンズ」+
 
-<pre>
-<mt:BlogIfCCLicense>
-<div class="widget-creative-commons widget">
-   <div class="widget-content">
-      <a href="<$mt:BlogCCLicenseURL$>"><img alt="Creative Commons License" src="<$mt:BlogCCLicenseImage$>" /></a><br />
-      このブログは<a href="<$mt:BlogCCLicenseURL$>">クリエイティブ・コモンズ</a>でライセンスされています。
-   </div>
-</div>
-</mt:BlogIfCCLicense>
-​</pre>
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-01-04.png]]
+
