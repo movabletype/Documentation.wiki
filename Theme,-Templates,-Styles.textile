@@ -24,6 +24,7 @@ h2. Templates, modules
 * "Case 102743":http://bugs.movabletype.org/default.asp?102743 Make globalizing templates easily
 * "Case 82265":http://bugs.movabletype.org/default.asp?82265 Support a default blog for context in system pages where no blog context exists
 * "Case 101216":http://bugs.movabletype.org/default.asp?101216 App will only display system templates defined in the default template set 
+* "case 105772":http://bugs.movabletype.org/default.asp?105772 Change Publish Settings in bulk by a list action on Manage Templates
 
 h2. Template Editor
 
