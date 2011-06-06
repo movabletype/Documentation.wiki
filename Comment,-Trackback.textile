@@ -6,6 +6,8 @@
  * "FogBugz 79310: New Comment Template's message":http://bugs.movabletype.org/default.asp?79310 
  * "Case 100443":http://bugs.movabletype.org/default.asp?100443 Add automatic fallback from Ajax to 'normal' methods in all default templates
  * "Case 104152":http://bugs.movabletype.org/default.asp?104152 Hide "comments" widget on "Create Entry/Page" when the comment is disabled 
+* "FogBugz 105774: Edit "Date Commented" when editing a comment":http://bugs.movabletype.org/default.asp?105774
+* "FogBugz 100657: [patch] Make commenter login work over AdminCGI, so it supports https":http://bugs.movabletype.org/default.asp?100657
 
 h2. Privacy
 
