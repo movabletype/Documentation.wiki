@@ -13,6 +13,7 @@ h2. Feature requests
 * "Case 47519":http://bugs.movabletype.org/default.asp?47519 Implement Rich Text Media/Asset Integration
 * "Case 103638":http://bugs.movabletype.org/default.asp?103638 New WYSIWYG editor
 * "Case 51525":http://bugs.movabletype.org/default.asp?51525 Remove Rich text warning pop-up 
+* "105749":http://bugs.movabletype.org/default.asp?105749 Lock the order of fields on Edit Enrty/Page screen.
 
 h2. For developer
 
