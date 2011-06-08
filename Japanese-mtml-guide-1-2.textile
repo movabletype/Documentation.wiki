@@ -26,6 +26,10 @@ h1. +ウィジェット「ホームページウィジェットグループ」+
 
 h1. +ウィジェット「購読」+
 
+RSSフィードによってブログを購読するための物です。また、検索結果のページではその検索結果をRSSフィードで出力し、検索キーワードの出てくる記事をチェックする事ができます。
+
+このウィジェットでは、 [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]] 、 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] 、 [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] 、 [[&lt;$mt:Link$&gt;|http://www.movabletype.jp/documentation/appendices/tags/link.html]] 、 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]] 、 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchmaxresults.html]] 、 [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]] 、 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] 、 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] タグが使われております。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-02.png]]
 
 h1. +ウィジェット「アイテム」+
