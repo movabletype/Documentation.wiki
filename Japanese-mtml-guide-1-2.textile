@@ -4,16 +4,30 @@ h1. ウィジェット「ホームページウィジェットグループ」「�
 
 h1. +はじめに+
 
+今回は&lt;$mt:Include$&gt;タグや、その他のブロックタグについてウィジェットを参考に解説していきます。
+
 h1. +ウィジェット「ホームページウィジェットグループ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-01.png]]
 
 h1. +ウィジェット「購読」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-02.png]]
+
 h1. +ウィジェット「アイテム」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-03.png]]
 
 h1. +ウィジェット「タグクラウド」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-04.png]]
+
 h1. +ウィジェット「最近のコメント」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-05.png]]
+
 h1. +ウィジェット「最近のブログ記事」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-06.png]]
 
 h1. +まとめ+
