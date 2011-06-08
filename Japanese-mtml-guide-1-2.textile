@@ -8,6 +8,8 @@ h1. +はじめに+
 
 h1. +ウィジェット「ホームページウィジェットグループ」+
 
+このウィジェットでは、 [[&lt;mt:if&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]] 、 [[&lt;$mt:Include$&gt;|http://www.movabletype.jp/documentation/appendices/tags/include.html]] タグが使われており、ウィジェットとして「最近のコメント」「最近のブログ記事」「アイテム」「タグクラウド」がインクルードされています。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-01.png]]
 
 h1. +ウィジェット「購読」+
