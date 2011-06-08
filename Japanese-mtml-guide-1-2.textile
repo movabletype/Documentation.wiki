@@ -45,7 +45,7 @@ RSSフィードによってブログを購読するための物です。また�
 * ７行目 [[&lt;mt:IfTagSearch&gt;tag&lt;mt:else&gt;search&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
 ** ブログ記事の検索の場合に実行する条件タグです。タグでの検索時に囲まれた内容を処理します。
 *** タグでの検索時には @tag@ を、そうでない場合 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] により、@search@を表示します。
-*** [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] は条件文（ここでは [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;]] ）が合わなかった場合に処理されます。
+*** [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] は条件文（ここでは [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] ）が合わなかった場合に処理されます。
 * ７行目 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
 ** 検索する条件 (文字列) を表示します。
 ** ここではグローバルモディファイア @encode_url="1"@ を付けて正しいURLになるように文字列を変更します。
