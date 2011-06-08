@@ -8,9 +8,21 @@ h1. +はじめに+
 
 h1. +ウィジェット「ホームページウィジェットグループ」+
 
+メインインデックスのテンプレートにだけ表示されるように制御されているウィジェットです。
+
 このウィジェットでは、 [[&lt;mt:if&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]] 、 [[&lt;$mt:Include$&gt;|http://www.movabletype.jp/documentation/appendices/tags/include.html]] タグが使われており、ウィジェットとして「最近のコメント」「最近のブログ記事」「アイテム」「タグクラウド」がインクルードされています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-01.png]]
+
+* １～３行目の [[&lt;mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
+** このタグは指定した範囲について、処理を行わないブロックタグです。
+** 今回のようにコメントとして利用したり、MTタグやHTMLの文言を表示させないようにする事ができます。
+* ４～９行目の [[&lt;mt:if&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** @name@ 指定で @main_index@ を指定しているため、このウィジェットがメインインデックスで処理されるときのみ、このブロックタグの内容が表示されます。
+* ５～８行目の [[&lt;$mt:Include$&gt;|http://www.movabletype.jp/documentation/appendices/tags/include.html]]
+** テンプレートモジュールや、外部ファイルを読み込むときに使うタグです。モディファイア module や file などにより、読み込む対象を指定します。widget モディファイアを利用すれば、ウィジェット単体の読み込みも行えます。
+** 外部ファイルを更新しても、サイトの再構築をしない限り、更新は適用されません。再構築せずに更新を反映するためには、ダイナミックパブリッシングを利用するか、SSI や PHP のインクルードを利用します。
+*** @widget@ 指定がされているため、「最近のコメント」「最近のブログ記事」「アイテム」「タグクラウド」ウィジェットが順に読み込まれ処理されます。
 
 h1. +ウィジェット「購読」+
 
