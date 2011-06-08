@@ -58,7 +58,7 @@ RSSフィードによってブログを購読するための物です。また�
 * ７行目 [[&lt;mt:IfTagSearch&gt;「&lt;$mt:SearchString$&gt;」の検索結果を購読&lt;mt:Else&gt;タグ「&lt;$mt:SearchString$&gt;」を購読&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
 ** 先ほどと同じくタグでの検索時に @「<$mt:SearchString$>」の検索結果を購読@ を表示し、それ以外の場合 @タグ「<$mt:SearchString$>」を購読@ を表示します。
 *** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
-* ７行目 [[&lt;mt:IfTagSearch&gt;タグ「&lt;$mt:SearchString$&gt;」のフィード&lt;mt:Else&gt;「&lt;$mt:SearchString$&gt;」を検索した結果のフィード&lt;/mt:IfTagSearch&gt;|]]
+* ７行目 [[&lt;mt:IfTagSearch&gt;タグ「&lt;$mt:SearchString$&gt;」のフィード&lt;mt:Else&gt;「&lt;$mt:SearchString$&gt;」を検索した結果のフィード&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
 ** 先ほどと同じくタグでの検索時に @タグ「<$mt:SearchString$>」のフィード@ を表示し、それ以外の場合 @「<$mt:SearchString$>」を検索した結果のフィード@ を表示します。
 *** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
 
