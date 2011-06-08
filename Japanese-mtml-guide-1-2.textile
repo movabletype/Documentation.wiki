@@ -28,7 +28,7 @@ h1. +ウィジェット「購読」+
 
 RSSフィードによってブログを購読するための物です。また、検索結果のページではその検索結果をRSSフィードで出力し、検索キーワードの出てくる記事をチェックする事ができます。
 
-このウィジェットでは、 [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]] 、 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] 、 [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] 、 [[&lt;$mt:Link$&gt;|http://www.movabletype.jp/documentation/appendices/tags/link.html]] 、 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]] 、 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchmaxresults.html]] 、 [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]] 、 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] 、 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] タグが使われています。
+このウィジェットでは、 [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]] 、 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] 、 [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] 、 [[&lt;$mt:Link$&gt;|http://www.movabletype.jp/documentation/appendices/tags/link.html]] 、 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]] 、 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]] 、 [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]] 、 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] 、 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]] タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-02.png]]
 
@@ -50,6 +50,17 @@ RSSフィードによってブログを購読するための物です。また�
 ** 検索する条件 (文字列) を表示します。
 ** ここではグローバルモディファイア @encode_url="1"@ を付けて正しいURLになるように文字列を変更します。
 *** グローバルモディファイアについては、[[グローバルモディファイアリファレンス|http://www.movabletype.jp/documentation/appendices/modifiers/]] を参考にしてください。
+* ７行目 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
+** 検索対象のブログのブログ ID を、カンマ区切りで表示します。
+* ７行目 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
+** 環境設定ファイル (mt-config.cgi) で設定されている環境変数 SearchMaxResults の値を出力します。
+** MTMaxResults とほぼ同じ働きをしますが、MTSearchMaxResults は、環境変数 SearchMaxResults で設定した件数以外は出力しません。
+* ７行目 [[&lt;mt:IfTagSearch&gt;「&lt;$mt:SearchString$&gt;」の検索結果を購読&lt;mt:Else&gt;タグ「&lt;$mt:SearchString$&gt;」を購読&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
+** 先ほどと同じくタグでの検索時に @「&lt;$mt:SearchString$&gt;」の検索結果を購読@ を表示し、それ以外の場合 @タグ「&lt;$mt:SearchString$&gt;」を購読@ を表示します。
+*** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
+* ７行目 [[&lt;mt:IfTagSearch&gt;タグ「&lt;$mt:SearchString$&gt;」のフィード&lt;mt:Else&gt;「&lt;$mt:SearchString$&gt;」を検索した結果のフィード&lt;/mt:IfTagSearch&gt;|]]
+** 先ほどと同じくタグでの検索時に @タグ「&lt;$mt:SearchString$&gt;」のフィード@ を表示し、それ以外の場合 @「&lt;$mt:SearchString$&gt;」を検索した結果のフィード@ を表示します。
+*** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
 
 h1. +ウィジェット「アイテム」+
 
