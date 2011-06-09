@@ -120,6 +120,20 @@ h1. +ウィジェット「タグクラウド」+
 
 h1. +ウィジェット「最近のコメント」+
 
+最新のコメントを最大１０件表示するウィジェットです。
+
+このウィジェットでは、
+[[&lt;mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+[[&lt;mt:Comments&gt;|http://www.movabletype.jp/documentation/appendices/tags/comments.html]]
+[[&lt;mt:CommentsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsheader.html]]
+[[&lt;$mt:CommentAuthor$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentauthor.html]]
+[[&lt;$mt:CommentBody$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentbody.html]]
+[[&lt;$mt:CommentLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentlink.html]]
+[[&lt;mt:CommentEntry&gt;|http://www.movabletype.jp/documentation/appendices/tags/commententry.html]]
+[[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
+[[&lt;mt:CommentsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsfooter.html]]
+が、利用されています。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-05.png]]
 
 h1. +ウィジェット「最近のブログ記事」+
