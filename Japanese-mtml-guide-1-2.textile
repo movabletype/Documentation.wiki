@@ -93,6 +93,17 @@ h1. +ウィジェット「アイテム」+
 
 h1. +ウィジェット「タグクラウド」+
 
+登録されているタグの使用頻度を視覚的（サイズの大小）にあらわして列挙するウィジェットです。
+
+このウィジェットは、
+[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+[[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
+[[&lt;$mt:TagRank$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagrank.html]]
+[[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
+[[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
+が利用されています。
+
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-04.png]]
 
 h1. +ウィジェット「最近のコメント」+
