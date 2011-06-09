@@ -147,7 +147,7 @@ h1. +ウィジェット「最近のコメント」+
 *** コメント元のブログ記事の内容を表示するためのブロックタグです。この中ではブログ記事に関係するタグを使うことができます。
 *** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
 **** ブログ記事のタイトルを表示します。
-* [[&lt;mt:CommentsFooter&gt;～&lt;/mt:CommentsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsfooter.html]]
+* １０行目～１４行目 [[&lt;mt:CommentsFooter&gt;～&lt;/mt:CommentsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsfooter.html]]
 ** コメントの一覧で最後のときだけ実行する条件タグです。最後のときブロックの内容を実行、表示します。
 
 h1. +ウィジェット「最近のブログ記事」+
