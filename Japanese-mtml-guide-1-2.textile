@@ -64,6 +64,19 @@ RSSフィードによってブログを購読するための物です。また�
 
 h1. +ウィジェット「アイテム」+
 
+登録した画像を最新から１０枚取り出し、サムネールと画像へのリンクを付加して表示するウィジェットです。
+
+このウィジェットでは、
+[[&lt;mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+[[&lt;$mt:AssetLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetlabel.html]]
+[[&lt;mt:Assets&gt;|http://www.movabletype.jp/documentation/appendices/tags/assets.html]]
+[[&lt;mt:AssetsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsheader.html]]
+[[&lt;mt:AssetsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsfooter.html]]
+[[&lt;$mt:AssetThumbnailURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetthumbnailurl.html]]
+[[&lt;$mt:AssetURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/asseturl.html]]
+が、利用されています。
+
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-03.png]]
 
 h1. +ウィジェット「タグクラウド」+
