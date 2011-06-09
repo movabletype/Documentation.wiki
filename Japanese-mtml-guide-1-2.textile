@@ -36,31 +36,31 @@ RSSフィードによってブログを購読するための物です。また�
 ** @name="search_results"@ としているため、検索結果のページの場合だけブロックの中が処理されます。
 * ６行目～８行目  [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
 ** @tag="SearchString"@ としているため、検索結果があった場合だけブロックの中が処理されます。
-* ７行目 [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]]
-** システムが利用する HTML ファイルを置いたディレクトリを表示します。環境設定ファイル (mt-config.cgi) の StaticWebPath の値を表示します。
-* ７行目 [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
-** システムの CGI プログラムを配置したパスを表示します。環境設定ファイル (mt-config.cgi) の CGIPath の値を表示します。
-* ７行目 [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
-** ブログの検索 CGI プログラムのファイル名を表示します。MTCGIPath と組み合わせることで、プログラムへのパスを生成できます。
-* ７行目 [[&lt;mt:IfTagSearch&gt;tag&lt;mt:else&gt;search&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
-** ブログ記事の検索の場合に実行する条件タグです。タグでの検索時に囲まれた内容を処理します。
-*** タグでの検索時には @tag@ を、そうでない場合 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] により、 @search@ を表示します。
-*** [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] は条件文（ここでは [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] ）が合わなかった場合に処理されます。
-* ７行目 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
-** 検索する条件 (文字列) を表示します。
-** ここではグローバルモディファイア @encode_url="1"@ を付けて正しいURLになるように文字列を変更します。
-*** グローバルモディファイアについては、[[グローバルモディファイアリファレンス|http://www.movabletype.jp/documentation/appendices/modifiers/]] を参考にしてください。
-* ７行目 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
-** 検索対象のブログのブログ ID を、カンマ区切りで表示します。
-* ７行目 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
-** 環境設定ファイル (mt-config.cgi) で設定されている環境変数 SearchMaxResults の値を出力します。
-** MTMaxResults とほぼ同じ働きをしますが、MTSearchMaxResults は、環境変数 SearchMaxResults で設定した件数以外は出力しません。
-* ７行目 [[&lt;mt:IfTagSearch&gt;「&lt;$mt:SearchString$&gt;」の検索結果を購読&lt;mt:Else&gt;タグ「&lt;$mt:SearchString$&gt;」を購読&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
-** 先ほどと同じくタグでの検索時に @「<$mt:SearchString$>」の検索結果を購読@ を表示し、それ以外の場合 @タグ「<$mt:SearchString$>」を購読@ を表示します。
-*** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
-* ７行目 [[&lt;mt:IfTagSearch&gt;タグ「&lt;$mt:SearchString$&gt;」のフィード&lt;mt:Else&gt;「&lt;$mt:SearchString$&gt;」を検索した結果のフィード&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
-** 先ほどと同じくタグでの検索時に @タグ「<$mt:SearchString$>」のフィード@ を表示し、それ以外の場合 @「<$mt:SearchString$>」を検索した結果のフィード@ を表示します。
-*** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
+* ７行目
+** [[&lt;$mt:StaticWebPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/staticwebpath.html]]
+*** システムが利用する HTML ファイルを置いたディレクトリを表示します。環境設定ファイル (mt-config.cgi) の StaticWebPath の値を表示します。
+** [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
+*** システムの CGI プログラムを配置したパスを表示します。環境設定ファイル (mt-config.cgi) の CGIPath の値を表示します。
+** [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
+*** ブログの検索 CGI プログラムのファイル名を表示します。MTCGIPath と組み合わせることで、プログラムへのパスを生成できます。
+** [[&lt;mt:IfTagSearch&gt;tag&lt;mt:else&gt;search&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
+*** ブログ記事の検索の場合に実行する条件タグです。タグでの検索時に囲まれた内容を処理します。
+**** タグでの検索時には @tag@ を、そうでない場合 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] により、 @search@ を表示します。
+**** [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] は条件文（ここでは [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] ）が合わなかった場合に処理されます。
+** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
+*** 検索する条件 (文字列) を表示します。
+*** ここではグローバルモディファイア @encode_url="1"@ を付けて正しいURLになるように文字列を変更します。
+**** グローバルモディファイアについては、[[グローバルモディファイアリファレンス|http://www.movabletype.jp/documentation/appendices/modifiers/]] を参考にしてください。
+** [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
+*** 検索対象のブログのブログ ID を、カンマ区切りで表示します。
+** [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
+*** 環境設定ファイル (mt-config.cgi) で設定されている環境変数 SearchMaxResults の値を出力します。
+** [[&lt;mt:IfTagSearch&gt;「&lt;$mt:SearchString$&gt;」の検索結果を購読&lt;mt:Else&gt;タグ「&lt;$mt:SearchString$&gt;」を購読&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
+*** 先ほどと同じくタグでの検索時に @「<$mt:SearchString$>」の検索結果を購読@ を表示し、それ以外の場合 @タグ「<$mt:SearchString$>」を購読@ を表示します。
+**** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
+** [[&lt;mt:IfTagSearch&gt;タグ「&lt;$mt:SearchString$&gt;」のフィード&lt;mt:Else&gt;「&lt;$mt:SearchString$&gt;」を検索した結果のフィード&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
+*** 先ほどと同じくタグでの検索時に @タグ「<$mt:SearchString$>」のフィード@ を表示し、それ以外の場合 @「<$mt:SearchString$>」を検索した結果のフィード@ を表示します。
+**** [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] は上述のように、検索する条件 (文字列) を表示します。
 
 h1. +ウィジェット「アイテム」+
 
