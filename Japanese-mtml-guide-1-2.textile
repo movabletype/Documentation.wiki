@@ -74,7 +74,7 @@ h1. +ウィジェット「アイテム」+
 ** @tag="AssetCount"@ が指定されているため、アイテムがある場合に内部の処理を行います。
 * ２行目～１５行目 [[&lt;mt:Assets&gt;～&lt;/mt:Assets&gt;|http://www.movabletype.jp/documentation/appendices/tags/assets.html]]
 ** ブログのアイテム一覧のためのブロックタグです。モディファイアを指定することで、特定の条件にあてはまるアイテムだけを抜き出すことや、日付順で指定した数のアイテムを一覧することができます。
-** ここではモディファイアとして、 @type="image"@ として画像を対象に、 @lastn=”10”@ として最新１０件を取得し、取得された分ループ処理を行います。
+** ここではモディファイアとして、 @type="image"@ として画像を対象に、 @lastn="10"@ として最新１０件を取得し、取得された分ループ処理を行います。
 * ３行目～８行目 [[&lt;mt:AssetsHeader&gt;～&lt;/mt:AssetsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsheader.html]]
 ** MTAssets ブロックタグの中で、最初にだけ実行する条件タグです。
 ** ここではウィジェットの先頭部分を作成し、 @<ul>@ タグのスタートまで表示します。
@@ -84,7 +84,7 @@ h1. +ウィジェット「アイテム」+
 *** これによりサムネールをクリックするとオリジナルサイズの画像が表示されます。
 ** [[&lt;$mt:AssetThumbnailURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetthumbnailurl.html]]
 *** MTAssetThumbnailLink がサムネイルを表示する img 要素を表示するのに対し、MTAssetThumbnailURL はサムネイルの URL のみを表示します。
-*** @height=70@ と指定されているので、画像のサムネイルの高さを７０pxで出力します。
+*** @height="70"@ と指定されているので、画像のサムネイルの高さを７０pxで出力します。
 ** [[&lt;$mt:AssetLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetlabel.html]]
 *** アイテムをアップロードする際に設定したラベルを表示します。
 * １０行目～１４行目 [[&lt;mt:AssetsFooter&gt;～&lt;/mt:AssetsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsfooter.html]]
