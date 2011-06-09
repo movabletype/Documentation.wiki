@@ -96,15 +96,30 @@ h1. +ウィジェット「タグクラウド」+
 登録されているタグの使用頻度を視覚的（サイズの大小）にあらわして列挙するウィジェットです。
 
 このウィジェットは、
-[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-[[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
-[[&lt;$mt:TagRank$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagrank.html]]
 [[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
+[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+[[&lt;$mt:TagRank$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagrank.html]]
 [[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
+[[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
 が利用されています。
 
-
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-04.png]]
+
+* １行目～１４行目 [[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
+** タグ一覧を表示するためのブロックタグです。
+** モディファイアとして @top="20"@ が指定されているため、登録されているタグの上位２０個が対象となりループします。
+* ２行目～７行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** モディファイアとして @name="__first__"@ が指定されているのでタグのループ中１回目だけ、この間の処理が行われます。
+** 表示されるのはウィジェットのヘッダと @<ul>@ タグまでです。
+* ８行目
+** [[&lt;$mt:TagRank$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagrank.html]]
+*** 特定のタグの頻度を表示します。数値が小さい方が頻度が高くなります。
+*** モディファイアとして @max="10"@ がしていされていて、頻度の基準値を指定します。
+** [[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
+*** 特定のブログ内で、特定のタグを付加したコンテンツを検索するためのリンクです。
+*** モディファイアとして @encode_js="1"@ が指定されているので、Java Script内で利用可能な文字列に変換します。
+** [[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
+*** タグの名前を表示します。
 
 h1. +ウィジェット「最近のコメント」+
 
