@@ -66,15 +66,7 @@ h1. +ウィジェット「アイテム」+
 
 登録した画像を最新から１０枚取り出し、サムネールと画像へのリンクを付加して表示するウィジェットです。
 
-このウィジェットでは、
-[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-[[&lt;mt:Assets&gt;～&lt;/mt:Assets&gt;|http://www.movabletype.jp/documentation/appendices/tags/assets.html]]
-[[&lt;mt:AssetsHeader&gt;～&lt;/mt:AssetsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsheader.html]]
-[[&lt;$mt:AssetURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/asseturl.html]]
-[[&lt;$mt:AssetThumbnailURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetthumbnailurl.html]]
-[[&lt;$mt:AssetLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetlabel.html]]
-[[&lt;mt:AssetsFooter&gt;～&lt;/mt:AssetsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsfooter.html]]
-が、利用されています。
+このウィジェットでは、[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Assets&gt;～&lt;/mt:Assets&gt;|http://www.movabletype.jp/documentation/appendices/tags/assets.html]] 、 [[&lt;mt:AssetsHeader&gt;～&lt;/mt:AssetsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsheader.html]] 、 [[&lt;$mt:AssetURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/asseturl.html]] 、 [[&lt;$mt:AssetThumbnailURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetthumbnailurl.html]] 、 [[&lt;$mt:AssetLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetlabel.html]] 、 [[&lt;mt:AssetsFooter&gt;～&lt;/mt:AssetsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsfooter.html]] が、利用されています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-03.png]]
 
@@ -82,7 +74,7 @@ h1. +ウィジェット「アイテム」+
 ** @tag="AssetCount"@ が指定されているため、アイテムがある場合に内部の処理を行います。
 * ２行目～１５行目 [[&lt;mt:Assets&gt;～&lt;/mt:Assets&gt;|http://www.movabletype.jp/documentation/appendices/tags/assets.html]]
 ** ブログのアイテム一覧のためのブロックタグです。モディファイアを指定することで、特定の条件にあてはまるアイテムだけを抜き出すことや、日付順で指定した数のアイテムを一覧することができます。
-** ここではモディファイアとして、 @type="image"@ として画像を対象に、 @lastn=10@ として最新１０件を取得し、取得された分ループ処理を行います。
+** ここではモディファイアとして、 @type="image"@ として画像を対象に、 @lastn=”10”@ として最新１０件を取得し、取得された分ループ処理を行います。
 * ３行目～８行目 [[&lt;mt:AssetsHeader&gt;～&lt;/mt:AssetsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/assetsheader.html]]
 ** MTAssets ブロックタグの中で、最初にだけ実行する条件タグです。
 ** ここではウィジェットの先頭部分を作成し、 @<ul>@ タグのスタートまで表示します。
