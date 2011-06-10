@@ -193,4 +193,4 @@ h1. +まとめ+
 
 これらの利用により、複雑な処理が出来るようになります。
 
-もっと知りたい方は [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] を参考にしてみてください。
+もっと知りたい方は [[&lt;mt:If&gt;タグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/if.html]] を参考にしてみてください。
