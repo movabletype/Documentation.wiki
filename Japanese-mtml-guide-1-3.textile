@@ -1,0 +1,31 @@
+h1. ウィジェット「ユーザーアーカイブ」「ユーザー月別アーカイブ」「日付ベースのカテゴリアーカイブ」「日付ベースのユーザーアーカイブ」「月別アーカイブ」「月別アーカイブ(ドロップダウン)」「検索」
+
+h1.+ ウィジェット「ユーザーアーカイブ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-01.png]]
+
+h1. +ウィジェット「ユーザー月別アーカイブ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-02.png]]
+
+h1. +ウィジェット「日付ベースのカテゴリアーカイブ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-03.png]]
+
+h1. +ウィジェット「日付ベースのユーザーアーカイブ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-04.png]]
+
+h1. +ウィジェット「月別アーカイブ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-05.png]]
+
+h1. +ウィジェット「月別アーカイブ(ドロップダウン)」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-06.png]]
+
+h1. +ウィジェット「検索」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-07.png]]
+
+h1. +まとめ+
