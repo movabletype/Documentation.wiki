@@ -174,7 +174,7 @@ h1. +ウィジェット「最近のブログ記事」+
 *** カテゴリアーカイブのように複数のブログ記事が掲載されるページでも、目的のブログ記事にリンクできます。
 ** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
 *** ブログ記事のタイトルを表示します。 
-* １０行目～１４行目 [[&lt;mt:EntriesFooter&gt;～&lt;/mt:EntriesFooter&gt;http://www.movabletype.jp/documentation/appendices/tags/entriesfooter.html|]]
+* １０行目～１４行目 [[&lt;mt:EntriesFooter&gt;～&lt;/mt:EntriesFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesfooter.html]]
 ** MTEntries ブロックタグの中で、最後のブログ記事のときだけ実行するブロックタグです。
 
 h1. +まとめ+
