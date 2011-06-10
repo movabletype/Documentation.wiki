@@ -1,6 +1,6 @@
 h1. ウィジェット「ユーザーアーカイブ」「ユーザー月別アーカイブ」「日付ベースのカテゴリアーカイブ」「日付ベースのユーザーアーカイブ」「月別アーカイブ」「月別アーカイブ(ドロップダウン)」「検索」
 
-h1. + ウィジェット「ユーザーアーカイブ」+
+h1. +ウィジェット「ユーザーアーカイブ」+
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-01.png]]
 
