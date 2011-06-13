@@ -35,7 +35,7 @@ h1. +ウィジェット「ユーザーアーカイブ」+
 ** [[&lt;$mt:ArchiveCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivecount.html]]
 *** ブログ記事一覧アーカイブのブログ記事数を表示します。
 * １０行目～１４行目 [[&lt;mt:ArchiveListFooter&gt;～&lt;/mt:ArchiveListFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelistfooter.html]]
-** MTArchives タグの中で、最後にだけ実行する条件タグです。
+** MTArchives タグの中で、最後にだけ実行する条件タグです。最後のときだけ処理されます。
 
 h1. +ウィジェット「ユーザー月別アーカイブ」+
 
