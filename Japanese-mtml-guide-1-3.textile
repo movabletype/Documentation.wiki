@@ -53,7 +53,13 @@ h1. +ウィジェット「ユーザー月別アーカイブ」+
 
 h1. +ウィジェット「日付ベースのカテゴリアーカイブ」+
 
+年別（ @archive_type="Category-Yearly"@ ）、月別（ @archive_type="Category-Monthly"@ ）、週別（ @archive_type="Category-Weekly"@ ）、日別（ @archive_type="Category-Daily"@ ）のカテゴリーアーカイブが設定されている場合に一覧を表示します。
+
+それ以外は「ユーザーアーカイブ」「ユーザー月別アーカイブ」と大きな変わりはありません。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-03.png]]
+
+詳細は省略します。
 
 h1. +ウィジェット「日付ベースのユーザーアーカイブ」+
 
