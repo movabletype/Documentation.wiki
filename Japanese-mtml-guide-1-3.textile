@@ -109,12 +109,11 @@ h1. +ウィジェット「検索」+
 [[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]]
 [[&lt;mt:Ignore&gt;～&lt;/mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
-
 [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
-[[&lt;$mt:TagCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagcount.html]]
-[[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
 [[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
 [[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
+[[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
+[[&lt;$mt:TagCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagcount.html]]
  タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-07.png]]
@@ -136,9 +135,21 @@ h1. +ウィジェット「検索」+
 ** @name="search_results"@ 検索結果ページでない場合、処理を行います。
 *** １６行目 [[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]]
 **** ブログの ID 番号を表示します。ブログには 1, 2, 3... といった正の整数の ID 番号が割り当てられます (必ずしも1から始まる連番になるわけではありません)。
-* １６行目 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
+* １８行目 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
 ** 環境設定ファイル (mt-config.cgi) で設定されている環境変数 SearchMaxResults の値（検索時最大出力件数）を出力します。
-
-
+* ２３行目～３６行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** @name="search_results"@ 検索結果ページだった場合、内部の処理を行います。
+* ２４行目～３５行目 [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
+** ブログ記事の検索の場合に実行する条件タグです。タグでの検索時に囲まれた内容を処理します。
+* ２９行目～３１行目 [[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
+** タグ一覧を表示するためのブロックタグです。
+* ３０行目
+** [[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
+*** 特定のブログ内で、特定のタグを付加したコンテンツを検索するためのリンクです。
+*** @encode_js="1"@ としているので、Java Scriptで利用するのに問題のある文字をエンコードします。
+** [[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
+*** 特定のタグの名前を表示します。
+** [[&lt;$mt:TagCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagcount.html]]
+*** 特定のブログ内で、指定したタグが設定されたブログ記事数を表示します。
 
 h1. +まとめ+
