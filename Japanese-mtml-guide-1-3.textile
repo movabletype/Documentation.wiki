@@ -23,7 +23,7 @@ h1. +ウィジェット「ユーザーアーカイブ」+
 ** アーカイブの一覧を表示するためのブロックタグです。モディファイア archive_type で、表示するアーカイブの種類を指定できます。
 ** ここでは @archive_type="Author"@ に設定されているので、ユーザー別にリストされます。
 * ３行目～８行目 [[&lt;mt:ArchiveListHeader&gt;～&lt;/mt:ArchiveListHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelistheader.html]]
-** MTArchives タグの中で、最初にだけ実行する条件タグです。
+** MTArchives タグの中で、最初にだけ実行する条件タグです。最初のとき内部が処理されます。
 * ９行目
 ** [[&lt;$mt:ArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelink.html]]
 *** ブログ記事一覧アーカイブの絶対 URL を表示します。ブログ記事一覧アーカイブへのリンクを作るときに使います。
