@@ -18,7 +18,7 @@ h1. +ウィジェット「ユーザーアーカイブ」+
 
 * １行目～１６行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
 ** 指定したアーカイブの種類が有効のときに実行する条件タグです。モディファイア archive_type を指定することで、アーカイブの種類を選択できます。
-** ここでは @archive_type="Author"@ を指定しているので、内部が処理されます。
+** ここでは @archive_type="Author"@ を指定しているので、ユーザーアーカイブが設定されている場合、内部が処理されます。
 * ２行目～１５行目 [[&lt;mt:ArchiveList&gt;～&lt;/mt:ArchiveList&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelist.html]]
 ** アーカイブの一覧を表示するためのブロックタグです。モディファイア archive_type で、表示するアーカイブの種類を指定できます。
 ** ここでは @archive_type="Author"@ に設定されているので、ユーザー別にリストされます。
