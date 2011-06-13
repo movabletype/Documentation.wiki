@@ -73,11 +73,27 @@ h1. +ウィジェット「日付ベースのユーザーアーカイブ」+
 
 h1. +ウィジェット「月別アーカイブ」+
 
+月別アーカイブ一覧です。 ５行目で@<$mt:ArchiveTypeLabel$>@ が使われていますが、 @archive_type="Monthly"@ の指定がされているため、「月別」と表示されます。
+
+それ以外は「ユーザーアーカイブ」と大きな差はありません。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-05.png]]
+
+詳細は省略します。
 
 h1. +ウィジェット「月別アーカイブ(ドロップダウン)」+
 
+上述した「月別アーカイブ」ウィジェットのドロップダウン版です。ページ上で縦幅を取らないためコンパクトに出来るのが利点です。
+
+基本的には「月別アーカイブ」と同じなので、ここではJava Scriptの解説を行います。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-06.png]]
+
+* ７行目 @<select onchange="nav(this)">@ で、プルダウンメニューで変更を行ったら @nav(this)@ 関数を呼びます。この @this@ はプルダウンメニュー自体を指します。
+* １７行目 関数 @function nav(sel)@ が呼ばれます。
+* １８行目 プルダウンが選択されていなかったら、何もせずに関数を抜けます。
+* １９行目 プルダウンで選択された行数（ @sel.selectedIndex@ ）を、 @sel.options[]@ で指定する事で選択されたオプションのオブジェクト（ @opt@ ）が取得できます。
+* ２０行目～２１行目 @opt@ が存在し、 @opt.value@ も値がある場合、ページを @opt.value@ で指定されたURLに移動します。
 
 h1. +ウィジェット「検索」+
 
