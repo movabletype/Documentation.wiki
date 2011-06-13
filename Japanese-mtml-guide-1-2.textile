@@ -154,7 +154,7 @@ h1. +ウィジェット「最近のブログ記事」+
 
 最近のブログ記事を新しい物順に１０件表示するウィジェットです。
 
-このウィジェットには、[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] 、 [[&lt;mt:EntriesHeader&gt;～&lt;/mt:EntriesHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesheader.html]] 、 [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]] 、 [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]] 、 [[&lt;mt:EntriesFooter&gt;～&lt;/mt:EntriesFooter&gt;http://www.movabletype.jp/documentation/appendices/tags/entriesfooter.html|]] 、 が、利用されています。
+このウィジェットには、[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] 、 [[&lt;mt:EntriesHeader&gt;～&lt;/mt:EntriesHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesheader.html]] 、 [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]] 、 [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]] 、 [[&lt;mt:EntriesFooter&gt;～&lt;/mt:EntriesFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesfooter.html]] 、 が、利用されています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-02-06.png]]
 
