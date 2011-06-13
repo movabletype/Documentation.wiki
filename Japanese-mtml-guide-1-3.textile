@@ -45,7 +45,7 @@ h1. +ウィジェット「ユーザー月別アーカイブ」+
 
 モディファイアが @archive_type="Author-Monthly"@ になっている事で「ユーザー月別アーカイブ」が利用されているときだけ処理が行われます。
 
-@<$mt:AuthorDisplayName encode_html="1"$>@ はユーザーのプロフィール設定で入力した『表示する名前』の内容を表示します。
+@<$mt:AuthorDisplayName encode_html="1"$>@ はユーザーのプロフィール設定で入力した『表示する名前』の内容を表示します。モディファイアに @encode_html="1"@ が付いている事でHTMLタグを文字列として表示できるようにHTMLエンコードして表示します。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-02.png]]
 
