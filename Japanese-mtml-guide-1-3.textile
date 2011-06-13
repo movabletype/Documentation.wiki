@@ -99,22 +99,7 @@ h1. +ウィジェット「検索」+
 
 検索を行うウィジェットです。
 
-このウィジェットでは、 
-[[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
-[[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
-[[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
-[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-[[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
-[[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
-[[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]]
-[[&lt;mt:Ignore&gt;～&lt;/mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
-[[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
-[[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
-[[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
-[[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
-[[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
-[[&lt;$mt:TagCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagcount.html]]
- タグが使われています。
+このウィジェットでは、 [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]] 、 [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]] 、 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]] 、 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] 、 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]] 、 [[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]] 、 [[&lt;mt:Ignore&gt;～&lt;/mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]] 、 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]] 、 [[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]] 、 [[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]] 、 [[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]] 、 [[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]] 、 [[&lt;$mt:TagCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagcount.html]] 、  タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-07.png]]
 
