@@ -12,37 +12,29 @@ h1. +ウィジェット「ユーザーアーカイブ」+
 
 アーカイブタイプをユーザーに設定したアーカイブ一覧です。タグは「最近のブログ記事」ウィジェットと近い構成になっています。
 
-このウィジェットでは、 
-[[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|]]
-[[&lt;mt:ArchiveList&gt;～&lt;/mt:ArchiveList&gt;|]]
-[[&lt;mt:ArchiveListHeader&gt;～&lt;/mt:ArchiveListHeader&gt;|]]
-[[&lt;$mt:ArchiveLink$&gt;|]]
-[[&lt;$mt:ArchiveTitle$&gt;|]]
-[[&lt;$mt:ArchiveCount$&gt;|]]
-[[&lt;mt:ArchiveListFooter&gt;～&lt;/mt:ArchiveListFooter&gt;|]]
- がインクルードされています
+このウィジェットでは、 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]] 、 [[&lt;mt:ArchiveList&gt;～&lt;/mt:ArchiveList&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelist.html]] 、 [[&lt;mt:ArchiveListHeader&gt;～&lt;/mt:ArchiveListHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelistheader.html]] 、 [[&lt;$mt:ArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelink.html]] 、 [[&lt;$mt:ArchiveTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivetitle.html]] 、 [[&lt;$mt:ArchiveCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivecount.html]] 、 [[&lt;mt:ArchiveListFooter&gt;～&lt;/mt:ArchiveListFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelistfooter.html]] がインクルードされています
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-01.png]]
 
-* １行目～１６行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|]]
+* １行目～１６行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
 ** 指定したアーカイブの種類が有効のときに実行する条件タグです。モディファイア archive_type を指定することで、アーカイブの種類を選択できます。
 ** ここでは @archive_type="Author"@ を指定しているので、内部が処理されます。
-* ２行目～１５行目 [[&lt;mt:ArchiveList&gt;～&lt;/mt:ArchiveList&gt;|]]
+* ２行目～１５行目 [[&lt;mt:ArchiveList&gt;～&lt;/mt:ArchiveList&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelist.html]]
 ** アーカイブの一覧を表示するためのブロックタグです。モディファイア archive_type で、表示するアーカイブの種類を指定できます。
 ** ここでは @archive_type="Author"@ に設定されているので、ユーザー別にリストされます。
-* ３行目～８行目 [[&lt;mt:ArchiveListHeader&gt;～&lt;/mt:ArchiveListHeader&gt;|]]
+* ３行目～８行目 [[&lt;mt:ArchiveListHeader&gt;～&lt;/mt:ArchiveListHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelistheader.html]]
 ** MTArchives タグの中で、最初にだけ実行する条件タグです。
 * ９行目
-** [[&lt;$mt:ArchiveLink$&gt;|]]
+** [[&lt;$mt:ArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelink.html]]
 *** ブログ記事一覧アーカイブの絶対 URL を表示します。ブログ記事一覧アーカイブへのリンクを作るときに使います。
 *** MTArchiveList ブロックの中か、アーカイブに関連したテンプレートで使用できます。表示する URL は、MTArchiveList ブロックの設定 (モディファイア) やテンプレートに準じます。
 *** MTArchiveList ブロックに @archive_type="Author"@ と設定しているため、ブロックの中ではユーザーアーカイブの URL を表示します。
-** [[&lt;$mt:ArchiveTitle$&gt;|]]
+** [[&lt;$mt:ArchiveTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivetitle.html]]
 *** ブログ記事一覧アーカイブのタイトルを表示します。表示されるタイトルは、アーカイブの種類に依存します。
 *** MTArchiveList ブロックに @archive_type="Author"@ モディファイアを設定したブロックの中では、ユーザー名を表示します。
-** [[&lt;$mt:ArchiveCount$&gt;|]]
+** [[&lt;$mt:ArchiveCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivecount.html]]
 *** ブログ記事一覧アーカイブのブログ記事数を表示します。
-* １０行目～１４行目 [[&lt;mt:ArchiveListFooter&gt;～&lt;/mt:ArchiveListFooter&gt;|]]
+* １０行目～１４行目 [[&lt;mt:ArchiveListFooter&gt;～&lt;/mt:ArchiveListFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelistfooter.html]]
 ** MTArchives タグの中で、最後にだけ実行する条件タグです。
 
 h1. +ウィジェット「ユーザー月別アーカイブ」+
