@@ -100,16 +100,17 @@ h1. +ウィジェット「検索」+
 検索を行うウィジェットです。
 
 このウィジェットでは、 
-[[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]]
 [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
-[[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
-[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-[[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
-[[&lt;mt:Ignore&gt;～&lt;/mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
-[[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
-[[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchmaxresults.html]]
 [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
+[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+[[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
+[[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
+[[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]]
+[[&lt;mt:Ignore&gt;～&lt;/mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
+[[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
+
+[[&lt;mt:IfTagSearch&gt;～&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
 [[&lt;$mt:TagCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagcount.html]]
 [[&lt;$mt:TagName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagname.html]]
 [[&lt;mt:Tags&gt;～&lt;/mt:Tags&gt;|http://www.movabletype.jp/documentation/appendices/tags/tags.html]]
@@ -117,5 +118,27 @@ h1. +ウィジェット「検索」+
  タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-03-07.png]]
+
+* ４行目
+** [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
+*** システムの CGI プログラムを配置したパスを表示します。環境設定ファイル (mt-config.cgi) の CGIPath の値を表示します。
+** [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
+*** ブログの検索 CGI プログラムのファイル名を表示します。MTCGIPath と組み合わせることで、プログラムへのパスを生成できます。
+* ５行目 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
+** 検索する条件 (文字列) を表示します。
+* ６行目～１５行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] [[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
+** @name="search_results"@ 検索結果ページだった場合、内部の処理を行います。
+** ７行目 [[&lt;$mt:SearchIncludeBlogs$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchincludeblogs.html]]
+*** 検索対象のブログのブログ ID を、カンマ区切りで表示します。
+** ８行目～１４行目 [[&lt;mt:Ignore&gt;～&lt;/mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
+*** 指定した範囲について、処理を行わないブロックタグです。ここではコメントアウトの手段として利用されています。（旧検索用のMTタグ）
+* １５行目～１７行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] [[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
+** @name="search_results"@ 検索結果ページでない場合、処理を行います。
+*** １６行目 [[&lt;$mt:BlogID$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogid.html]]
+**** ブログの ID 番号を表示します。ブログには 1, 2, 3... といった正の整数の ID 番号が割り当てられます (必ずしも1から始まる連番になるわけではありません)。
+* １６行目 [[&lt;$mt:SearchMaxResults$&gt;|http://www.movabletype.jp/documentation/appendices/tags/mtsearchmaxresults.html]]
+** 環境設定ファイル (mt-config.cgi) で設定されている環境変数 SearchMaxResults の値（検索時最大出力件数）を出力します。
+
+
 
 h1. +まとめ+
