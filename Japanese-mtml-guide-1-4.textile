@@ -6,16 +6,30 @@ h1. +はじめに+
 
 h1. +「アーカイブウィジェットグループ」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-01.png]]
+
 h1. +「カテゴリアーカイブ」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-02.png]]
 
 h1. +「カテゴリ月別アーカイブ」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-03.png]]
+
 h1. +「カレンダー」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-04.png]]
 
 h1. +「サインイン」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-05.png]]
+
 h1. +「ページ一覧」+
 
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-06.png]]
+
 h1. +「About」+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-07.png]]
 
 h1. +まとめ+
