@@ -38,12 +38,12 @@ h1. +「カテゴリアーカイブ」+
 [[&lt;$mt:CategoryDescription$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorydescription.html]]
 [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
-[[&lt;mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-[[&lt;mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
-[[&lt;mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]]
-[[&lt;mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]]
+[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+[[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
+[[&lt;mt:SubCatIsFirst&gt;～&lt;/mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]]
+[[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]]
 [[&lt;$mt:SubCatsRecurse$&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatsrecurse.html]]
-[[&lt;mt:TopLevelCategories&gt;|http://www.movabletype.jp/documentation/appendices/tags/toplevelcategories.html]]
+[[&lt;mt:TopLevelCategories&gt;～&lt;/mt:TopLevelCategories&gt;|http://www.movabletype.jp/documentation/appendices/tags/toplevelcategories.html]]
 タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-02.png]]
