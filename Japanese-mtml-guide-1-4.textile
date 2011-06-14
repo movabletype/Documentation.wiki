@@ -10,16 +10,25 @@ h1. +「アーカイブウィジェットグループ」+
 
 コメントにも書かれていますが、アーカイブの種類に応じて異なる内容を表示するように設定されたウィジェットです。
 
-このウィジェットでは、 
-[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-[[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
-[[&lt;mt:Ignore&gt;～&lt;mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
-[[&lt;$mt:Include$&gt;|http://www.movabletype.jp/documentation/appendices/tags/include.html]]
- タグが使われています。
+このウィジェットでは、 [[&lt;mt:Ignore&gt;～&lt;mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]] 、 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]] 、 [[&lt;$mt:Include$&gt;|http://www.movabletype.jp/documentation/appendices/tags/include.html]] 、  タグが使われています。
+
+また、 「カテゴリ月別アーカイブ」「カテゴリアーカイブ」「月別アーカイブ」がインクルードされています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-01.png]]
 
+* １行目～３行目 [[&lt;mt:Ignore&gt;～&lt;mt:Ignore&gt;|http://www.movabletype.jp/documentation/appendices/tags/ignore.html]]
+** 指定した範囲について、処理を行わないブロックタグです。
+** ここではコメントアウトのために利用され「アーカイブの種類に応じて異なる内容を表示するように設定されたウィジェットです。（後略）」と注意書きがされています。
+* ４行目～８行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** モディファイアに @name="category_archive"@ と指定されているので、出力されるページがカテゴリアーカイブの場合内部を処理します。
+* ５行目～７行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
+** 指定したアーカイブの種類が有効のときに実行する条件タグです。
+** モディファイア @archive_type="Category-Monthly"@ が設定されているので、カテゴリ月別アーカイブが有効な場合に内部を処理します。
+* ６行目 [[&lt;$mt:Include$&gt;|http://www.movabletype.jp/documentation/appendices/tags/include.html]]
+** テンプレートモジュールや、外部ファイルを読み込みます。
+** ここではモディファイアに @widget="カテゴリ月別アーカイブ"@ と書かれているので、「カテゴリ月別アーカイブ」ウィジェットを読み込みます。
 
+９行目～１４行目は対象が「カテゴリアーカイブ」と「月別アーカイブ」に変更されています。詳細は省略します。
 
 h1. +「カテゴリアーカイブ」+
 
