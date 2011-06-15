@@ -58,7 +58,7 @@ h1. +「カテゴリアーカイブ」+
 ** カテゴリの一覧の中で、現在のサブカテゴリがそのレベルにおいて最初にリストされているときに実行する条件タグです。
 ** 最初のリストの際、７行目ではリスト開始のための @<ul>@ タグが表示されます。
 * ９行目～１３行目 [[&lt;mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] ～ [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] ～ [[&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-** @<if>@ @<else>@ 文です。モディファイアに @tag="CategoryCount"@ が指定されているので、処理中のカテゴリを使っているエントリーがあるかカウントし存在すれば、 @<else>@ 以前を、存在しない場合は @<else>@ 以降を処理します。
+** @<mt:If>@ @<mt:Else>@ 文です。モディファイアに @tag="CategoryCount"@ が指定されているので、処理中のカテゴリを使っているエントリーがあるかカウントし存在すれば、 @<else>@ 以前を、存在しない場合は @<mt:Else>@ 以降を処理します。
 *** １０行目 カテゴリを使っている場合
 **** [[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]]
 ***** カテゴリアーカイブの URL を表示します。
