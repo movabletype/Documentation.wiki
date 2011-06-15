@@ -154,25 +154,24 @@ h1. +「About」+
 このウィジェットは 
 [[&lt;mt:unless&gt;～&lt;/mt:unless&gt;|http://www.movabletype.jp/documentation/appendices/tags/unless.html]]
 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-
-[[&lt;$mt:ArchiveDate$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivedate.html]]
-[[&lt;$mt:ArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelink.html]]
-[[&lt;mt:ArchiveNext&gt;～&lt;/mt:ArchiveNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivenext.html]]
-[[&lt;mt:ArchivePrevious&gt;～&lt;/mt:ArchivePrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/archiveprevious.html]]
-[[&lt;$mt:ArchiveTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivetitle.html]]
-[[&lt;$mt:AuthorDisplayName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/authordisplayname.html]]
-[[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]]
-[[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]]
-[[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
-[[&lt;mt:CategoryNext&gt;～&lt;/mt:CategoryNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorynext.html]]
-[[&lt;mt:CategoryPrevious&gt;～&lt;/mt:CategoryPrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryprevious.html]]
-[[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
 [[&lt;$mt:EntryAuthorLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entryauthorlink.html]]
 [[&lt;$mt:EntryDate$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrydate.html]]
-[[&lt;mt:EntryNext&gt;～&lt;/mt:EntryNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrynext.html]]
-[[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
 [[&lt;mt:EntryPrevious&gt;～&lt;/mt:EntryPrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/entryprevious.html]]
+[[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
 [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
+[[&lt;mt:EntryNext&gt;～&lt;/mt:EntryNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrynext.html]]
+[[&lt;$mt:ArchiveDate$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivedate.html]]
+[[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
+[[&lt;$mt:ArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelink.html]]
+[[&lt;$mt:ArchiveTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivetitle.html]]
+[[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
+[[&lt;mt:CategoryPrevious&gt;～&lt;/mt:CategoryPrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryprevious.html]]
+[[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]]
+[[&lt;mt:CategoryNext&gt;～&lt;/mt:CategoryNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorynext.html]]
+[[&lt;$mt:AuthorDisplayName$&gt;|http://www.movabletype.jp/documentation/appendices/tags/authordisplayname.html]]
+[[&lt;mt:ArchivePrevious&gt;～&lt;/mt:ArchivePrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/archiveprevious.html]]
+[[&lt;mt:ArchiveNext&gt;～&lt;/mt:ArchiveNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivenext.html]]
+[[&lt;$mt:BlogURL$&gt;|http://www.movabletype.jp/documentation/appendices/tags/blogurl.html]]
 [[&lt;$mt:Link$&gt;|http://www.movabletype.jp/documentation/appendices/tags/link.html]]
 タグが使われています。
 
@@ -181,7 +180,40 @@ h1. +「About」+
 * １行目～７６行目 [[&lt;mt:unless&gt;～&lt;/mt:unless&gt;|http://www.movabletype.jp/documentation/appendices/tags/unless.html]]
 ** @<mt:unless>@ タグは、 @<mt:If>@ タグと逆の動作をし、条件文が合わなかった場合に内部を処理します。
 ** ここではモディファイアに @name="main_index"@ が指定されているため、ページがメインインデックス以外の場合に内部を処理します。
-* ４行目～６行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-** 
+* ４行目～６行目 [[&lt;mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] ～ [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] ～ [[&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** モディファイアに @name="entry_template"@ が設定されているため、ブログ記事だった場合「このブログ記事について」と表示されます。
+** それ以外の場合、７行目～９行目でモディファイアが @name="archive_template"@ と指定されているので、アーカイブテンプレートだった場合「このアーカイブについて」と表示されます。
+** これらに合わず １１行目～１３行目で、モディファイア @name="archive_index"@ が指定されているため、アーカイブインデックスだった場合「このページについて」と表示されます。
+* １６行目～１８行目で、モディファイア @name="archive_index"@ が指定されているので、アーカイブインデックスだった場合「このページには過去に書かれたすべてのコンテンツが含まれています。」と表示されます。
+* １９行目～２７行目で、モディファイア @name="entry_template"@ が指定されているのでブログ記事だった場合、内部が処理されます。
+** ２０行目
+*** [[&lt;$mt:EntryAuthorLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entryauthorlink.html]]
+**** ブログ記事の作成者へのリンクを表示します。このリンクには、作成者のログイン名ではなく、表示名が表示されることに注意してください。ユーザー設定で表示名の設定が無い場合、何も表示されません。
+**** ブログ記事作成者のプロフィールに URL が入力されていれば URL へのリンクが、またメールアドレスが入力されていたら、メールアドレスへのリンクが付加されます。両方とも入力されていないときは、リンクは付加されません。
+*** [[&lt;$mt:EntryDate$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrydate.html]]
+**** ブログ記事の作成日時を表示します。
+**** モディファイアに @format="%x %X"@ が指定され、日付の言語が投稿指定で「日本語」に指定されているため、「20xx年xx月xx日 xx:xx」と表示されます。
+** ２１行目～２３行目 [[&lt;mt:EntryPrevious&gt;～&lt;/mt:EntryPrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/entryprevious.html]]
+*** 現在のブログ記事の前のブログ記事の内容を表示するためのブロックタグです。
+**** ２２行目
+***** [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
+****** ブログ記事アーカイブの絶対 URL を表示します。
+***** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
+****** ブログ記事のタイトルを表示します。
+****** モディファイアに @remove_html="1"@ と書かれているため、HTMLタグを消去します。
+** ２４行目～２６行目 [[&lt;mt:EntryNext&gt;～&lt;/mt:EntryNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrynext.html]]
+*** 現在のブログ記事の次のブログ記事の内容を表示するためのブロックタグです。
+**** ２５行目
+***** [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
+****** ブログ記事アーカイブの絶対 URL を表示します。
+***** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
+****** ブログ記事のタイトルを表示します。
+****** モディファイアに @remove_html="1"@ と書かれているため、HTMLタグを消去します。
+
+この後、「カテゴリーアーカイブ」、「ユーザーアーカイブ」、「日・週・月・年別のアーカイブ」、「アーカイブインデックス」に場合分けされて処理が行われます。詳細は省略します。
 
 h1. +まとめ+
+
+今回出てきた中で特に注目していただきたいのは、 @<mt:unless>～</mt:unless>@ です。今までの、 @<mt:If>@ @<mt:Else>@ と合わせて、MTMLで良く利用されるタグです。
+
+これら条件分岐タグを組み合わせる事で色々な処理を行う事が可能となります。
