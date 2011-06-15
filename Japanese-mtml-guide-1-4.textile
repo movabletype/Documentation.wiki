@@ -95,9 +95,8 @@ h1. +「カレンダー」+
 [[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
 [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
 [[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
-
-[[&lt;mt:CalendarIfBlank&gt;～&lt;/mt:CalendarIfBlank&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifblank.html]]
 [[&lt;mt:CalendarIfNoEntries&gt;～&lt;/mt:CalendarIfNoEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifnoentries.html]]
+[[&lt;mt:CalendarIfBlank&gt;～&lt;/mt:CalendarIfBlank&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifblank.html]]
 [[&lt;mt:CalendarWeekFooter&gt;～&lt;/mt:CalendarWeekFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekfooter.html]]
 タグが使われています。
 
@@ -122,7 +121,15 @@ h1. +「カレンダー」+
 ******* ブログ記事アーカイブの絶対 URL を表示します。
 ****** [[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
 ******* カレンダーの日付を表示します。
-
+* ２５行目～２７行目 [[&lt;mt:CalendarIfNoEntries&gt;～&lt;/mt:CalendarIfNoEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifnoentries.html]]
+** ブログ記事が投稿されてない日のみ処理する条件タグです。
+*** ２６行目 [[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
+**** カレンダーの日付を表示します。
+* ２８行目 [[&lt;mt:CalendarIfBlank&gt;～&lt;/mt:CalendarIfBlank&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifblank.html]]
+** カレンダーのセルが空白のとき (セル番号が設定されない) のときに実行する条件タグです。
+** ここでは @&nbsp;@ （空白文字）が表示されます。
+* ３０行目～３２行目 [[&lt;mt:CalendarWeekFooter&gt;～&lt;/mt:CalendarWeekFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekfooter.html]]
+** 週の終わりのときに実行する条件タグです。カレンダーを表組みにするとき、</tr> タグの出力に利用します。
 
 h1. +「サインイン」+
 
