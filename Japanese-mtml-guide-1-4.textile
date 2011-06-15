@@ -76,7 +76,7 @@ h1. +「カテゴリ月別アーカイブ」+
 
 違っているのは @<mt:IfArchiveTypeEnabled>@ などのモディファイアに @archive_type="Category-Monthly"@ 設定してあるため、「カテゴリ月別アーカイブ」が作成されている時だけ処理されます。
 
-他にもCSSの暮らすなどが違っています。
+他にもCSSのクラスなどが違っています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-03.png]]
 
