@@ -32,7 +32,7 @@ h1. +「アーカイブウィジェットグループ」+
 
 h1. +「カテゴリアーカイブ」+
 
-このウィジェットでは、 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]] [[&lt;mt:TopLevelCategories&gt;～&lt;/mt:TopLevelCategories&gt;|http://www.movabletype.jp/documentation/appendices/tags/toplevelcategories.html]] [[&lt;mt:SubCatIsFirst&gt;～&lt;/mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]] [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]  [[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]] [[&lt;$mt:CategoryDescription$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorydescription.html]] [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]] [[&lt;$mt:CategoryCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorycount.html]] [[&lt;$mt:SubCatsRecurse$&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatsrecurse.html]] [[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]] タグが使われています。
+このウィジェットでは、 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]] 、 [[&lt;mt:TopLevelCategories&gt;～&lt;/mt:TopLevelCategories&gt;|http://www.movabletype.jp/documentation/appendices/tags/toplevelcategories.html]] 、 [[&lt;mt:SubCatIsFirst&gt;～&lt;/mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]] 、 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] 、 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] 、  [[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]] 、 [[&lt;$mt:CategoryDescription$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorydescription.html]] 、  [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]] 、 [[&lt;$mt:CategoryCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorycount.html]] 、  [[&lt;$mt:SubCatsRecurse$&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatsrecurse.html]] 、 [[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]] タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-02.png]]
 
@@ -83,6 +83,20 @@ h1. +「カテゴリ月別アーカイブ」+
 詳細は省略します。
 
 h1. +「カレンダー」+
+
+このウィジェットは 
+[[&lt;mt:Calendar&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendar.html]]
+[[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
+[[&lt;mt:CalendarIfBlank&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifblank.html]]
+[[&lt;mt:CalendarIfEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifentries.html]]
+[[&lt;mt:CalendarIfNoEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifnoentries.html]]
+[[&lt;mt:CalendarWeekFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekfooter.html]]
+[[&lt;mt:CalendarWeekHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekheader.html]]
+[[&lt;$mt:Date$&gt;|http://www.movabletype.jp/documentation/appendices/tags/date.html]]
+[[&lt;mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
+[[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
+[[&lt;mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
+タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-04.png]]
 
