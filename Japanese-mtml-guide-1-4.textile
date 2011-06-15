@@ -84,21 +84,45 @@ h1. +「カテゴリ月別アーカイブ」+
 
 h1. +「カレンダー」+
 
+カレンダーを表示するウィジェットです。再構築した時点での月が表示され、ブログ記事が書かれている日はブログ記事アーカイブへのリンクが張られます。
+
 このウィジェットは 
-[[&lt;mt:Calendar&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendar.html]]
-[[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
-[[&lt;mt:CalendarIfBlank&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifblank.html]]
-[[&lt;mt:CalendarIfEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifentries.html]]
-[[&lt;mt:CalendarIfNoEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifnoentries.html]]
-[[&lt;mt:CalendarWeekFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekfooter.html]]
-[[&lt;mt:CalendarWeekHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekheader.html]]
+[[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
 [[&lt;$mt:Date$&gt;|http://www.movabletype.jp/documentation/appendices/tags/date.html]]
-[[&lt;mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
+[[&lt;mt:Calendar&gt;～&lt;/mt:Calendar&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendar.html]]
+[[&lt;mt:CalendarWeekHeader&gt;～&lt;/mt:CalendarWeekHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekheader.html]]
+[[&lt;mt:CalendarIfEntries&gt;～&lt;/mt:CalendarIfEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifentries.html]]
+[[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
 [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
-[[&lt;mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
+[[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
+
+[[&lt;mt:CalendarIfBlank&gt;～&lt;/mt:CalendarIfBlank&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifblank.html]]
+[[&lt;mt:CalendarIfNoEntries&gt;～&lt;/mt:CalendarIfNoEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifnoentries.html]]
+[[&lt;mt:CalendarWeekFooter&gt;～&lt;/mt:CalendarWeekFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekfooter.html]]
 タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-04.png]]
+
+* １行目～３７行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
+** これも指定されたアーカイブタイプであれば２行目～３６行目の内部処理を行うコンディショナルタグです。
+** モディファイアとして初めて @archive_type="Individual"@ が指定されています。これはブログ記事アーカイブが利用されている（デフォルト）場合に内部処理を実行します。
+* ３行目 [[&lt;$mt:Date$&gt;|http://www.movabletype.jp/documentation/appendices/tags/date.html]]
+** 再構築した日時を表示します。更新日時を表示したいときに利用します。
+** モディファイアに @format="%B %Y"@ と書かれているので「20xx月xx日」と表示されます。これは日付の言語が投稿設定で「日本語」に設定されているためです。他の言語にすると表示も変わります。
+* １５行目～３３行目 [[&lt;mt:Calendar&gt;～&lt;/mt:Calendar&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendar.html]]
+** 一ケ月分のカレンダーを表示するためのブロックタグです。
+* １６行目～１８行目 [[&lt;mt:CalendarWeekHeader&gt;～&lt;/mt:CalendarWeekHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarweekheader.html]]
+** 週の始まりのときに実行する条件タグです。カレンダーを表組みにするとき、&lt;tr&gt; タグの出力に利用します。
+* ２０行目～２４行目 [[&lt;mt:CalendarIfEntries&gt;～&lt;/mt:CalendarIfEntries&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarifentries.html]]
+** ブログ記事が投稿された日のみ処理する条件タグです。カレンダーを表組みで表示するときに、ブログ記事が投稿された日のみに、日付アーカイブのリンクを付加したい場合に利用できます。
+*** ２１行目～２３行目 [[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
+**** 対象の日のブログ記事を１件取得（ @lastn="1"@ ）します。
+***** ２２行目
+****** [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
+******* ブログ記事アーカイブの絶対 URL を表示します。
+****** [[&lt;$mt:CalendarDay$&gt;|http://www.movabletype.jp/documentation/appendices/tags/calendarday.html]]
+******* カレンダーの日付を表示します。
+
 
 h1. +「サインイン」+
 
