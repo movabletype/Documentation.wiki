@@ -58,8 +58,7 @@ h1. +「カテゴリアーカイブ」+
 * ６行目～８行目 [[&lt;mt:SubCatIsFirst&gt;～&lt;/mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]]
 ** カテゴリの一覧の中で、現在のサブカテゴリがそのレベルにおいて最初にリストされているときに実行する条件タグです。
 ** 最初のリストの際、７行目ではリスト開始のための @<ul>@ タグが表示されます。
-** ９行目～１３行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
- [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
+** ９行目～１３行目 [[&lt;mt:If&gt;&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] ～ [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] ～ [[&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
 
 
 h1. +「カテゴリ月別アーカイブ」+
