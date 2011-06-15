@@ -123,11 +123,7 @@ h1. +「サインイン」+
 
 サインイン機能を実現するウィジェットです。
 
-このウィジェットは
-[[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
-[[&lt;$mt:CommentScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentscript.html]]
-[[&lt;mt:IfRegistrationAllowed&gt;～&lt;/mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]]
-タグが使われています。
+このウィジェットは[[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]] 、 [[&lt;$mt:CommentScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentscript.html]] 、 [[&lt;mt:IfRegistrationAllowed&gt;～&lt;/mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]] タグが使われています。
 
 ここでは、MTMLの解説は簡単にし、Java Scriptの説明を行います。
 
