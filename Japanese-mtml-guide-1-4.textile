@@ -42,9 +42,8 @@ h1. +「カテゴリアーカイブ」+
 [[&lt;$mt:CategoryDescription$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorydescription.html]]
 [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
 [[&lt;$mt:CategoryCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorycount.html]]
-
-[[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]]
 [[&lt;$mt:SubCatsRecurse$&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatsrecurse.html]]
+[[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]]
 タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-02.png]]
@@ -71,8 +70,16 @@ h1. +「カテゴリアーカイブ」+
 ******* カテゴリ名を表示します。
 ****** [[&lt;$mt:CategoryCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorycount.html]]
 ******* カテゴリに含まれるブログ記事の件数を表示します。
-*** １２行目 [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
-
+*** １２行目 カテゴリをつかっていない場合
+**** [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
+***** カテゴリ名を表示します。アーカイブもないためリンクや件数などの装飾はありません。
+* １４行目 [[&lt;$mt:SubCatsRecurse$&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatsrecurse.html]]
+** 現在のカテゴリに属するサブカテゴリの MTSubCategories ブロックを再帰的に表示します。
+** @<ul><li>～</li></ul>@ の形で表示されます。
+* １５行目、 @</li>@ でタグを閉じています。
+* １６行目～１８行目 [[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]]
+** カテゴリの一覧の中で、現在のサブカテゴリがそのレベルにおいて最後にリストされているときに実行する条件タグです。
+** ここでは @</ul>@ タグで、リスト表示を閉じるために利用しています。
 
 h1. +「カテゴリ月別アーカイブ」+
 
