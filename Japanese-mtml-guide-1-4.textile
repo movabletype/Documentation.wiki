@@ -72,7 +72,13 @@ h1. +「カテゴリアーカイブ」+
 
 h1. +「カテゴリ月別アーカイブ」+
 
+ユーザー月別アーカイブと基本的にはおなじ構成です。
+
+違っているのは @<mt:IfArchiveTypeEnabled>@ のモディファイアに @archive_type="Category-Monthly"@ 設定してあるため、「カテゴリ月別アーカイブ」が作成されている時だけ処理されます。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-03.png]]
+
+詳細は省略します。
 
 h1. +「カレンダー」+
 
