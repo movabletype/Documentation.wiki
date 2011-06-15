@@ -50,7 +50,7 @@ h1. +「カテゴリアーカイブ」+
 
 * １行目～２２行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
 ** もう何度も出てきましたが、対象のアーカイブタイプが有効のときに内部（２行目～２１行目）の処理をします。
-** ここではモディファイアに @archive_type="Category"@ が設定されているので、カテゴリーアーカイブだった場合に処理を行います。
+** ここではモディファイアに @archive_type="Category"@ が設定されているので、カテゴリーアーカイブが有効だった場合に処理を行います。
 * ５行目～１９行目 [[&lt;mt:TopLevelCategories&gt;～&lt;/mt:TopLevelCategories&gt;|http://www.movabletype.jp/documentation/appendices/tags/toplevelcategories.html]]
 ** 現在のカテゴリに関わりなく、最上位のカテゴリからサブカテゴリを含めたリストを表示するブロックタグです。
 ** トップレベルカテゴリを順にループさせ、６行目～１９行目までを処理します。
