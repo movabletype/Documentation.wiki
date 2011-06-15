@@ -139,7 +139,13 @@ h1. +「サインイン」+
 
 h1. +「ページ一覧」+
 
+ウェブページ一覧を表示するウィジェットです。
+
+実装はカテゴリアーカイブとほぼ同等です。
+
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-06.png]]
+
+詳細は省略します。
 
 h1. +「About」+
 
