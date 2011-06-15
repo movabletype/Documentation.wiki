@@ -38,10 +38,10 @@ h1. +「カテゴリアーカイブ」+
 [[&lt;mt:SubCatIsFirst&gt;～&lt;/mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]]
 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
-
 [[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]]
-[[&lt;$mt:CategoryCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorycount.html]]
 [[&lt;$mt:CategoryDescription$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorydescription.html]]
+
+[[&lt;$mt:CategoryCount$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorycount.html]]
 [[&lt;$mt:CategoryLabel$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorylabel.html]]
 [[&lt;mt:SubCatIsLast&gt;～&lt;/mt:SubCatIsLast&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatislast.html]]
 [[&lt;$mt:SubCatsRecurse$&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatsrecurse.html]]
@@ -58,8 +58,15 @@ h1. +「カテゴリアーカイブ」+
 * ６行目～８行目 [[&lt;mt:SubCatIsFirst&gt;～&lt;/mt:SubCatIsFirst&gt;|http://www.movabletype.jp/documentation/appendices/tags/subcatisfirst.html]]
 ** カテゴリの一覧の中で、現在のサブカテゴリがそのレベルにおいて最初にリストされているときに実行する条件タグです。
 ** 最初のリストの際、７行目ではリスト開始のための @<ul>@ タグが表示されます。
-** ９行目～１３行目 [[&lt;mt:If&gt;&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] ～ [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] ～ [[&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
-
+* ９行目～１３行目 [[&lt;mt:If&gt;&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] ～ [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] ～ [[&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** @<if>@ @<else>@ 文です。モディファイアに @tag="CategoryCount"@ が指定されているので、処理中のカテゴリを使っているエントリーがあるかカウントし存在すれば、@<else>@ 以前を、存在しない場合は @<else>@ 以降を処理します。
+*** １０行目 カテゴリを使っている場合
+**** [[&lt;$mt:CategoryArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categoryarchivelink.html]]
+***** カテゴリアーカイブの URL を表示します。
+**** [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+***** モディファイアに @tag="CategoryDescription"@ が指定されているため、カテゴリの説明が書かれている場合は @title="<$mt:CategoryDescription remove_html="1" encode_html="1"$>"@ を処理します。
+****** [[&lt;$mt:CategoryDescription$&gt;|http://www.movabletype.jp/documentation/appendices/tags/categorydescription.html]]
+******* @<a>@ タグの @title@ にカテゴリの説明を設定します。
 
 h1. +「カテゴリ月別アーカイブ」+
 
