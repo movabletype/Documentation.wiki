@@ -152,6 +152,9 @@ h1. +「About」+
 メインインデックスページ以外で表示される各ページの概要を表示するウィジェットです。
 
 このウィジェットは 
+[[&lt;mt:unless&gt;～&lt;/mt:unless&gt;|http://www.movabletype.jp/documentation/appendices/tags/unless.html]]
+[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+
 [[&lt;$mt:ArchiveDate$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivedate.html]]
 [[&lt;$mt:ArchiveLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivelink.html]]
 [[&lt;mt:ArchiveNext&gt;～&lt;/mt:ArchiveNext&gt;|http://www.movabletype.jp/documentation/appendices/tags/archivenext.html]]
@@ -170,11 +173,15 @@ h1. +「About」+
 [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
 [[&lt;mt:EntryPrevious&gt;～&lt;/mt:EntryPrevious&gt;|http://www.movabletype.jp/documentation/appendices/tags/entryprevious.html]]
 [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
-[[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
 [[&lt;$mt:Link$&gt;|http://www.movabletype.jp/documentation/appendices/tags/link.html]]
-[[&lt;mt:unless&gt;～&lt;/mt:unless&gt;|http://www.movabletype.jp/documentation/appendices/tags/unless.html]]
 タグが使われています。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/01-04-07.png]]
+
+* １行目～７６行目 [[&lt;mt:unless&gt;～&lt;/mt:unless&gt;|http://www.movabletype.jp/documentation/appendices/tags/unless.html]]
+** @<mt:unless>@ タグは、 @<mt:If>@ タグと逆の動作をし、条件文が合わなかった場合に内部を処理します。
+** ここではモディファイアに @name="main_index"@ が指定されているため、ページがメインインデックス以外の場合に内部を処理します。
+* ４行目～６行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
+** 
 
 h1. +まとめ+
