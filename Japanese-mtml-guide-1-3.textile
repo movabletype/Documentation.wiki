@@ -107,7 +107,7 @@ h1. +ウィジェット「検索」+
 ** [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
 *** システムの CGI プログラムを配置したパスを表示します。環境設定ファイル (mt-config.cgi) の CGIPath の値を表示します。
 ** [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
-*** ブログの検索 CGI プログラムのファイル名を表示します。MTCGIPath と組み合わせることで、プログラムへのパスを生成できます。
+*** ブログの検索 CGI プログラムのファイル名を表示します。&lt;$mt:CGIPath$&gt;と組み合わせることで、プログラムへのパスを生成できます。
 * ５行目 [[&lt;$mt:SearchString$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchstring.html]]
 ** 検索する条件 (文字列) を表示します。
 * ６行目～１５行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]] [[&lt;mt:Else&gt;～&lt;/mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]]
