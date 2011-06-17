@@ -160,22 +160,22 @@ h1. +ウィジェット「最近のブログ記事」+
 
 * １行目～１６行目 [[&lt;mt:If&gt;～&lt;/mt:If&gt;|http://www.movabletype.jp/documentation/appendices/tags/if.html]]
 ** モディファイアとして @tag="BlogEntryCount"@ が指定されているので、そのブログにブログ記事がある場合に、ブロックの内容を実行、表示します。
-* ２行目～１５行目 [[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
-** ブログのブログ記事の一覧のためのブロックタグです。
-** モディファイアを指定することで、特定のカテゴリのブログ記事だけを抜き出すことや、日付順で指定した数のブログ記事を一覧することができます。
-** ブログ記事アーカイブ以外のテンプレートでブログ記事を表示するときは、MTEntries ブロックタグを使います。
-** モディファイアに @lastn="10"@ が指定されているため、最新１０件のブログ記事が処理されます。
-* ３行目～８行目 [[&lt;mt:EntriesHeader&gt;～&lt;/mt:EntriesHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesheader.html]]
-** MTEntries ブロックタグの中で、最初のブログ記事のときだけ実行するブロックタグです。ここでは、表題や @ul@ タグの開始タグなどを表示します。
-* ９行目
-** [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
-*** ブログ記事を含むアーカイブの絶対 URL を表示します。
-*** <$MTEntryLink$> ファンクションタグとの違いは、ブログ記事へのアンカーが付加される点です。
-*** カテゴリアーカイブのように複数のブログ記事が掲載されるページでも、目的のブログ記事にリンクできます。
-** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
-*** ブログ記事のタイトルを表示します。 
-* １０行目～１４行目 [[&lt;mt:EntriesFooter&gt;～&lt;/mt:EntriesFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesfooter.html]]
-** MTEntries ブロックタグの中で、最後のブログ記事のときだけ実行するブロックタグです。
+*** ２行目～１５行目 [[&lt;mt:Entries&gt;～&lt;/mt:Entries&gt;|http://www.movabletype.jp/documentation/appendices/tags/entries.html]]
+**** ブログのブログ記事の一覧のためのブロックタグです。
+**** モディファイアを指定することで、特定のカテゴリのブログ記事だけを抜き出すことや、日付順で指定した数のブログ記事を一覧することができます。
+**** ブログ記事アーカイブ以外のテンプレートでブログ記事を表示するときは、MTEntries ブロックタグを使います。
+**** モディファイアに @lastn="10"@ が指定されているため、最新１０件のブログ記事が処理されます。
+***** ３行目～８行目 [[&lt;mt:EntriesHeader&gt;～&lt;/mt:EntriesHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesheader.html]]
+****** MTEntries ブロックタグの中で、最初のブログ記事のときだけ実行するブロックタグです。ここでは、表題や @ul@ タグの開始タグなどを表示します。
+***** ９行目
+****** [[&lt;$mt:EntryPermalink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrypermalink.html]]
+******* ブログ記事を含むアーカイブの絶対 URL を表示します。
+******* <$MTEntryLink$> ファンクションタグとの違いは、ブログ記事へのアンカーが付加される点です。
+******* カテゴリアーカイブのように複数のブログ記事が掲載されるページでも、目的のブログ記事にリンクできます。
+****** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
+******* ブログ記事のタイトルを表示します。 
+***** １０行目～１４行目 [[&lt;mt:EntriesFooter&gt;～&lt;/mt:EntriesFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/entriesfooter.html]]
+****** MTEntries ブロックタグの中で、最後のブログ記事のときだけ実行するブロックタグです。
 
 h1. +まとめ+
 
