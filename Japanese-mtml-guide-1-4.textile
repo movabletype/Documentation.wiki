@@ -38,7 +38,7 @@ h1. +「カテゴリアーカイブ」+
 
 * １行目～２２行目 [[&lt;mt:IfArchiveTypeEnabled&gt;～&lt;/mt:IfArchiveTypeEnabled&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifarchivetypeenabled.html]]
 ** もう何度も出てきましたが、対象のアーカイブタイプが有効のときに内部（２行目～２１行目）の処理をします。
-** ここではモディファイアに @archive_type="Category"@ が設定されているので、カテゴリーアーカイブが有効だった場合に処理を行います。
+** ここではモディファイアに @archive_type="Category"@ が設定されているので、カテゴリアーカイブが有効だった場合に処理を行います。
 * ５行目～１９行目 [[&lt;mt:TopLevelCategories&gt;～&lt;/mt:TopLevelCategories&gt;|http://www.movabletype.jp/documentation/appendices/tags/toplevelcategories.html]]
 ** 現在のカテゴリに関わりなく、最上位のカテゴリからサブカテゴリを含めたリストを表示するブロックタグです。
 ** トップレベルカテゴリを順にループさせ、６行目～１９行目までを処理します。
@@ -188,7 +188,7 @@ h1. +「About」+
 ****** ブログ記事のタイトルを表示します。
 ****** モディファイアに @remove_html="1"@ と書かれているため、HTMLタグを消去します。
 
-この後、「カテゴリーアーカイブ」、「ユーザーアーカイブ」、「日・週・月・年別のアーカイブ」、「アーカイブインデックス」に場合分けされて処理が行われます。詳細は省略します。
+この後、「カテゴリアーカイブ」、「ユーザーアーカイブ」、「日・週・月・年別のアーカイブ」、「アーカイブインデックス」に場合分けされて処理が行われます。詳細は省略します。
 
 h1. +まとめ+
 
