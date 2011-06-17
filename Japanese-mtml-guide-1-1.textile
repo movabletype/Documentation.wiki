@@ -83,3 +83,5 @@ h2. タグの引数
 タグに引数を渡す事ができます。今回は [[&lt;mt:IfRegistrationAllowed&gt;&lt;/mt:IfRegistrationAllowed&gt;|http://www.movabletype.jp/documentation/appendices/tags/ifregistrationallowed.html]] に引数として @type="OpenID"@ を渡しています。
 
 MTタグにはこれ以外にも引数を渡しタグの挙動を制御したり、出力個数や順番などを変更するような引数を渡す事ができます。具体的な説明は実際に利用する段階でさせていただきます。
+
+また、 [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] も参考にして下さい。
