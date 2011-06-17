@@ -132,23 +132,23 @@ h1. +ウィジェット「最近のコメント」+
 **** コメントを表示するためのブロックタグです。コメントを表示するときは、このブロックタグの内側に記述します。
 **** また、モディファイア lastn で、表示するコメント数を指定できます。指定しないとき、すべてのコメントが表示されます。ここでは @lastn="10"@ と指定されているので、最大１０件のコメントが表示されます。
 **** モディファイア @sort_order="descend"@ が指定されているので、降順（新しい物から順）に表示されます。
-*** ３行目～８行目 [[&lt;mt:CommentsHeader&gt;～&lt;/mt:CommentsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsheader.html]]
-**** コメントの一覧で最初のときだけ実行する条件タグです。最初のときブロックタグの内容を実行、表示します。
-*** ９行目
-**** [[&lt;$mt:CommentAuthor$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentauthor.html]]
-***** コメントの投稿時に入力されたコメント投稿者の名前を表示します。モディファイア default を指定することで、無記名のときに表示する名前を指定できます。
-**** [[&lt;$mt:CommentBody$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentbody.html]]
-***** コメントの内容を表示します。
-***** モディファイアで @remove_html="1"@ と書かれているので、HTMLタグが削除されます。
-***** モディファイアで @words="10"@ が指定されているので、１０文字に制限されます。
-**** [[&lt;$mt:CommentLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentlink.html]]
-***** 投稿されたコメントへのパーマリンク URL を表示します。
-**** [[&lt;mt:CommentEntry&gt;～&lt;/mt:CommentEntry&gt;|http://www.movabletype.jp/documentation/appendices/tags/commententry.html]]
-***** コメント元のブログ記事の内容を表示するためのブロックタグです。この中ではブログ記事に関係するタグを使うことができます。
-***** [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
-****** ブログ記事のタイトルを表示します。
-*** １０行目～１４行目 [[&lt;mt:CommentsFooter&gt;～&lt;/mt:CommentsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsfooter.html]]
-**** コメントの一覧で最後のときだけ実行する条件タグです。最後のときブロックの内容を実行、表示します。
+***** ３行目～８行目 [[&lt;mt:CommentsHeader&gt;～&lt;/mt:CommentsHeader&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsheader.html]]
+****** コメントの一覧で最初のときだけ実行する条件タグです。最初のときブロックタグの内容を実行、表示します。
+***** ９行目
+****** [[&lt;$mt:CommentAuthor$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentauthor.html]]
+******* コメントの投稿時に入力されたコメント投稿者の名前を表示します。モディファイア default を指定することで、無記名のときに表示する名前を指定できます。
+****** [[&lt;$mt:CommentBody$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentbody.html]]
+******* コメントの内容を表示します。
+******* モディファイアで @remove_html="1"@ と書かれているので、HTMLタグが削除されます。
+******* モディファイアで @words="10"@ が指定されているので、１０文字に制限されます。
+****** [[&lt;$mt:CommentLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentlink.html]]
+******* 投稿されたコメントへのパーマリンク URL を表示します。
+****** [[&lt;mt:CommentEntry&gt;～&lt;/mt:CommentEntry&gt;|http://www.movabletype.jp/documentation/appendices/tags/commententry.html]]
+******* コメント元のブログ記事の内容を表示するためのブロックタグです。この中ではブログ記事に関係するタグを使うことができます。
+******* [[&lt;$mt:EntryTitle$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrytitle.html]]
+******** ブログ記事のタイトルを表示します。
+***** １０行目～１４行目 [[&lt;mt:CommentsFooter&gt;～&lt;/mt:CommentsFooter&gt;|http://www.movabletype.jp/documentation/appendices/tags/commentsfooter.html]]
+****** コメントの一覧で最後のときだけ実行する条件タグです。最後のときブロックの内容を実行、表示します。
 
 h1. +ウィジェット「最近のブログ記事」+
 
