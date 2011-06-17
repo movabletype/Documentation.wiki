@@ -108,7 +108,7 @@ h1. +ウィジェット「タグクラウド」+
 * ８行目
 ** [[&lt;$mt:TagRank$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagrank.html]]
 *** 特定のタグの頻度を表示します。数値が小さい方が頻度が高くなります。
-*** モディファイアとして @max="10"@ がしていされていて、頻度の基準値を指定します。
+*** モディファイアとして @max="10"@ が指定されていて、頻度の基準値を指定します。
 ** [[&lt;$mt:TagSearchLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/tagsearchlink.html]]
 *** 特定のブログ内で、特定のタグを付加したコンテンツを検索するためのリンクです。
 *** モディファイアとして @encode_js="1"@ が指定されているので、Java Script内で利用可能な文字列に変換します。
