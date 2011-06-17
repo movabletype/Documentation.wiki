@@ -42,7 +42,7 @@ RSSフィードによってブログを購読するための物です。また�
 **** [[&lt;$mt:CGIPath$&gt;|http://www.movabletype.jp/documentation/appendices/tags/cgipath.html]]
 ***** システムの CGI プログラムを配置したパスを表示します。環境設定ファイル (mt-config.cgi) の CGIPath の値を表示します。
 **** [[&lt;$mt:SearchScript$&gt;|http://www.movabletype.jp/documentation/appendices/tags/searchscript.html]]
-***** ブログの検索 CGI プログラムのファイル名を表示します。&lt;mt:CGIPath&gt; と組み合わせることで、プログラムへのパスを生成できます。
+***** ブログの検索 CGI プログラムのファイル名を表示します。&lt;$mt:CGIPath$&gt;と組み合わせることで、プログラムへのパスを生成できます。
 **** [[&lt;mt:IfTagSearch&gt;tag&lt;mt:else&gt;search&lt;/mt:IfTagSearch&gt;|http://www.movabletype.jp/documentation/appendices/tags/iftagsearch.html]]
 ***** ブログ記事の検索の場合に実行する条件タグです。タグでの検索時に囲まれた内容を処理します。
 ****** タグでの検索時には @tag@ を、そうでない場合 [[&lt;mt:Else&gt;|http://www.movabletype.jp/documentation/appendices/tags/else.html]] により、 @search@ を表示します。
