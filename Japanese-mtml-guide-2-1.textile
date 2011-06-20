@@ -111,4 +111,25 @@ h1. +&lt;mt:Unless&gt;+
 
 @<mt:If>@ と違い、条件が合わなかった場合にBを、それ以外の場合にAを処理します。
 
+h1. MTタグの記述方法について
+
+いくつかのタグについて記述方法を変える事ができます。
+
+* @<mt:SetVar>@ , @<mt:GetVar>@
+** どちらのタグも、 @<mt:Var>@ で書き換えができます。
+
+*修正前*
+
+<pre>
+<mt:SetVar name="foo" value="1" />
+<mt:GetVar name="foo">
+</pre>
+
+*修正後*
+
+<pre>
+<mt:Var name="foo" value="1" />
+<mt:Var name="foo">
+</pre>
+
 h1. まとめ
