@@ -40,6 +40,7 @@ foo=1
 bar=2
 hoge=3
 </mt:SetVars>
+</pre>
 
 h1. +&lt;mt:SetVarBlock&gt;+
 
