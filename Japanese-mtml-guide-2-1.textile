@@ -52,7 +52,7 @@ hoge=3
 
 h1. +&lt;mt:SetVarBlock&gt;+
 
-&lt;mt:SetVar&gt; はファンクションタグですが、そのブロックタグ版です。
+&lt;mt:SetVar&gt; はファンクションタグですが、そのブロックタグ版です。MTタグを利用する際や複数行にわたる値を設定するときに用います。
 
 <pre>
 <mt:SetVarBlock name="entry_id"><mt:EntryID /><mt:SetVarBlock>
