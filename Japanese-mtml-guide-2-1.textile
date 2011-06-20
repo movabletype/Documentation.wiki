@@ -6,6 +6,30 @@ h1. +はじめに+
 
 h1. +&lt;mt:SetVar&gt;+
 
+&lt;mt:SetVar&gt; は、値を設定するタグです。以下の様に仕様します。
+
+* 数や文言を定数にセットします。
+
+<pre>
+<mt:SetVar name="foo" value="1" />
+</pre>
+
+* 数や文言を配列にセットします。
+
+<pre>
+<mt:SetVar name="bar[1]" value="1" />
+<mt:SetVar name="bar[2]" value="2" />
+<mt:SetVar name="bar[3]" value="3" />
+<mt:SetVar name="bar[4]" value="4" />
+<mt:SetVar name="bar[5]" value="5" />
+</pre>
+
+もしくは
+
+<pre>
+<mt:SetVar name="bar" value="1","2","3","4","5" />
+</pre>
+
 h1. +&lt;mt:SetVarBlock&gt;+
 
 h1. +&lt;mt:GetVar&gt;+
