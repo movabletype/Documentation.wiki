@@ -60,6 +60,13 @@ h1. +&lt;mt:SetVarBlock&gt;+
 
 h1. +&lt;mt:GetVar&gt;+
 
+&lt;mt:SetVar&gt; で設定された値を取得し、表示します。
+
+<pre>
+<mt:SetVar name="foo" value="1" />
+<mt:GetVar name="foo">
+</pre>
+
 h1. +&lt;mt:If&gt; &lt;mt:Else&gt;+
 
 h1. +&lt;mt:Unless&gt;+
