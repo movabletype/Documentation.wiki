@@ -56,4 +56,4 @@ h1. +章立て+
 ** [[「ユーザーアーカイブ」「ユーザー月別アーカイブ」「日付ベースのカテゴリアーカイブ」「日付ベースのユーザーアーカイブ」「月別アーカイブ」「月別アーカイブ(ドロップダウン)」「検索」|Japanese-mtml-guide-1-3]]
 ** [[「アーカイブウィジェットグループ」「カテゴリアーカイブ」「カテゴリ月別アーカイブ」「カレンダー」「サインイン」「ページ一覧」「About」|Japanese-mtml-guide-1-4]]
 * MTMLの文法（初級編）
-** [[&lt;mt:SetVar&gt; &lt;mt:GetVar&gt; &lt;mt:If&gt; &lt;mt:Unless&gt; &mt:Else&gt;|Japanese-mtml-guide-2-1]]
+** [[&lt;mt:SetVar&gt; &lt;mt:GetVar&gt; &lt;mt:If&gt; &lt;mt:Unless&gt; &lt;mt:Else&gt;|Japanese-mtml-guide-2-1]]
