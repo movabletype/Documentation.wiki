@@ -1,4 +1,4 @@
-h1. &lt;mt:SetVar&gt; &lt;mt:SetVarBlock&gt; &lt;mt:GetVar&gt; &lt;mt:If&gt; &lt;mt:Unless&gt; &lt;mt:Else&gt;
+h1. &lt;mt:SetVar&gt; &lt;mt:SetVars&gt; &lt;mt:SetVarBlock&gt; &lt;mt:GetVar&gt; &lt;mt:If&gt; &lt;mt:Unless&gt; &lt;mt:Else&gt;
 
 h1. +はじめに+
 
@@ -30,7 +30,24 @@ h1. +&lt;mt:SetVar&gt;+
 <mt:SetVar name="bar" value="1","2","3","4","5" />
 </pre>
 
+h1. +&lt;mt:SetVars&gt;+
+
+一つずつ値を設定するのではなく、一度に複数の変数を設定します。
+
+<pre>
+<mt:SetVars>
+foo=1
+bar=2
+hoge=3
+</mt:SetVars>
+
 h1. +&lt;mt:SetVarBlock&gt;+
+
+&lt;mt:SetVar&gt; はファンクションタグですが、そのブロックタグ版です。
+
+<pre>
+<mt:SetVarBlock name="entry_id"><mt:EntryID /><mt:SetVarBlock>
+</pre>
 
 h1. +&lt;mt:GetVar&gt;+
 
