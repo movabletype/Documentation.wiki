@@ -2,3 +2,12 @@ h1. &lt;mt:SetVar&gt; &lt;mt:SetVarBlock&gt; &lt;mt:GetVar&gt; &lt;mt:If&gt; &lt
 
 h1. +はじめに+
 
+ウィジェットの説明のなかで出てきた物を中心にMTMLタグの解説を行います。
+
+h1. +&lt;mt:SetVar&gt;+
+
+h1. +&lt;mt:SetVarBlock&gt;+
+
+h1. +&lt;mt:GetVar&gt;+
+
+h1. +&lt;mt:If&gt; &lt;mt:Unless&gt; &lt;mt:Else&gt;+
