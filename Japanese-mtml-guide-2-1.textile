@@ -71,8 +71,44 @@ h1. +&lt;mt:If&gt; &lt;mt:Else&gt;+
 
 場合分けに用いられるタグです。色々な利用方法がありますが、ウィジェットの章で出てきた使い方をおさらいします。
 
+* 値を検証する場合
 
+<pre>
+<mt:If name="foo">
+    # do something A
+<mt:Else>
+    # do something B
+</mt:If>
+</pre>
+
+@name="foo"@ は、"foo"変数に値が入っていた場合Aを処理します。そうで無い場合は @<mt:Else>@ 文以下のBを処理します。
+
+* タグの値を検証する場合
+
+<pre>
+<mt:If tag="AssetCount">
+    # do something A
+<mt:Else>
+    # do something B
+</mt:If>
+</pre>
+
+@<mt:AssetCount />@ の値が正＝アセットが存在する 場合にAを処理し、負＝アセットが無い 場合にBを処理します。
 
 h1. +&lt;mt:Unless&gt;+
+
+@<mt:If>@ と逆の動作をします。条件に当てはまらない場合に処理を行います。
+
+@<mt:Unless>@ にも @<mt:Else>@ は利用できるので以下のような処理が可能になります。
+
+<pre>
+<mt:Unless tag="AssetCount">
+    # do something B
+<mt:Else>
+    # do something A
+</mt:If>
+</pre>
+
+@<mt:If>@ と違い、条件が合わなかった場合にBを、それ以外の場合にAを処理します。
 
 h1. まとめ
