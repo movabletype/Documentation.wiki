@@ -30,6 +30,14 @@ h1. +&lt;mt:SetVar&gt;+
 <mt:SetVar name="bar" value="1","2","3","4","5" />
 </pre>
 
+* 値や文字列をハッシュに設定します。
+
+<pre>
+<mt:SetVar name="hoge{a}" value="1" />
+<mt:SetVar name="hoge{b}" value="2" />
+<mt:SetVar name="hoge{c}" value="3" />
+</pre>
+
 h1. +&lt;mt:SetVars&gt;+
 
 一つずつ値を設定するのではなく、一度に複数の変数を設定します。
