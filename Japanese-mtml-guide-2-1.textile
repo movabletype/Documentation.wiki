@@ -1,4 +1,4 @@
-h1. &lt;mt:SetVar&gt; &lt;mt:SetVars&gt; &lt;mt:SetVarBlock&gt; &lt;mt:GetVar&gt; &lt;mt:If&gt; &lt;mt:Unless&gt; &lt;mt:Else&gt;
+h1. 基本タグ「値設定」「条件分岐」
 
 h1. +はじめに+
 
