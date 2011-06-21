@@ -31,6 +31,8 @@ lastn モディファイアがブログ記事の作成日順に指定件数表�
 値に auto を指定した場合、[ブログの設定] で設定した表示件数または、日数分で出力します。
 </pre>
 
+h2. ローカルモディファイアの利用方法
+
 * ローカルモディファイアの組み合わせで色々な動作をさせる事ができます。
 ** ブログ記事１０件、タイトル順、昇順、カテゴリfoo
 *** @<mt:Entries limit="10" sort_by="title" sort_order="ascend" category="category_foo">～</mt:Entries>@
