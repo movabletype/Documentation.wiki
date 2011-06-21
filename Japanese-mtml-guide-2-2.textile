@@ -34,5 +34,23 @@ lastn モディファイアがブログ記事の作成日順に指定件数表�
 h2. ローカルモディファイアの利用方法
 
 * ローカルモディファイアの組み合わせで色々な動作をさせる事ができます。
-** ブログ記事１０件、タイトル順、昇順、カテゴリfoo
-*** @<mt:Entries limit="10" sort_by="title" sort_order="ascend" category="category_foo">～</mt:Entries>@
+** ブログ記事２０件、タイトル順、昇順、カテゴリfoo
+*** @<mt:Entries limit="20" sort_by="title" sort_order="ascend" category="foo">～</mt:Entries>@
+
+h1. +グローバルモディファイア+
+
+@<mt:EntryTitle>@ タグを例に説明します。
+
+h2. グローバルモディファイアの確認方法
+
+* [[グローバル・モディファイアリファレンス|http://www.movabletype.jp/documentation/appendices/modifiers/]] を開く。
+* [[capitalize|http://www.movabletype.jp/documentation/appendices/modifiers/capitalize.html]] リンクをクリックし、ページを表示。
+* capitalizeモディファイアの利用方法が記載されています。
+* ここでは例として @<mt:entrykeywords>@ タグを利用していますが、前述の通りグローバルモディファイアは別のタグでも利用可能なので @<mt:EntryTitle>@ にも使えます。
+* ブログ記事のタイトルが「Hello, World!」だった場合の出力は以下の様になります。
+
+<pre>
+<mt:EntryTitle> => "Hello, World!"
+
+<mt:EntryTitle capitalize="1"> => "HELLO, WORLD!"
+</pre>
