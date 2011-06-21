@@ -1,1 +1,22 @@
 h1. ローカルモディファイアとグローバルモディファイア
+
+h1. +はじめに+
+
+タグに引数として渡されるモディファイアには「ローカルモディファイア」と「グローバルモディファイア」があります。
+
+特定のタグに利用されるモディファイアを「ローカルモディファイア」、全てのタグに利用されるモディファイアを「グローバルモディファイア」と呼びます。
+
+ローカルモディファイアの解説は [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] から、どのタグにどのようなローカルモディファイアがあるのかを確認できます。
+
+グローバルモディファイアの解説は [[グローバル・モディファイアリファレンス|http://www.movabletype.jp/documentation/appendices/modifiers/]] から確認できます。
+
+ここでは、いくつか例を挙げてかいせつします。
+
+h1. +ローカルモディファイア+
+
+@<mt:Entries>@ タグを例に解説します。
+
+h2. ローカルモディファイアの確認方法
+
++ [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] を開く。
++ [[MTEntries|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] リンクをクリックし、ページを表示。
