@@ -18,5 +18,15 @@ h1. +ローカルモディファイア+
 
 h2. ローカルモディファイアの確認方法
 
-# [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] を開く。
-# [[MTEntries|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] リンクをクリックし、ページを表示。
+* [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] を開く。
+* [[MTEntries|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] リンクをクリックし、ページを表示。
+* モディファイアとして説明されているのが、ローカルモディファイアになります。
+** 例えば、 @limit="N"@ の説明は以下になります。
+
+<pre>
+○ limit="N"
+
+lastn モディファイアがブログ記事の作成日順に指定件数表示するのに対し、limit モディファイアは、指定された条件でフィルタリングした結果を指定数を最大件数として表示します。
+
+値に auto を指定した場合、[ブログの設定] で設定した表示件数または、日数分で出力します。
+</pre>
