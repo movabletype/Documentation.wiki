@@ -48,6 +48,16 @@ h1. +MTMLの初歩+
 
 章を進める前に新しく「クラシックサイト」と「クラシックブログ」を作成してください。それらのテンプレートを使って解説を行います。
 
+h1. MTタグの書き方
+
+MTタグは色々な書き方があります。
+
+<pre>
+例）
+<MTEntries> = <mt:Entries> = <mt:entries>
+<$MTEntryTitle$> = <$mt:EntryTitle$> = <mt:EntryTitle> = <mt:EntryTitle />
+</pre>
+
 h1. +章立て+
 
 * 1. ウィジェット
