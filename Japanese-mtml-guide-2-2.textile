@@ -18,5 +18,5 @@ h1. +ローカルモディファイア+
 
 h2. ローカルモディファイアの確認方法
 
-+ [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] を開く。
-+ [[MTEntries|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] リンクをクリックし、ページを表示。
+# [[テンプレートタグリファレンス|http://www.movabletype.jp/documentation/appendices/tags/]] を開く。
+# [[MTEntries|http://www.movabletype.jp/documentation/appendices/tags/entries.html]] リンクをクリックし、ページを表示。
