@@ -46,6 +46,7 @@ h2. グローバルモディファイアの確認方法
 * [[グローバル・モディファイアリファレンス|http://www.movabletype.jp/documentation/appendices/modifiers/]] を開く。
 * [[capitalize|http://www.movabletype.jp/documentation/appendices/modifiers/capitalize.html]] リンクをクリックし、ページを表示。
 * capitalizeモディファイアの利用方法が記載されています。
+** 「1 を設定すると、Movable Type タグに含まれる単語の最初の文字を大文字に、変更します。例えば mOVABLE tYPE は Movable Type となります。」
 * ここでは例として @<mt:entrykeywords>@ タグを利用していますが、前述の通りグローバルモディファイアは別のタグでも利用可能なので @<mt:EntryTitle>@ にも使えます。
 * ブログ記事のタイトルが「Hello, World!」だった場合の出力は以下の様になります。
 
