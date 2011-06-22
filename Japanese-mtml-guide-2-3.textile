@@ -39,7 +39,7 @@ h2. ブログ記事のアグリゲーションをウェブサイトのインデ�
 * サイトの概要（１サイト、３ブログ）
 
 <pre>
-ウェブサイト(blog_id = 1)
+ウェブサイト(blog_id = 1)  <= ここにアグリゲーション・インデックス
 |__ ブログA(blog_id = 2)
 |__ ブログB(blog_id = 3)
 |__ ブログC(blog_id = 4)
@@ -47,7 +47,7 @@ h2. ブログ記事のアグリゲーションをウェブサイトのインデ�
 
 この場合、いくつかの方法があります。
 
-* 方法１
+* 方法１（対象となるブログのblog_idをカンマ区切りで列挙）
 
 <pre>
 <mt:Entries include_blogs="2,3,4">
@@ -55,10 +55,101 @@ h2. ブログ記事のアグリゲーションをウェブサイトのインデ�
 </mt:Entries>
 </pre>
 
-* 方法２
+* 方法２（サイトから見て子供のブログ全てを指定）
 
 <pre>
 <mt:Entries include_blogs="children">
     # do something
 </mt:Entries>
+</pre>
+
+h2. ブログ記事のアグリゲーションを１つのブログのインデックスで行う場合
+
+* サイトの概要（１サイト、３ブログ）
+
+<pre>
+ウェブサイト(blog_id = 1)
+|__ ブログA(blog_id = 2) <= ここにアグリゲーション・インデックス
+|__ ブログB(blog_id = 3)
+|__ ブログC(blog_id = 4)
+</pre>
+
+* 利用方法
+
+<pre>
+<mt:Entries include_blogs="siblings">
+    # do something
+</mt:Entries>
+</pre>
+
+h2. ウェブページのアグリゲーションをウェブサイトのインデックスで行う場合
+
+* サイトの概要（１サイト、３ブログ）
+
+<pre>
+ウェブサイト(blog_id = 1)  <= ここにアグリゲーション・インデックス
+|__ ブログA(blog_id = 2)
+|__ ブログB(blog_id = 3)
+|__ ブログC(blog_id = 4)
+</pre>
+
+<pre>
+<mt:Pages include_blogs="children">
+    # do something
+</mt:Pages>
+</pre>
+
+@include_blog@ に、blog_idをカンマ区切り（"2,3,4"）で入力してもOKです。
+
+h2. ウェブサイトとブログのウェブページのアグリゲーションをウェブサイトのインデックスで行う場合
+
+* サイトの概要（１サイト、３ブログ）
+
+<pre>
+ウェブサイト(blog_id = 1)  <= ここにアグリゲーション・インデックス
+|__ ブログA(blog_id = 2)
+|__ ブログB(blog_id = 3)
+|__ ブログC(blog_id = 4)
+</pre>
+
+<pre>
+<mt:Pages include_blogs="children" include_with_website="1">
+    # do something
+</mt:Pages>
+</pre>
+
+@include_blog@ に、blog_idをカンマ区切り（"2,3,4"）で入力してもOKです。
+
+
+h2. ウェブサイトとブログのウェブページのアグリゲーションをブログのインデックスで行う場合
+
+* サイトの概要（１サイト、３ブログ）
+
+<pre>
+ウェブサイト(blog_id = 1) 
+|__ ブログA(blog_id = 2) <= ここにアグリゲーション・インデックス
+|__ ブログB(blog_id = 3)
+|__ ブログC(blog_id = 4)
+</pre>
+
+<pre>
+<mt:Pages include_blogs="siblings" include_with_website="1">
+    # do something
+</mt:Pages>
+</pre>
+
+h2. 複数ウェブサイトのアグリゲーションをウェブサイトで行う場合
+
+<pre>
+ウェブサイト(blog_id = 1) <= ここにアグリゲーション・インデックス 
+ウェブサイト(blog_id = 5)
+ウェブサイト（blog_id = 6)
+</pre>
+
+<pre>
+<mt:Websites include_websites="all">
+    <mt:Pages>
+        # do something
+    </mt:Pages>
+</mt:Websites>
 </pre>
