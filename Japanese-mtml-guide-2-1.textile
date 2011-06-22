@@ -146,5 +146,6 @@ h1. まとめ
 * 2. MTMLの文法（初級編）
 ** 基本タグ「値設定」「条件分岐」
 ** [[ローカルモディファイアとグローバルモディファイア|Japanese-mtml-guide-2-2]]
+** [[MultiBlog|Japanese-mtml-guide-2-3]]
 
 [[Back To Top|Japanese-mtml-guide]]
