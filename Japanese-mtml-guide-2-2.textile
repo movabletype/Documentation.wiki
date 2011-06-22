@@ -73,5 +73,6 @@ MTタグを活用するのにはモディファイアが必須です。色々な
 * 2. MTMLの文法（初級編）
 ** [[基本タグ「値設定」「条件分岐」|Japanese-mtml-guide-2-1]]
 ** ローカルモディファイアとグローバルモディファイア
+** [[MultiBlog|Japanese-mtml-guide-2-3]]
 
 [[Back To Top|Japanese-mtml-guide]]
