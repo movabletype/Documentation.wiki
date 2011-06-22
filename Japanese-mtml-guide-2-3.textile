@@ -9,3 +9,9 @@ MultiBlog機能とは、複数のサイトやブログにまたがってブロ�
 h1. +MultiBlog利用の準備+
 
 MultiBlog機能は、MultiBlogプラグインによって実装されています。
+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-01.png]]
+
+
+[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-02.png]]
