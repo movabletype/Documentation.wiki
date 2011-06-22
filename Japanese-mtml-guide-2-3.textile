@@ -31,3 +31,34 @@ h2. MultiBlogの利用設定（サイト・ブログ）
 ** この設定が行われるとブログ記事やウェブページを公開した時になどアグリゲーション先のインデックスページが自動的に再構築されます。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-02.png]]
+
+h1. MultiBlogの利用方法
+
+h2. ブログ記事のアグリゲーションをウェブサイトのインデックスで行う場合
+
+* サイトの概要（１サイト、３ブログ）
+
+<pre>
+ウェブサイト(blog_id = 1)
+|__ ブログA(blog_id = 2)
+|__ ブログB(blog_id = 3)
+|__ ブログC(blog_id = 4)
+</pre>
+
+この場合、いくつかの方法があります。
+
+* 方法１
+
+<pre>
+<mt:Entries include_blogs="2,3,4">
+    # do something
+</mt:Entries>
+</pre>
+
+* 方法２
+
+<pre>
+<mt:Entries include_blogs="children">
+    # do something
+</mt:Entries>
+</pre>
