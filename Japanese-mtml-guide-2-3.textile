@@ -28,5 +28,6 @@ h2. MultiBlogの利用設定（サイト・ブログ）
 * 「MTMultiBlogタグの既定の属性:」後述する、 @include_blogs@ @exclude_blogs@ で設定する対象とするブログの初期値を設定します。
 * 再構築トリガー
 ** アグリゲーション対象となっているブログ記事やウェブページを再構築するタイミングを設定します。
+** この設定が行われるとブログ記事やウェブページを公開した時になどアグリゲーション先のインデックスページが再構築されます。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-02.png]]
