@@ -166,6 +166,6 @@ h2. 他サイト・ブログのウィジェットのインクルード
 
 <pre>
 <mt:MultiBlog include_blogs="2">
-    <mt:Include widget="アイテム">
+    <mt:Include widget="価格表">
 </mt:MultiBlog>
 </pre>
