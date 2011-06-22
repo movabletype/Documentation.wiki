@@ -14,6 +14,7 @@ h2. MutiBlogの利用設定（システム）
 
 * システムのプラグイン設定からMultiBlogを選択し、設定画面を表示させます。
 * 「既定のアグリゲーションポリシー」の初期値が許可になっています。特に設定を行わなくてもインストールすると自動的に設定は「許可」になります。
+* 「許可」の状態でMultiBlogが利用可能になります。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-01.png]]
 
