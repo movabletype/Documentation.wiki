@@ -18,5 +18,15 @@ h2. MutiBlogの利用設定（システム）
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-01.png]]
 
+h2. MultiBlogの利用設定（サイト・ブログ）
+
+* サイトもしくはブログのプラグイン設定からMultiBlogを選択し、設定画面を表示させます。
+* 「コンテンツのセキュリティ」ではブログ単位でアグリゲーションを許可するかどうかを設定します。
+** システムの規定値を使用 ＞ システムで指定された「アグリゲーションポリシー」に準じます。
+** 許可 ＞ アグリゲーションを許可します。
+** 許可しない ＞ アグリゲーションを許可しません。
+* 「MTMultiBlogタグの既定の属性:」後述する、 @include_blogs@ @exclude_blogs@ で設定する対象とするブログの初期値を設定します。
+* 再構築トリガー
+** アグリゲーション対象となっているブログ記事やウェブページを再構築するタイミングを設定します。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-mtml-guide/images/02-03-02.png]]
