@@ -24,7 +24,7 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 * [[FogBugz:Website, Blog|Website, Blog]]
 * [[FogBugz:User|User]]
 * [[FogBugz:Search|Search]]
-* [[http://www.book-of-ra-spielen.com|Book of Ra]]
+* [[www.book-of-ra-spielen.com|http://www.book-of-ra-spielen.com/]]
 * [[FogBugz:Import/Export, Backup/Restore, Clone|Import/Export, Backup/Restore, Clone]] 
 * [[FogBugz:Rebuild, Publishing|Rebuild, Publishing]]
 * [[FogBugz:Dynamic Publishing|Dynamic Publishing]]
