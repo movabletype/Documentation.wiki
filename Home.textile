@@ -1,4 +1,4 @@
-Welcome to the Documentation wiki !
+[[Book of Ra]]Welcome to the Documentation wiki !
 We are currently migrating the existing wiki from [[wiki.movabletype.org|Main-Page]] and [[FogBugz]] to here.
 
 h2. Releases
