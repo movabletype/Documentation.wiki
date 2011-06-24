@@ -29,6 +29,7 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 * [[FogBugz:Rebuild, Publishing|Rebuild, Publishing]]
 * [[FogBugz:Dynamic Publishing|Dynamic Publishing]]
 * [[FogBugz:Revision History|Revision History]]
+* [[Casino online|http://www.casinoweltonline.com/]]
 * [[FogBugz:Email|Email]]
 * [[FogBugz:L10n, wording|L10n, wording]]
 * [[FogBugz:Custom Fields|Custom Fields]] 
