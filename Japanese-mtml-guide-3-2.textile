@@ -186,7 +186,16 @@ testモディファイアはperlの式を記述する事ができ、その結果
 
 h1. +opモディファイア+
 
+op モディファイアは @<mt:If>@ だけでなく、 @<mt:Unless>@ , @<mt:Else>@ , @<mt:ElseIf>@ , @<mt:Var>@ , @<mt:SetVarBlock>@ , @<mt:SetVarTemplate>@ で利用できる新しい属性です。op モディファイアの値には、単純な計算を行う関数の名前を指定します。
 
+* 演算関数
+** add または +: 加算
+** sub または -: 減算
+** mul または *: 乗算
+** div または /: 除算
+** mod または %: 剰余
+** inc または ++: インクリメント
+** dec または --: デクリメント
 
 <pre>
 <mt:Entries>
