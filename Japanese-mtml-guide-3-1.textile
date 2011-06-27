@@ -263,6 +263,6 @@ h1. +まとめ+
 ** [[ローカルモディファイアとグローバルモディファイア|Japanese-mtml-guide-2-2]]
 ** [[MultiBlog|Japanese-mtml-guide-2-3]]
 * 3. MTML（応用編）
-** カスタムフィールド|Japanese-mtml-guide-3-1
+** カスタムフィールド
 
 [[Back To Top|Japanese-mtml-guide]]
