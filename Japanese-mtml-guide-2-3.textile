@@ -187,5 +187,8 @@ h1. +まとめ+
 ** [[基本タグ「値設定」「条件分岐」|Japanese-mtml-guide-2-1]]
 ** [[ローカルモディファイアとグローバルモディファイア|Japanese-mtml-guide-2-2]]
 ** MultiBlog
+* 3. MTML（応用編）
+** [[カスタムフィールド|Japanese-mtml-guide-3-1]]
+** [[&lt;mt:If&gt; の活用方法|Japanese-mtml-guide-3-2]]
 
 [[Back To Top|Japanese-mtml-guide]]
