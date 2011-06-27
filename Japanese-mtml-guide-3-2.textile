@@ -13,7 +13,7 @@ h1. 基本的利用方法
 * 使い方
 
 <pre>
-<mt:SetVar name="love" value="polar bear">
+<mt:SetVar name="love" value="polar bear" />
 
 <mt:If name="love" eq="elephant">
 <p>私はゾウを愛しています</p>
@@ -57,7 +57,7 @@ h2. eqモディファイア
 eqモディファイアは対象値が、eqモディファイアの条件定義と一致する場合に実行します。
 
 <pre>
-<mt:Var name="elephant" value="love">
+<mt:Var name="elephant" value="love" />
 <mt:If name="elephant" eq="love">
 <p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数が love と一致するので、この段落は表示されます。</p>
 </mt:If>
@@ -68,7 +68,7 @@ h2. neモディファイア
 eqモディファイアの逆で対象値がneモディファイアの条件定義と一致しない場合に実行します。
 
 <pre>
-<mt:SetVar name="elephant" value="love">
+<mt:Var name="elephant" value="love" />
 <mt:If name="elephant" ne="like">
 <p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数が like と一致しないので、この段落は表示されます。</p>
 </mt:If>
@@ -79,7 +79,7 @@ h2. likeモディファイア
 likeモディファイアは対象値がlikeモディファイアの条件定義を含む場合に実行します。
 
 <pre>
-<mt:SetVar name="elephant" value="love">
+<mt:Var name="elephant" value="love" />
 <mt:If name="elephant" like="lo">
 <p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数に lo が含まれるので、この段落は表示されます。</p>
 </mt:If>
@@ -88,7 +88,7 @@ likeモディファイアは対象値がlikeモディファイアの条件定義
 また、likeモディファイアはperl正規表現が利用できます。例は対象値が"bar"か"baz"で始まる場合に実行します。
 
 <pre>
-<mt:SetVar name="elephant" value="barcamp">
+<mt:Var name="elephant" value="barcamp" />
 <mt:If name="elephant" like="^(bar|baz)">
 <p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数に bar もしくは baz で始まるので、この段落は表示されます。</p>
 </mt:If>
@@ -99,7 +99,7 @@ h2. ltモディファイア
 ｌｔモディファイアは対象値が、ltモディファイアの条件定義よりも小さい場合に実行します。
 
 <pre>
-<mt:SetVar name="age" value="28">
+<mt:Var name="age" value="28" />
 <mt:If name="age" lt="30">
 <p>値が age の name モディファイアを持つ MTSetVar ファンクションタグの変数が 30 より小さいので、この段落は表示されます。</p>
 </mt:If>
@@ -110,7 +110,7 @@ h2. gtモディファイア
 ltモディファイアの逆で、gtモディファイアは対象値が、gtモディファイアの条件定義よりも大きい場合に実行します。
 
 <pre>
-<mt:SetVar name="age" value="28">
+<mt:Var name="age" value="28" />
 <mt:If name="age" gt="26">
 <p>値が age の name モディファイアを持つ MTSetVar ファンクションタグの変数が 26 より大きいので、この段落は表示されます。</p>
 </mt:If>
@@ -121,7 +121,7 @@ h2. leモディファイア
 leモディファイアは対象値が、leモディファイアの条件定義以下の場合に実行します。
 
 <pre>
-<mt:SetVar name="age" value="28">
+<mt:Var name="age" value="28" />
 <mt:If name="age" le="100">
 <p>値が age の name モディファイアを持つ MTSetVar ファンクションタグの変数が 100 以下なので、この段落は表示されます。</p>
 </mt:If>
@@ -132,7 +132,7 @@ h2. geモディファイア
 leモディファイアの逆で、geモディファイアは対象値が、geモディファイア以上の場合に実行します。
 
 <pre>
-<mt:SetVar name="age" value="28">
+<mt:Var name="age" value="28" />
 <mt:If name="age" ne="28">
 <p>値が age の name モディファイアを持つ MTSetVar ファンクションタグの変数が 28 以上なので、この段落は表示されます。</p>
 </mt:If>
@@ -183,3 +183,6 @@ testモディファイアはperlの式を記述する事ができ、その結果
   <mt:Var name="foo" />
 </mt:if>​
 </pre>
+
+h1. +opモディファイア+
+
