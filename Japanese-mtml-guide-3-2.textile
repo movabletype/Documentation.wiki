@@ -13,7 +13,7 @@ h1. 基本的利用方法
 * 使い方
 
 <pre>
-<mt:SetVar name="love" value="polar bear" />
+<mt:Var name="love" value="polar bear" />
 
 <mt:If name="love" eq="elephant">
 <p>私はゾウを愛しています</p>
