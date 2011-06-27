@@ -142,8 +142,7 @@ h3. 投稿画面にカスタムフィールドを表示する
 
 その他のシステムオブジェクトに追加したカスタムフィールドに入力する画面は、以下の表を参考にしてください。
 
-
-入力画面とテンプレートタグ
+* 入力画面とテンプレートタグ
 
 |システムオブジェクト|入力する画面|MTタグ|
 |ブログ記事|ブログ記事の投稿画面（表示オプション）|MTEntryCustomFields|
@@ -159,3 +158,52 @@ h3. 投稿画面にカスタムフィールドを表示する
 |ブログ|ブログの全般設定|MTBlogCustomFields|
 |ウェブサイト|ウェブサイトの全般設定|MTWebsiteCustomFields|
 |ユーザー|ユーザー情報の編集とプロフィールページ|MTAuthorCustomFields|
+
+h3. テンプレートでカスタムフィールドを表示する
+
+* 入力したカスタムフィールドをブログで表示するには、テンプレートにカスタムフィールドのMTタグを追記します。
+* MTタグは、カスタムフィールド作成時に指定したものを記述します。
+* MT5.1以降では一覧画面で、MTタグを簡単に確認できます。
+* カスタムフィールドの一覧で、[表示オプション]をクリックし、タグを選択すると、各カスタムフィールドのMTタグが一覧に表示されます。
+
+カスタムフィールドの値を表示したいテンプレートに、MTタグを追記します。
+
+<pre>
+<mt:Entries>
+<dl>
+<mt:If tag="EntryCategory" eq="ドリンク">
+  <dt>提供形態</dt>
+  <dd>
+    <mt:If tag="EntryDataCold">[コールド]
+    <mt:ElseIf tag="EntryDataHot">[ホット]
+    <mt:Else>[ホット]
+    </mt:If>
+  </dd>
+</mt:If>
+  <mt:If tag="EntryDataPrice">
+    <dt>価格</dt>
+    <dd><mt:EntryDataPrice /> 円</dd>
+  </mt:If>
+  <mt:If tag="EntryDataIngredients">
+    <dt>原材料</dt>
+    <dd><mt:EntryDataIngredients /></dd>
+  </mt:If>
+</dl>
+</mt:Entries>
+</pre>
+
+* ここで利用されている @<mt:ElseIf>@ は@<mt:If>@ の条件に合わなかった場合、別の条件でチェックするタグです。
+* 従来入れ子で書いていた @<mt:If>@ 文も @<mt:Else>@ をうまく使う事で可読性が上がります。
+
+<pre>
+例）
+<mt:If name="foo">
+  # do foo
+<mt:ElseIf name="bar>
+  # do bar
+<mt:ElseIf name="hoge">
+  # do hoge
+<mt:Else>
+  # do default
+</mt:If>
+</pre>
