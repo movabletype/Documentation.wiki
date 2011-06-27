@@ -23,7 +23,7 @@ h1. 基本的利用方法
 </mt:If>
 </pre>
 
-h1. nameモディファイア、tagモディファイアを用いた条件判定
+h1. +nameモディファイア、tagモディファイアを用いた条件判定+
 
 通常行う条件分岐は「name」モディファイアで指定された値が、どう設定されているかで指定します。（上記例参照）
 
@@ -44,3 +44,52 @@ h1. nameモディファイア、tagモディファイアを用いた条件判定
   # do bar
 </mt:If>
 </pre>
+
+ここではnameやtagで指定する値を対象値、それに対するモディファイアによる設定を条件定義と言うこととします。
+
+h1. +モディファイアによる条件定義+
+
+条件定義をする各モディファイアを解説します。
+
+h2. eqモディファイア
+
+eqモディファイアは対象値が、eqモディファイアの条件定義と一致する場合に実行します。
+
+<pre>
+<mt:Var name="elephant" value="love">
+<mt:If name="elephant" eq="love">
+<p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数が love と一致するので、この段落は表示されます。</p>
+</mt:If>
+</pre>
+
+h2. neモディファイア
+
+eqモディファイアの逆で対象値がneモディファイアの条件定義と一致しない場合に実行します。
+
+<pre>
+<mt:SetVar name="elephant" value="love">
+<mt:If name="elephant" ne="like">
+<p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数が like と一致しないので、この段落は表示されます。</p>
+</mt:If>
+</pre>
+
+h2. likeモディファイア
+
+likeモディファイアは対象値がlikeモディファイアの条件定義を含む場合に実行します。
+
+<pre>
+<mt:SetVar name="elephant" value="love">
+<mt:If name="elephant" like="lo">
+<p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数に lo が含まれるので、この段落は表示されます。</p>
+</mt:If>
+</pre>
+
+また、likeモディファイアはperl正規表現が利用できます。例は対象値が"bar"か"baz"で始まる場合に実行します。
+
+<pre>
+<mt:SetVar name="elephant" value="barcamp">
+<mt:If name="elephant" like="^(bar|baz)">
+<p>値が elephant の name モディファイアを持つ MTSetVar ファンクションタグの変数に bar もしくは baz で始まるので、この段落は表示されます。</p>
+</mt:If>
+</pre>
+
