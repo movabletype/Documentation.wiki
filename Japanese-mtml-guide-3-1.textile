@@ -264,5 +264,6 @@ h1. +まとめ+
 ** [[MultiBlog|Japanese-mtml-guide-2-3]]
 * 3. MTML（応用編）
 ** カスタムフィールド
+** [[&lt;mt:If&gt; の活用方法|Japanese-mtml-guide-3-2]]
 
 [[Back To Top|Japanese-mtml-guide]]
