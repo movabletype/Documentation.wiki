@@ -186,3 +186,14 @@ testモディファイアはperlの式を記述する事ができ、その結果
 
 h1. +opモディファイア+
 
+
+
+<pre>
+<mt:Entries>
+<mt:If name="__counter__" op="%" value="3" eq="0">
+<mt:Var name="__counter__"> : <mt:EntryTitle> : 3X<br />
+<mt:Else>
+<mt:Var name="__counter__"> : <mt:EntryTitle> : NG<br />
+</mt:If>
+</mt:Entries>
+</pre>
