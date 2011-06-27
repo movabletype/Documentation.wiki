@@ -4,7 +4,7 @@ h1. +はじめに+
 
 カスタムフィールドはブログ記事やウェブページなどに新たな要素を追加する物です。
 
-これらを追加する事で、ブログ記事などに紐づけられたURLや画像を追加する事ができ、ブログやウェブサイトなどの機能の拡張が可能です。
+これらを追加する事で、ブログ記事などに紐づけられたURLや画像を追加する事ができ、ブログやウェブサイトなどの機能の拡張が可能です。（MTOSにはこの機能は付いてきません）
 
 h1. +カスタムフィールドの利用方法+
 
@@ -238,7 +238,13 @@ h3. カスタムフィールドでアップロードした画像を表示
 以下のサンプルは、カスタムフィールドでアップロードした画像をブログ記事一覧として表示する場合のテンプレートです。フィールドの編集画面で、テンプレートタグの項目に entrymypicture と入力されているものとします。
 
 <pre>
-<MTEntries>
-    <MTIfNonEmpty tag="EntryMyPicture"><$MTEntryTitle$>で選択された画像: <MTEntryMyPictureAsset><img src="<$MTAssetURL$>" /></MTEntryMyPictureAsset></MTIfNonEmpty>
-</MTEntries>
+<mt:Entries>
+<mt:If tag="EntryMyPicture"><mt:EntryTitle />で選択された画像: <mt:EntryMyPictureAsset><img src="<mt:AssetURL />" /></mt:EntryMyPictureAsset></mt:If>
+</mt:Entries>​
 </pre>
+
+h1. +まとめ+
+
+今回はカスタムフィールドについて解説しました。Movable Typeの色々な機能の中でも、このカスタムフィールドは利用範囲も広く、CMSとして利用する際にはほぼ必須と言っても良い内容です。
+
+@<mt:If>@ や、 @アイテム（<mt:Asset>）@ の機能追加などを使い、カスタムフィールドを使いこなしてみましょう。
