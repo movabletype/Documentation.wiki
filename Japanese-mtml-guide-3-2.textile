@@ -166,3 +166,20 @@ h2. keyモディファイア
 <mt:If name="bar{a}" eq="hoge">
 </pre>
 
+h1. +testモディファイア+
+
+testモディファイアはperlの式を記述する事ができ、その結果から条件分岐ができるという、大変強力な仕組みです。
+
+<pre>
+<mt:Var name="foo" value="2011/06/01 15:30:00" /> 
+<mt:if test="$foo =~ m!^\d{4}/\d{2}/\d{2} \d{2}:\d{2}:\d{2}$!;">
+  <mt:Var name="foo" />
+</mt:if>​
+</pre>
+
+<pre>
+<mt:Var name="foo" value="3000" /> 
+<mt:if test="$foo > 2048;">
+  <mt:Var name="foo" />
+</mt:if>​
+</pre>
