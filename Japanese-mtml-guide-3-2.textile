@@ -1,0 +1,25 @@
+h1. &lt;mt:If&gt の活用方法
+
+h1. 基本的利用方法
+
+既に説明済みですが、簡単におさらいをします。
+
+* 条件文を @<mt:Var>@ や、 @<mt:SetVarBlock>@ などを用いて設定します。
+* @<mt:If>@ タグは条件を満たした場合のみ実行します。
+* @<mt:Unless>@ タグは、 @<mt:If>@ の逆で条件を満たさない場合のみ実行します。
+* @<mt:If>@ ブロックの中で、 @<mt:Unless>@ の結果と同じ結果を得たい場合は、 @<mt:Else>@ タグと組み合わせる事で、条件を満たさない場合に実行します。
+
+* 使い方
+
+<pre>
+<mt:SetVar name="love" value="polar bear">
+
+<mt:If name="love" eq="elephant">
+<p>私はゾウを愛しています</p>
+<mt:ElseIf eq="polar bear">
+<p>私はゾウより、シロクマを愛しています</p>
+<mt:Else>
+<p>私はゾウもシロクマも愛していないのです</p>
+</mt:If>
+</pre>
+
