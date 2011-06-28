@@ -28,14 +28,12 @@ h3. カンマ区切りでの作成方法
 <mt:Var name="foo" value="ne", "ushi", "tora">
 </pre>
 
-h3. &lt;mt:SetVarBlock&gt; をつかった入力
+h3. push() をつかった入力
 
 <pre>
-<mt:SetVarBlock>
-foo[0] = "ne"
-foo[1] = "ushi"
-foo[2] = "tora"
-</mt:SetVarBlock>
+<mt:Var name="push(foo)" value="ne" />
+<mt:Var name="push(foo)" value="ushi" />
+<mt:Var name="push(foo)" value="tora" />
 </pre>
 
 h2. 配列の値取得方法
@@ -113,3 +111,51 @@ ne: nezumi-doshi
 tora: tora-doshi
 ushi: ushi-doshi
 </pre>
+
+h1. +&lt;mt:loop&gt;
+
+h2. &lt;mt:loop&gt;とは？
+
+既に紹介済みですが、 @<mt:loop>@ とは繰り返し処理を行う物です。
+
+配列やハッシュを引数にすると、配列やハッシュの内容を元に色々な処理を行う事ができます。
+
+@<mt:Entries>@ や、 @<mt:Blogs>@ なども含めて、繰り返し処理するブロックタグは @<mt:loop>@ タグの機能を利用できます。
+
+h2. &lt;mt:loop&gt; の利用方法
+
+
+h3. 単純な利用方法
+
+上述した出力例のように配列やハッシュの内容を元にループ処理する事ができます。
+
+h3. 応用的な利用方法
+
+Movable Typeの再構築の処理を行う場合、データベースへのアクセスが多くなります。
+
+例えばブログ記事のタイトル一覧をページ内で複数個所で利用するケースの場合、 @<mt:Entries>@ タグを何箇所にも書くと、その個数分データベースへアクセスしに行く事になり再構築時にオーバーヘッドが多くなります。
+
+そこで、一旦データを配列やハッシュに格納し、ループを各所でまわす事でデータベースへのアクセスを減らす事が可能となります。
+
+<pre>
+<mt:Entries>
+<mt:EntryTitle setvar="title" />
+<mt:Var name="push(foo)" value="$title" />
+</mt:Entries>
+
+<mt:loop var=foo>
+<mt:Var name="__value__"><br />
+</mt:loop>
+
+<mt:loop var="foo">
+<mt:If name="__first__">
+<ul>
+</mt:If>
+    <li><mt:Var name="__value__"></li>
+<mt:If name="__last__">
+</ul>
+</mt:If>
+</mt:loop>
+​</pre>
+
+この例では、 @<mt:Entries>@ でブログ記事のタイトルを抽出し配列にセット、個別に２箇所で @<mt:loop>@ を回しています。本来なら２回 @<mt:Entries>@ を書くべき所を、１回で済ませています。これはデータベースへのアクセスが２回から１回へ減った事を示しています。
