@@ -8,7 +8,7 @@ h1. +はじめに+
 
 h1. +&lt;mt:SetVar&gt;+
 
-&lt;mt:SetVar&gt; は、値を設定するタグです。以下の様に仕様します。
+&lt;mt:SetVar&gt; は、値を設定するタグです。以下の様に使用します。
 
 * 数や文言を定数にセットします。
 
@@ -40,6 +40,12 @@ h1. +&lt;mt:SetVar&gt;+
 <mt:SetVar name="hoge{c}" value="3" />
 </pre>
 
+この @<mt:SetVar>@ は、 @<mt:Var>@ で書き換えることが出来ます。
+
+<pre>
+<mt:Var name="foo" value="1" />
+</pre>
+
 h1. +&lt;mt:SetVars&gt;+
 
 一つずつ値を設定するのではなく、一度に複数の変数を設定します。
@@ -67,6 +73,13 @@ h1. +&lt;mt:GetVar&gt;+
 <pre>
 <mt:SetVar name="foo" value="1" />
 <mt:GetVar name="foo">
+</pre>
+
+この @<mt:GetVar>@ は、 @<mt:Var>@ に書き換えることができます。
+
+<pre>
+<mt:Var name="foo" value="1" />
+<mt:Var name="foo">
 </pre>
 
 h1. +&lt;mt:If&gt; &lt;mt:Else&gt;+
