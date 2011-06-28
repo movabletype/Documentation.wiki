@@ -1,6 +1,70 @@
-h1. 配列、ハッシュ、&lt;mt:Loop&gt;
+h1. 配列、ハッシュ、&lt;mt:loop&gt;
 
 h1. +はじめに+
 
-今回は、配列とハッシュ、それから繰り返し処理を実現する @<mt:Loop>@ タグをご紹介します。
+今回は、配列とハッシュ、それから繰り返し処理を実現する @<mt:loop>@ タグをご紹介します。
+
+h1. +配列+
+
+h2. 配列とは？
+
+配列はプログラミング言語でよく利用され、インデックス（添え字、数字）で要素を区別するデータ構造です。
+
+h2. 配列の作成方法
+
+MTMLの中で配列を作成するのは幾つか方法があります。
+
+h3. foo[n] 形式での作成
+
+<pre>
+<mt:Var name="foo[0]" value="ne">
+<mt:Var name="foo[1]" value="ushi">
+<mt:Var name="foo[2]" value="tora">
+</pre>
+
+h4. カンマ区切りでの入力
+
+<pre>
+<mt:Var name="foo" value="ne", "ushi", "tora">
+</pre>
+
+h4. &lt;mt:SetVarBlock&gt; をつかった入力
+
+<pre>
+<mt:SetVarBlock>
+foo[0] = "ne"
+foo[1] = "ushi"
+foo[2] = "tora"
+</mt:SetVarBlock>
+</pre>
+
+h2. 配列の値取得方法
+
+h3. &lt;mt:Var&gt; による取得
+
+<pre>
+<mt:Var name="foo[0]">
+
+    => 出力 "ne"
+</pre>
+
+h3. &lt;mt:loop&gt; による取得
+
+後述しますが、 @<mt:loop>@ タグを用いて、配列の中身を出力する事が出来ます。
+
+<pre>
+<mt:loop name="foo">
+    <mt:Var name="__value__" />
+</mt:loop>
+
+=> 出力 "ne ushi tora"
+</pre>
+
+h1. ハッシュ
+
+h2. ハッシュとは？
+
+ハッシュは連想配列と呼ばれ配列に近い動作をしますが、インデックスが数字以外も設定できるという点が異なります。
+
+h3. ハッシュの設定方法
 
