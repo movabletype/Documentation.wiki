@@ -10,6 +10,10 @@ h2. Developer's guide
 * [[English|English developer guide]]
 * [[Japanese|Japanese developer guide]]
 
+h2. MTML guide
+
+* [[Japanese|Japanese-mtml-guide]]
+
 h2. Product Backlog
 
 Feature request cases those are assigned to "A Future Release", and "The Next Release". These cases will be triaged by the development team at the requirement phase of each release.
