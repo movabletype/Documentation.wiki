@@ -220,6 +220,6 @@ h2. &lt;mt:If&gt;
 * 3. MTML（応用編）
 ** [[カスタムフィールド|Japanese-mtml-guide-3-1]]
 ** [[&lt;mt:If&gt; の活用方法|Japanese-mtml-guide-3-2]]
-** [[配列、ハッシュ、&lt;mt:loop&gt;、&lt;mt:for&gt;|Japanese-mtml-guide-3-2]]
+** [[配列、ハッシュ、&lt;mt:loop&gt;、&lt;mt:for&gt;|Japanese-mtml-guide-3-3]]
 
 [[Back To Top|Japanese-mtml-guide]]
