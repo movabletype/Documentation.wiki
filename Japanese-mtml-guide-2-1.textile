@@ -134,6 +134,16 @@ h1. MTタグの記述方法について
 <mt:Var name="foo">
 </pre>
 
+* タグの出力結果を取得するための @<mt:GetVarBlock>@ タグ
+
+<pre>
+変更前）
+<mt:SetVarBlock name="entry_id"><mt:EntryID /><mt:SetVarBlock>
+
+変更後）
+<mt:EntryID setvar="entry_id" />
+</pre>
+
 h1. まとめ
 
 今回解説したのは基本のタグですが、MTMLを構成するのに全て必須のものです。使い方を覚えましょう。
