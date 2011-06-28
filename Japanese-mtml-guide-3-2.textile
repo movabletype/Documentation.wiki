@@ -233,8 +233,8 @@ h1. +まとめ+
 ** [[ローカルモディファイアとグローバルモディファイア|Japanese-mtml-guide-2-2]]
 ** [[MultiBlog|Japanese-mtml-guide-2-3]]
 * 3. MTML（応用編）
-** カスタムフィールド
-** [[&lt;mt:If&gt; の活用方法|Japanese-mtml-guide-3-2]]
+** [[カスタムフィールド|Japanese-mtml-guide-3-1]]
+** &lt;mt:If&gt; の活用方法
 ** [[配列、ハッシュ、&lt;mt:loop&gt;、&lt;mt:for&gt;|Japanese-mtml-guide-3-3]]
 
 [[Back To Top|Japanese-mtml-guide]]
