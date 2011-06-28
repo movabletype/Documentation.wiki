@@ -172,6 +172,62 @@ h2. 他サイト・ブログのウィジェットのインクルード
 </mt:MultiBlog>
 </pre>
 
+h2. インクルード時に任意の値を設定する方法
+
+Google Analyticsのトラッキングコードなどをテンプレートモジュールとして管理する事は良くあります。
+
+その際、複数のブログでテンプレートモジュールを共有しつつ、UAコードを別に管理したい場合があります。
+
+そういった場合、テンプレートモジュールをサイトに作成し、ブログでインクルードする際にUAコードを個別に設定するのが効果的です。
+
+h3. テンプレートモジュールの作成
+
+初めに「Google Analytics」という名前のテンプレートモジュールをサイトに作成します。 @<mt:Var name="google_UA" default="UA-xxxxxx-x">@ が修正した部分です。値が設定されればその値を、設定されなければ @default@ の値 @UA-xxxxxx-x@ を設定します。
+
+<pre>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', '<mt:Var name="google_UA" default="UA-xxxxxx-x">']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>​
+</pre>
+
+h3. テンプレートモジュールのインクルード
+
+以下の様にしてテンプレートをインクルードします。なお @parent="1"@ はMovable Type 5.1から実装されたモディファイアです。
+
+<pre>
+<mt:include parent="1" module="Google Analytics" google_UA="UA-000000-0">​
+</pre>
+
+h4. 値の出力
+
+以下の様に設定した値が入った状態でテンプレートがインクルードされます。
+
+<pre>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-000000-0']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>​
+</pre>
+
 h1. +まとめ+
 
 大規模サイトを作成するのに必須なMultiBlog機能ですが、以外に扱いが難しく無いのが分かって頂けましたでしょうか？
