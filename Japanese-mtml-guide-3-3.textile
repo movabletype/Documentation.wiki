@@ -179,17 +179,11 @@ h2. &lt;mt:for&gt; とは？
 
 <pre>
 初めてのループ
-
 now x = 5
-
 now x = 6
-
 now x = 7
-
 now x = 8
-
 now x = 9
-
 now x = 10
 </pre>
 
@@ -219,10 +213,22 @@ h1. +特殊変数+
 
 @__index__@ と @__counter__@ 変数の違いは以下のサンプルで確認することができます。 @__counter__@ 変数は、ループした回数だけ1ずつ増えていきますが、 @__index__@ 変数の値は、 @<mt:for>@ に設定した変数 @test@ と同じループのインデックスを表示します。
 
+* 例）
 <pre>
 <mt:for var="test" from="10" to="20" increment="2">
     <p>now test = <mt:var name="test"> | __index__: <MTVar name="__index__"> | __counter__: <MTVar name="__counter__"></p>
 </mt:for>
+</pre>
+
+* 出力結果
+
+<pre>
+now test = 10 | __index__: 10 | __counter__: 1
+now test = 12 | __index__: 12 | __counter__: 2
+now test = 14 | __index__: 14 | __counter__: 3
+now test = 16 | __index__: 16 | __counter__: 4
+now test = 18 | __index__: 18 | __counter__: 5
+now test = 20 | __index__: 20 | __counter__: 6
 </pre>
 
 この特殊変数を使う事で、CSSのクラスを変更し奇数行と偶数行でバックグラウンドの色を変更するといった処理も可能です。
