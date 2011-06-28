@@ -112,7 +112,7 @@ tora: tora-doshi
 ushi: ushi-doshi
 </pre>
 
-h1. +&lt;mt:loop&gt;
+h1. +&lt;mt:loop&gt;+
 
 h2. &lt;mt:loop&gt;とは？
 
