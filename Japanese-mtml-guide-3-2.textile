@@ -38,7 +38,7 @@ h1. +nameモディファイア、tagモディファイアを用いた条件判�
 ○name モディファイアでの設定
 
 <mt:If name="foo">
-    # do foo
+  # do foo
 </mt:If>
 
 ○tag モディファイアでの設定
