@@ -214,6 +214,7 @@ h1. +特殊変数+
 @__index__@ と @__counter__@ 変数の違いは以下のサンプルで確認することができます。 @__counter__@ 変数は、ループした回数だけ1ずつ増えていきますが、 @__index__@ 変数の値は、 @<mt:for>@ に設定した変数 @test@ と同じループのインデックスを表示します。
 
 * 例）
+
 <pre>
 <mt:for var="test" from="10" to="20" increment="2">
     <p>now test = <mt:var name="test"> | __index__: <MTVar name="__index__"> | __counter__: <MTVar name="__counter__"></p>
