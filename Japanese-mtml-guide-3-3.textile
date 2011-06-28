@@ -45,7 +45,8 @@ h3. &lt;mt:Var&gt; による取得
 <pre>
 <mt:Var name="foo[0]">
 
-    => 出力 "ne"
+=> 出力
+ne
 </pre>
 
 h3. &lt;mt:loop&gt; による取得
@@ -57,7 +58,8 @@ h3. &lt;mt:loop&gt; による取得
     <mt:Var name="__value__" />
 </mt:loop>
 
-=> 出力 "ne ushi tora"
+=> 出力
+ne ushi tora
 </pre>
 
 h1. ハッシュ
@@ -78,12 +80,36 @@ h3. &lt;mt:Var&gt; による作成
 <mt:Var name="bar{tora}" value="tora-doshi" />
 </pre>
 
-h3. &lt;mt:SetVarBlock&gt; による作成
+h3. &lt;mt:SetHashVar&gt; による作成
 
 <pre>
-<mt:SetVarBlock>
-bar{ne} = "nezumi-doshi"
-bar{ushi}" = "ushi-doshi"
-bar{tora}" = "tora-doshi"
-</mt:SetVarBlock>
+<mt:SetHashVar name="bar">
+<mt:Var name="ne" value="nezumi-doshi">
+<mt:Var name="ushi" value="ushi-doshi">
+<mt:Var name="tora" value="tora-doshi">
+</mt:SetHashVar>
+</pre>
+
+h2. ハッシュの値取得方法
+
+h3. &lt;mt:Var&gt; による取得
+
+<pre>
+<mt:Var name="bar{ne}">
+
+=> 出力
+nezumi-doshi
+</pre>
+
+h3. &lt;mt:loop&gt; による取得
+
+<pre>
+<mt:loop name="bar" sort_by="value">
+    <mt:Var name="__key__" />: <mt:Var name="__value__" /><br />
+</mt:loop>
+
+=> 出力
+ne: nezumi-doshi
+tora: tora-doshi
+ushi: ushi-doshi
 </pre>
