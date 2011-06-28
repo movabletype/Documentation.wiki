@@ -28,7 +28,7 @@ h3. カンマ区切りでの作成方法
 <mt:Var name="foo" value="ne", "ushi", "tora">
 </pre>
 
-h4. &lt;mt:SetVarBlock&gt; をつかった入力
+h3. &lt;mt:SetVarBlock&gt; をつかった入力
 
 <pre>
 <mt:SetVarBlock>
