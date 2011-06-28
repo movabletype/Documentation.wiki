@@ -1,5 +1,7 @@
 h1. 配列、ハッシュ、&lt;mt:loop&gt;、&lt;mt:for&gt;
 
+[[Back To Top|Japanese-mtml-guide]]
+
 h1. +はじめに+
 
 今回は、配列とハッシュ、それから繰り返し処理を実現する @<mt:loop>@ タグをご紹介します。
@@ -259,3 +261,19 @@ h1. +まとめ+
 ループ処理は今回の例だけでなく、 @<mt:Entries>@ などでも利用されており特殊変数も利用できることがあります。
 
 テンプレートを記述するのに大事な内容ですので是非理解して活用してみてください。
+
+* 1. ウィジェット
+** [[「Powered By」「Technorati Search」「OpenID対応」「クリエイティブ・コモンズ」|Japanese-mtml-guide-1-1]]
+** [[「ホームページウィジェットグループ」「購読」「アイテム」「タグクラウド」「最近のコメント」「最近のブログ記事」|Japanese-mtml-guide-1-2]]
+** [[「ユーザーアーカイブ」「ユーザー月別アーカイブ」「日付ベースのカテゴリアーカイブ」「日付ベースのユーザーアーカイブ」「月別アーカイブ」「月別アーカイブ(ドロップダウン)」「検索」|Japanese-mtml-guide-1-3]]
+** [[「アーカイブウィジェットグループ」「カテゴリアーカイブ」「カテゴリ月別アーカイブ」「カレンダー」「サインイン」「ページ一覧」「About」|Japanese-mtml-guide-1-4]]
+* 2. MTML（初級編）
+** [[基本タグ「値設定」「条件分岐」|Japanese-mtml-guide-2-1]]
+** [[ローカルモディファイアとグローバルモディファイア|Japanese-mtml-guide-2-2]]
+** [[MultiBlog|Japanese-mtml-guide-2-3]]
+* 3. MTML（応用編）
+** [[カスタムフィールド|Japanese-mtml-guide-3-1]]
+** [[&lt;mt:If&gt; の活用方法|Japanese-mtml-guide-3-2]]
+** 配列、ハッシュ、&lt;mt:loop&gt;、&lt;mt:for&gt;
+
+[[Back To Top|Japanese-mtml-guide]]
