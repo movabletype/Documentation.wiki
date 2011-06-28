@@ -22,7 +22,7 @@ h3. foo[n] 形式での作成
 <mt:Var name="foo[2]" value="tora">
 </pre>
 
-h4. カンマ区切りでの入力
+h3. カンマ区切りでの作成方法
 
 <pre>
 <mt:Var name="foo" value="ne", "ushi", "tora">
@@ -66,5 +66,24 @@ h2. ハッシュとは？
 
 ハッシュは連想配列と呼ばれ配列に近い動作をしますが、インデックスが数字以外も設定できるという点が異なります。
 
-h3. ハッシュの設定方法
+h2. ハッシュの作成方法
 
+MTMLの中でハッシュを作成するのは幾つか方法があります。
+
+h3. &lt;mt:Var&gt; による作成
+
+<pre>
+<mt:Var name="bar{ne}" value="nezumi-doshi" />
+<mt:Var name="bar{ushi}" value="ushi-doshi" />
+<mt:Var name="bar{tora}" value="tora-doshi" />
+</pre>
+
+h3. &lt;mt:SetVarBlock&gt; による作成
+
+<pre>
+<mt:SetVarBlock>
+bar{ne} = "nezumi-doshi"
+bar{ushi}" = "ushi-doshi"
+bar{tora}" = "tora-doshi"
+</mt:SetVarBlock>
+</pre>
