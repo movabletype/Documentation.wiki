@@ -167,7 +167,7 @@ h1. +「About」+
 ** ２０行目
 *** [[&lt;$mt:EntryAuthorLink$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entryauthorlink.html]]
 **** ブログ記事の作成者へのリンクを表示します。このリンクには、作成者のログイン名ではなく、表示名が表示されることに注意してください。ユーザー設定で表示名の設定が無い場合、何も表示されません。
-**** ブログ記事作成者のプロフィールに URL が入力されていれば URL へのリンクが、またメールアドレスが入力されていたら、メールアドレスへのリンクが付加されます。両方とも入力されていないときは、リンクは付加されません。
+**** ブログ記事作成者のプロフィールに URL が入力されていれば URL へのリンクが付加されます。URLが入力されていないときは、リンクは付加されません。
 *** [[&lt;$mt:EntryDate$&gt;|http://www.movabletype.jp/documentation/appendices/tags/entrydate.html]]
 **** ブログ記事の作成日時を表示します。
 **** モディファイアに @format="%x %X"@ が指定され、日付の言語が投稿指定で「日本語」に指定されているため、「20xx年xx月xx日 xx:xx」と表示されます。
