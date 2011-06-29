@@ -134,7 +134,7 @@ h1. MTタグの記述方法について
 <mt:Var name="foo">
 </pre>
 
-* タグの出力結果を取得するための @<mt:GetVarBlock>@ タグ
+* タグの出力結果を取得するための @<mt:SetVarBlock>@ タグ
 
 <pre>
 変更前）
