@@ -135,11 +135,11 @@ Enter h or `h h' for help, or `man perldebug' for more help.
   DB<1> 
 </pre>
 
-ブログID : 1 のオブジェクトをロードし、内容を参照します。
+ウェブサイトID : 1 のオブジェクトをロードし、内容を参照します。
 
 <pre>
-  DB<1> $blog = MT::Blog->load(1);
-  DB<2> x $blog
+  DB<1> $site = MT::Website->load(1);
+  DB<2> x $site
 0  MT::Website=HASH(0xa3f8294)
    '__core_final_post_load_mark' => 1
    '__is_stored' => 1
