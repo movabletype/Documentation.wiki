@@ -9,3 +9,4 @@
 * "FogBugz 102340: FB: Ajax Searching might be nice":http://bugs.movabletype.org/default.asp?102340
 * "Case 94487":http://bugs.movabletype.org/default.asp?94487 Search For Comments by IP is dreadfully slow
 * "Case 103971":http://bugs.movabletype.org/default.asp?103971 MT5: mt-search.cgi query containing bare word beginning with "not" does not return expected results 
+* "101680:":https://movabletype.fogbugz.com/default.asp?101680#564019  Pagination for the Search & Replace results
