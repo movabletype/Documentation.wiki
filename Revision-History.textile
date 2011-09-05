@@ -1,11 +1,1 @@
-Revision history should be stored through Batch edit, Search & Replace, XML-RPC
-
-* "FogBugz 101456: Revision Histories: XML-RPC":http://bugs.movabletype.org/default.asp?101456
-* "FogBugz 101455: Revision Histories: Search & Replace":http://bugs.movabletype.org/default.asp?101455
-* "FogBugz 101454: Revision Histories: Batch Edit Entries":http://bugs.movabletype.org/default.asp?101454
-* "FogBugz 101465: Revision History: mt-cp.cgi":http://bugs.movabletype.org/default.asp?101465
-* "Case 101492":https://movabletype.fogbugz.com/default.asp?101492 Add ability to remove revision histories
-* Compare the diff of two revisions to see changes. ("forum":http://forums.movabletype.org/2011/07/compare-revisions-entries.html)
-* A future revision that works as the (modified) draft of the published entry/page.
-
- 
+Consolidated to  this page [[FogBugz:Product Backlog]].
