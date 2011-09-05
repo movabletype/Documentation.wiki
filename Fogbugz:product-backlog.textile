@@ -1,4 +1,4 @@
-h1. Active cases
+h1. Active feature request cases
           
 Following cases are active.
             
