@@ -1,8 +1,1 @@
-* "FogBugz 80818: Create a CommentArmor tag":http://bugs.movabletype.org/default.asp?pgx=EV&ixBug=80818&=#410947
-* "FogBugz 82534: MT::Comment visibility change inaccessible to callbacks":http://bugs.movabletype.org/default.asp?pgx=EV&ixBug=82534&=#459333
-* "FogBugz 82076: mt-comments behind a https in AdminCGIPath":http://bugs.movabletype.org/default.asp?pgx=EV&ixBug=82076&=#459274
-* "Case 65176":http://bugs.movabletype.org/default.asp?65176 Support for a page collection for Atom
-* "Case 100351":http://bugs.movabletype.org/default.asp?100351 Use of uninitialized value in scalar assignment at build/exportmt.pl line 30.
-* "Case 79658":http://bugs.movabletype.org/default.asp?79658 E-mail template errors not reported in Activity Log
-* "Case 100404":http://bugs.movabletype.org/default.asp?100404 Extend Entries filter functionality to other Core objects 
-* "FogBugz 105817":http://bugs.movabletype.org/default.asp?105817 : Want more comprehensible error massage for Bulk User Import
+Consolidated to  this page [[FogBugz:Product Backlog]].
