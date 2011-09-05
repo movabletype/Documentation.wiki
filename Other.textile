@@ -1,8 +1,1 @@
-* "Case 104079":http://bugs.movabletype.org/default.asp?104079 Contact Form for the Professional pack
-* "Case 103639":http://bugs.movabletype.org/default.asp?103639 Improving Activity log usability and performance
-* "Case 46838":http://bugs.movabletype.org/default.asp?46838 Movable Type should respect HTTP_X_FORWARDED_HOST where HTTP_HOST is being read
-* "Case 84161":http://bugs.movabletype.org/default.asp?84161 More fine grained control over periodic tasks and TheSchwartz jobs
-* "Case 21794":http://bugs.movabletype.org/default.asp?21794 Daylight savings time not taken into account when calculating Timezone offset?
-* "Case 103236":http://bugs.movabletype.org/default.asp?103236 HTTPProxy Conifguration Not Utilised by Zemanta
-* "Case 100749":http://bugs.movabletype.org/default.asp?100749 Add option to disable logging (of search requests)
-* "Case 105045":http://bugs.movabletype.org/default.asp?105045 No places to view Schwartz Error log in CMS 
+Consolidated to  this page [[FogBugz:Product Backlog]].
