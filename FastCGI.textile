@@ -1,4 +1,1 @@
-* "FogBugz 55798: The status of plugin does not change under FastCGI":http://bugs.movabletype.org/default.asp?55798
-* "FogBugz 4329: Add mod_perl 2.0 support":http://bugs.movabletype.org/default.asp?4329
-* "FogBugz 52032: reports that wizard does not work under mod_perl":http://bugs.movabletype.org/default.asp?52032
-* "FogBugz 103025: Authentication method setting is cached unexpectedly with memcache and fastcgi":http://bugs.movabletype.org/default.asp?103025
+Consolidated to  this page [[FogBugz:Product Backlog]].
