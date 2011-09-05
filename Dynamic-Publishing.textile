@@ -1,12 +1,1 @@
- 
-* "FogBugz 80198: offset for MTPings doesn't work on static publishing":http://bugs.movabletype.org/default.asp?80198
-* "FogBugz 100742: mt:ArchiveLabel generates an unlocalized phrase for category archive under dynamic publishing":http://bugs.movabletype.org/default.asp?100742
-* "FogBugz 83357: Relative Dates Not Relative w/ Dynamic Publishing":http://bugs.movabletype.org/default.asp?83357
-* "FogBugz 83208: MTIf doesn't work with a hash variable under dynamic publishing":http://bugs.movabletype.org/default.asp?83208
-* "FogBugz 100744: The phrase "Monthly" is gabled on dynamically published page whose character set is Shift_JIS":http://bugs.movabletype.org/default.asp?100744
-* "Case 104096":http://bugs.movabletype.org/default.asp?104096 mtIfStatic and mtIfDynamic completely broken in system templates
-* "Case 104290":http://bugs.movabletype.org/default.asp?104290 [Dynamic] Adds an BMP and Tiff support
-
-h2. Bug
-
-* "Case 103952":http://bugs.movabletype.org/default.asp?103952 If category name contains "/", unable to publish category archive 
+Consolidated to  this page [[FogBugz:Product Backlog]].
