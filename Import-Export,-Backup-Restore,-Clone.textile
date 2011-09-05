@@ -1,7 +1,1 @@
-* "Case 45787":http://bugs.movabletype.org/default.asp?45787 Doesn't seem to be any way to cancel or stop an import
-* "Case 103076":http://bugs.movabletype.org/default.asp?103076 Unable to restore orphan entries whose author has already deleted from the system
-* "Case 54486":http://bugs.movabletype.org/default.asp?54486 During import: commenters do not become members
-* "Case 49753":http://bugs.movabletype.org/default.asp?49753 How should Assets be cloned?
-* "Case 104067":http://bugs.movabletype.org/default.asp?104067 Import/Export with Assets
-* "Clone website":http://forums.movabletype.org/2010/08/you-can-clone-blogs-but-not-websites.html
-* "Case 104100":http://bugs.movabletype.org/default.asp?104100 Display error message when entry import fails by wrong line breaks 
+Consolidated to  this page [[FogBugz:Product Backlog]].
