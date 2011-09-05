@@ -1,18 +1,1 @@
-* "Case 79818":http://bugs.movabletype.org/default.asp?79818 Add SMTP authentication support to MT to facilitate use of gmail or google apps
-* "Case 100533":http://bugs.movabletype.org/default.asp?100533 Using a full name in system email
-* Is it possible to have the email notification when receiving a comment go to a specific moderator rather than the author? I have authors on my blog that I can't be bothering with emails for comment confirmation. ( "from Forum":http://forums.movabletype.org/2011/01/email-notification-address-for-blog.html )
-
-h2. Registration
-
-* "FogBugz 103064: Wizard: smarter mail configuration screen.":http://bugs.movabletype.org/default.asp?103064
-* "FogBugz 103062: Wizard: Update label used to refer to the "system email" value":http://bugs.movabletype.org/default.asp?103062
-* "FogBugz 103061: Wizard queries for a email address but does not add EmailAddressMain to the generated config file":http://bugs.movabletype.org/default.asp?103061
-* "FogBugz 91728: Add more fields to improve registration email functionality":http://bugs.movabletype.org/default.asp?91728
-* "Case 104283":http://bugs.movabletype.org/default.asp?104283 Better eMail validation when registrating in the community forum
-* "Case 104282":http://bugs.movabletype.org/default.asp?104282 Validate invalid characters for Email addess
-
-h2. Email templates
-
-* "Case 72184":http://bugs.movabletype.org/default.asp?72184 Add Email Templates at Blog Level to provide for blog-based localization
-* "Case 80658":http://bugs.movabletype.org/default.asp?80658 add easy way to edit system e-mail subject lines
-* "Case 104296":http://bugs.movabletype.org/default.asp?104296 Send a thanks email to the commenter
+Consolidated to  this page [[FogBugz:Product Backlog]].
