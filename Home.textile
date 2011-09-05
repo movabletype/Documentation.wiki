@@ -20,32 +20,6 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 
 * [[FogBugz:Product Backlog]]
 
-* [[FogBugz:Patches to be reviewed|Patches to be reviewed]]
-* [[FogBugz:Entry, Page|Entry, Page]]
-* [[FogBugz:Category, Folder|Category, Folder]]
-* [[FogBugz:Editor WYSIWYG|Editor WYSIWYG]]
-* [[FogBugz:Comment, Trackback|Comment, Trackback]] 
-* [[FogBugz:Theme, Templates, Styles|Theme, Templates, Styles]] 
-* [[FogBugz:Asset|Asset]]
-* [[FogBugz:Website, Blog|Website, Blog]]
-* [[FogBugz:User|User]]
-* [[FogBugz:Search|Search]]
-* [[FogBugz:Import/Export, Backup/Restore, Clone|Import/Export, Backup/Restore, Clone]] 
-* [[FogBugz:Rebuild, Publishing|Rebuild, Publishing]]
-* [[FogBugz:Dynamic Publishing|Dynamic Publishing]]
-* [[FogBugz:Revision History|Revision History]]
-* [[FogBugz:Email|Email]]
-* [[FogBugz:L10n, wording|L10n, wording]]
-* [[FogBugz:Custom Fields|Custom Fields]] 
-* [[FogBugz:Community Solution|Community Solution]]
-* [[FogBugz:UI, Dashboard, Usability|UI, Dashboard, Usability]]
-* [[FogBugz:Core, API|Core, API]]
-* [[FogBugz:Plugin|Plugin]] 
-* [[FogBugz:Database|Database]] 
-* [[FogBugz:Installation|Installation]]
-* [[FogBugz:FastCGI|FastCGI]]
-* [[FogBugz:Mobile|Mobile]] 
-* [[FogBugz:Other|Other]] 
 
 h2. Events
 
