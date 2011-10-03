@@ -7,10 +7,9 @@ Which works fine, but what I really wanted was to apply Smartypants to get prope
  <mt:setvarblock name="markdown_title"># <a href="<$MTEntryPermalink$>"><mt:entrytitle></a></mt:setvarblock>
  <mt:getvar name="markdown_title" filters="markdown_with_smartypants">
 
-Which does exactly what I want. It also means I could do things like add asterisks around words in a title to make them bold or italic.
+Which does exactly what I want. It also means I could do things like add asterisks around words in a title to make them bold or italic. 
 
-Note, however, that if the data you're setting in <mt:SetVarBlock> is multiple lines, you'll need convert_breaks="0" on the tag where the
-original data comes from.  Otherwise, it will have <p> tags added, and Markdown will skip their contents.  For example:
+Note, however, that if the data you're setting in <mt:SetVarBlock> is multiple lines, you'll need convert_breaks="0" on the tag where the original data comes from.  Otherwise, it will have <p> tags added, and Markdown will skip their contents.  For example:
 
  <mt:SetVarBlock name="comment"><$mt:CommentBody$></mt:SetVarBlock>
  <$mt:Var name="comment" filters="markdown_with_smartypants"$>
