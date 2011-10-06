@@ -1,8 +1,6 @@
 h1. Active feature request cases
           
-Following cases are active.
-            
-          
+The list of active feature request cases by category. 
           
 h2. API
 * "23666":http://movabletype.fogbugz.com/default.asp?23666 Enhance category functions in XML-RPC/metaweblog API
