@@ -9,22 +9,22 @@ h1. +Types of plug-ins+
 Plug-ins are small pieces of code that add a specific and limited function to Movable Type. The Movable Type plugins have the following main types
 
 * Function Tag Plugin
-** 標準で提供されているテンプレートタグを拡張したり、他システムからのデータを取得するテンプレートタグを追加できます。たとえば、GoogleやYahoo!が提供するAPIを利用し、該当のエントリーに関連する検索結果をエントリーに埋め込むことができます。
+** Extending Movable Type with new template tags. it is also possible to contact external services and interact with their API for richer page 
 
 * Block Tag Plugin
-** Movable Typeには複数回にわたって動作するブロックタグがあります。MT::Entryなどを複数取得しそこから特定の値だけを抽出して出力するなどの機能を追加できます。
+** Movable Type includes the ability to write block-tags, that transform entire block, or defines a specific variables / context for the scope of the block
 
 * Conditional Tag Plugin
-** Movable Typeには、MTブロックタグに条件分岐機能を追加するコンディショナルタグがあります。これらのコンディショナルタグを追加、拡張する事でブログ記事などを出力する際に、出力に条件分岐の機能を追加できます。
+** Similar to block tags, but focus on a condition. If that condition does not true, will skip the block
 
 * Global Modifier Plugin
 ** Movable Typeには、dirifyやpadのように様々なグローバルモディファイアが用意されています。これらのグローバルモディファイアを追加、拡張する事でテンプレートタグにフィルタリングなどの機能を追加できます。
 
 * Transformer Plugin
-** たとえば、CustomFieldsプラグインのように、管理画面をカスタマイズし、独自の機能を追加できます。
+** For example a CustomFields plugin, can customize the output of individual Entries
 
 * Spam filter Plugin
-** SpamLookupプラグインのように、独自の判断基準による迷惑コメント/トラックバックの処理を追加できます。
+** SpamLookup plugin can add new criteria on which Movable Type marks comments and trackbacks as spam
 
 h1. +プラグインのディレクトリ構造について+
 
