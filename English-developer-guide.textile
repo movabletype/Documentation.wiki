@@ -1,3 +1,9 @@
+h2(#tutorial-plugin). Plug-in Developer Guide
+
+Plug-ins are small pieces of code that adds functionality to your own Movable Type. Learn how to develop customized core plug-ins for Movable Type.
+
+# [[First step in developing plug-ins|English-plugin-dev-1-1]]
+
 h2. Movable Type 5.1
 
 * [[The listing framework overview|En-dev-listing-framework-overview]]
