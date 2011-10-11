@@ -1,10 +1,10 @@
 h1. +First step in developing plug-ins+
 
-h1. +はじめに+
+h1. +Introduction+
 
-今回は、プラグイン開発のファーストステップとして、プラグインの開発の全体像を紹介します。
+This is the first step in developing plug-in: an overview
 
-h1. +プラグインの種類について+
+h1. +Types of plug-ins+
 
 プラグインは、特定の機能や限定された機能をMovable Typeに追加する小さなソフトウェアです。Movable Typeのプラグインには、主に次の種類があります。
 
