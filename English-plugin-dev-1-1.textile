@@ -1,4 +1,4 @@
-h1. +プラグイン開発のためのファーストステップ+
+h1. +First step in developing plug-ins+
 
 h1. +はじめに+
 
