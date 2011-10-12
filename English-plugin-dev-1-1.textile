@@ -1,4 +1,4 @@
-h1. +First step in developing plug-ins+
+h1. +First steps in developing plug-ins+
 
 h1. +Introduction+
 
