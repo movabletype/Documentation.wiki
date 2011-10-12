@@ -26,9 +26,9 @@ Plug-ins are small pieces of code that add a specific and limited function to Mo
 * Spam filter Plugin
 ** SpamLookup plugin can add new criteria on which Movable Type marks comments and trackbacks as spam
 
-h1. +プラグインのディレクトリ構造について+
+h1. +Plug-in directory structure+
 
-プラグインのディレクトリ構造は、Movable Typeのそれをベースにしています。MyPluginというプラグインを例に、ディレクトリ構造を整理してみましょう。（MTがインストールされている場所を"$MT_DIR"とします）
+The plug-in directory structure, it is based on Movable Type's own structure. For example, if the plug-in is called MyPlugin, here is how to organize the directory structure. (Where MT is installed at $MT_DIR directory)
 
 <pre>
 $MT_DIR/
@@ -55,11 +55,11 @@ $MT_DIR/
             |__ myplugin.js
 </pre>
 
-* プラグインスクリプト
-** アプリケーションディレクトリの下の *plugins* ディレクトリに、スクリプトを格納するディレクトリを作成し、その中にプラグインスクリプトを設定します。このpluginsディレクトリは、環境変数PluginPathで自由に変更ができます。また、各種クラスライブラリを格納する *lib* ディレクトリや、画面表示のためのテンプレートファイルを格納する *tmpl* ディレクトリを、本ディレクトリの下に用意します。
+* Plugin Script directory
+** Under MT's *plugins* directory, create a directory for your plugin. In that directory there should be a configuration file for the plugin, (config.yaml) a "lib" directory for various Perl modules, "tmpl" for templates, etc. If you want to put your plugins in other places, change the PluginPath configuration directive
 
-* スタティックファイル
-** 画像やスタイルシート、JavaScriptなどのスタティックファイルは、StaticWebPathで指定されたディレクトリ（標準はmt-static）の下の *plugins* ディレクトリに、プラグインの名前と同じディレクトリを作成し、その中にプラグインスクリプトを設定します。
+* Static Files
+** Images, Style sheets, JavaScript files and other statics should be placed in $MT_DIR/mt-static/plugins/MyPlugin. (this is configurable using the StaticWebPath configuration directive) 
 
 * ダイナミックパブリッシング対応スクリプト
 ** プラグインがダイナミックパブリッシングをサポートする場合、アプリケーションディレクトリの下の *plugins/MyPlugin/php/* ディレクトリに、smartyに対応したファイル名でプラグイン・スクリプトを設定します。
