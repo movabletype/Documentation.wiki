@@ -78,9 +78,9 @@ Also, we publish this documentation on the web:
 ** [[Movable Type API Reference（English）|http://code.sixapart.com/docs/movabletype/]]
 ** [[Movable Type API Reference（Japanese）|http://www.sixapart.jp/movabletype/manual/object_reference/]]
 # Test your Perl code. if if fails then either the code or the test is wrong. or both. fix and repeat
-# プラグインがテンプレートタグやテキストフィルターの場合は、ダイナミックパブリッシングをサポートするために、 *PHPスクリプト* も記述します。作成したスクリプトは、phpディレクトリに保存しましょう。
-# 画像やスタイルシート、操作マニュアルや制限事項等を記載したリリースノート等を用意します。 *操作マニュアルやリリースノート* は、プラグインを利用する方にとってとても重要なものです。しっかり、準備しましょう。
-# *配布用のパッケージ* を作成します。ディレクトリ構造を含めて、tar.gz形式またはzip形式に圧縮しましょう。
+# If the plugin includes template tags or filters, you may need to support dynamic publishing. Write the needed PHP scripts and put them in the php directory
+# Add images and style sheets, release notes and operation manual so people will know how to use your plugin
+# Create a package for distribution, compressed using zip or tar.gz, and includes the directory structure
 
 h1. +はじめてのプラグイン+
 
