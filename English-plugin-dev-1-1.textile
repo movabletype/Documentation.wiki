@@ -133,19 +133,15 @@ A plugin can extend Movable Type, using some of:
         HelloWorld: sub { return "Hello, world!" }
 </pre>
 
-* 今後プラグインの作成例にはconfig.yamlを利用します。
+h1. +Best Practices for Developing Plug-ins+
 
-h1. +プラグイン開発のベストプラクティス+
-
-最後に、プラグインを開発する上でのベストプラクティスともいえるノウハウを紹介します。
-
-* プラグインの名前の先頭に *MT* を付けるとタグの呼び出しに"<$MTMTfoobar$>"と"MT"が重なるため避けましょう。
-* マニュアルやリリースノートへのリンクを必ず用意しましょう。
-* プラグインに独自の設定をおこなう場合は、プラグインの設定画面を用意しましょう。
-* 直接データベースにアクセスすることは避け、Movable TypeのAPIを利用しましょう。
-* プラグインはコンパクトに開発しましょう。これは、使用するメモリーの量をおさえ、パフォーマンスを高めるためです。
-* Movable Typeは、多くのPerlのバージョンの環境で動作するように考慮されています。たとえば、 *use base* を使わないように、利用するPerlのバージョンを限定しないように開発しましょう。
-* 多くのユーザーの方がダイナミックパブリッシングを利用しています。テンプレートタグやテキストフィルター、グローバル・モディファイアのプラグインを開発する際は、ダイナミックパブリッシングをサポートするようにしましょう。
+* When writing a tag, don't put *MT* in the beginning, as it cause the template writers to use "<$MTMTfoobar$>" which is ugly
+* Always put a link to the plugin documentation and release notes
+* If your plugin have settings, provide a configuration setting screen
+* Do not access directly to the database, use MT's API
+* Consider the memory usage of the plugin - please make it as compact as possible
+* Movable Type is designed to run on Perl version 5.8 and up. make sure your plugin is too
+* A lot of our users are using dynamic publishing. Try to provide dynamic publishing support for template tag, filters and global modifiers
 
 h1. +プラグインダウンロード+
 
