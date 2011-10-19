@@ -114,16 +114,16 @@ Explaining the fields:
 * doc_link
 ** A link to release notes and other documentation. very important - please include it
 
-h1. +MT3.3とのプラグイン作成の差異+
+h1. +Extending Movable Type+
 
-Movable Type は、Ver.3系からVer.4系へのアップグレード時にプラグイン開発方法が大きく変更になりました。その中で、いくつか特徴的な例を挙げます。
+A plugin can extend Movable Type, using some of:
 
-* レジストリによるプラグイン拡張
-** レジストリという仕組みを導入する事で、プラグインでレジストリを編集し機能を拡張できるようになりました。
-* MTコンポーネントによるオブジェクトの拡張と作成
-** MTコンポーネントを拡張する事で、既存オブジェクトの拡張と、新規オブジェクトの作成ができるようになりました。
-* MTコンポーネントによる管理画面の拡張
-** MTコンポーネントを拡張する事で管理画面を拡張し、オブジェクトの作成、修正、削除が出来る画面等を追加、拡張する事ができるようになりました。
+* Extending the Registry
+** Almost everything in Movable Type is connected to the Registry, and a plugin can extend it.
+* Extend and create objects using MT components
+** It is possible to extend existing objects or create new objects using the MT component
+* Managing plugin components
+** Add new management screens to the CMS for adding, deleting and modifying your components
 * config.yamlによるプラグインの設定
 ** 従来のxxx.plでのプラグインの設定も可能ですが、あたらしくonfig.yamlでの設定も可能になりました。
 ** xxx.plで可能だったperl関数を直接書き込むといったテクニックはconfig.yamlでも利用可能です。しかし、エラーになった場合にどの部分でエラーが発生しているかが解りにくいためお勧めしません。
