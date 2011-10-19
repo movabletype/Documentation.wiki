@@ -143,7 +143,7 @@ h1. +Best Practices for Developing Plug-ins+
 * Movable Type is designed to run on Perl version 5.8 and up. make sure your plugin is too
 * A lot of our users are using dynamic publishing. Try to provide dynamic publishing support for template tag, filters and global modifiers
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin01.zip(430B)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin01.zip]]
 
