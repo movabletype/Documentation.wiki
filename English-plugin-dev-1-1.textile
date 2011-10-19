@@ -82,13 +82,13 @@ Also, we publish this documentation on the web:
 # Add images and style sheets, release notes and operation manual so people will know how to use your plugin
 # Create a package for distribution, compressed using zip or tar.gz, and includes the directory structure
 
-h1. +はじめてのプラグイン+
+h1. +Starting a Plugin+
 
-Movable Type 3.2からプラグインの管理が容易になりました。プラグインをプラグインディレクトリに配置する事で自動的に各プラグインを登録され、実行の可否を管理画面で設定できるようになります。
+Starting from Movable Type 3.2, each plugin is registered, and can be activated or deactivated from the plugins setting screen. 
 
-はじめて作るプラグインは、この *プラグインの登録* のみをおこなうプラグインです。
+For our first plugin, let's write plugin that only registers itself to MT.
 
-$MT_DIR/plugin/（プラグイン名）/config.yaml という形でファイルを作成します。（ここでは$MT_DIR/plugin/MyPlugin01/config.yaml）
+Put the following text in $MT_DIR/plugin/<plugin name>/config.yaml (for example, $MT_DIR/plugin/MyPlugin01/config.yaml)
 
 <pre>
 id: MyPlugin01
@@ -100,22 +100,19 @@ author_link: http://www.example.com/about/
 doc_link: http://www.example.com/docs/
 </pre>
 
-ほとんどの行が、ルールのようなものですから、前述のプラグイン開発の手順に従い保存してください。
+Explaining the fields:
 
-次に、新しくオブジェクトを作成した際に、指定する値について解説します。
-
-* id（必須）
-** 固有のIDを定義します。
-* name（必須）
-** プラグインの名前を定義します。
-* version（必須）
-** プラグインのバージョンを定義します。
+* id (required)
+** A unique ID for this plugin
+* name (required)
+** The full name of the plugin
+* version (required)
 * description
-** プラグインの概要を記述します。このプラグインがどんな機能を提供するかを、簡単に解説します。
+** A summary describes the plug-in. Which features do you offer in this plugin, and simply explained.
 * author_name、author_link
-** プラグインの作者の名前や作者のホームページへのリンクを定義します。プラグインを解説するページがある場合、 *author_link* の代わりに *plugin_link* を定義してもかまいません。
+** The name of the author, and link to his home page. If you have a plugin-homepage, use plugin_link instead of author_link
 * doc_link
-** プラグインのマニュアル、リリースノート等のドキュメントへのリンクを定義します。プラグインを利用する上で重要なものなので、 *必ず設定するようにしましょう* 。
+** A link to release notes and other documentation. very important - please include it
 
 h1. +MT3.3とのプラグイン作成の差異+
 
