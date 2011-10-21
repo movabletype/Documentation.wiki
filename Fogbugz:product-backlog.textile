@@ -412,7 +412,7 @@ h2. MTML
 * "104134":http://movabletype.fogbugz.com/default.asp?104134 FR: Set a template tag attributes from the CMS
 * "104286":http://movabletype.fogbugz.com/default.asp?104286 FR: Improve cascading mt:Include and its context switching
 * "104737":http://movabletype.fogbugz.com/default.asp?104737 Global pre process context modifier for template engine
-
+* "106989":https://movabletype.fogbugz.com/default.asp?106989 Add advanced boolean logic support to author attribute (inside mt:Entries)
           
 h2. Multiblog
 * "45693":http://movabletype.fogbugz.com/default.asp?45693 Should we add asset MultiBlog rebuild trigger? 
