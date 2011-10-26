@@ -160,12 +160,12 @@ author_link: http://www.example.com/about/
 doc_link: http://www.example.com/docs/
 </pre>
 
-h1. +YAMLの文法+
+h1. +The Syntax of YAML+
 
-YAMLの記述方法はとてもシンプルです。インデントをきっちりそろえる必要があるのが注意点です。
+Writing YAML is very simple. just note that the indentation is important and need to be aligned exactly
 
 <pre>
-インデント（スペース２個、もしくは４個が多い。TABは利用できません）
+Indentation (usually two spaces, but can be four or more. TAB is not allowed)
 
 parent:
     child:
@@ -173,9 +173,7 @@ parent:
 </pre>
 
 <pre>
-インデント 悪い例（childとfooが、grandchildとbarが同じインデントなっていない。
-同じ階層なものはインデントを明示的に合わせる必要があります。）
-
+Example of bad indentation: foo and child are in the same level, so they should have been in the same indent level. so are grandchild and bar.
 
 parent:
     child:
@@ -185,14 +183,14 @@ parent:
 </pre>
 
 <pre>
-配列
+Array
 
 - foo
 - bar
 </pre>
 
 <pre>
-ハッシュ
+Hash table
 
 child01: foo
 child02: bar
@@ -200,7 +198,7 @@ child02: bar
 
 <pre>
 
-改行を保持したままの記述（設定内容 ２行）
+Multi-line string - keep the newlines
 
 description: |
         StyleCatcher lets you easily browse through styles and
@@ -214,7 +212,7 @@ then apply them to your blog in just a few clicks.
 
 <pre>
 
-改行を保持しない記述（設定内容 １行、改行をスペース一文字に置き換え）
+Multi-line string - but remove the newlines
 
 description: >
         StyleCatcher lets you easily browse through styles and
@@ -224,7 +222,7 @@ description: >
 StyleCatcher lets you easily browse through styles and then apply them to your blog in just a few clicks.
 </pre>
 
-h1. +まとめ+
+h1. +Summary+
 
 今回はプラグイン開発に必須なレジストリの概念と、YAMLの利用方法について解説しました。
 
