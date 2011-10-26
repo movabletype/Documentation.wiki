@@ -112,9 +112,9 @@ sub core_compose_menus {
 
 To change the display settings and plug-ins, add to or overwrite the registry entries. You can customize Movable Type by it.
 
-h1. +YAMLとは？YAMLの利便性+
+h1. +YAML?! what the hack is YAML?+
 
-YAMLは"YAML Ain't a Markup Language"の略で、HTMLのようなマークアップ言語ではありません。テキストで書かれデータ構造を記載するのに適した記法になっています。同じような理由でつかわれる言語としてXMLがありますが、YAMLの記載がシンプルであることより、設定やAPIからのデータ転送などにもYAMLが利用することが増えてきています。
+YAML (short for "YAML Ain't a Markup Language") is a format to describe data and structure of the data in a hierarchical way. Similar to XML, but much less verbose and is actually humanly readable. compare the two samples below, one with XML and one with YAML, that contain the same data:
 
 <pre>
 XML
@@ -147,7 +147,7 @@ address:
                         Minato-ku, Tokyo, 107-0052, Japan
 </pre>
 
-Movable Typeのプラグイン開発やテーマ作成でもYAMLは活用されています（config.yaml, theme.yaml, etc.）
+Movable Type is using YAML in the development of plug-ins and theming (using config.yaml, theme.yaml, etc.)
 
 <pre>
 
