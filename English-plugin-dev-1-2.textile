@@ -230,5 +230,4 @@ It is not necessary to be a YAML expert to develop Movable Type plugins, and the
 
 h1. +Navigation+
 
-# [[Last:First step in developing plug-ins|English-plugin-dev-1-1]]
-# [[Index|English-developer-guide]]
+[[Last:First step in developing plug-ins|English-plugin-dev-1-1]] << [[Index|English-developer-guide]]
