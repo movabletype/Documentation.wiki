@@ -1,14 +1,14 @@
 h1. Extending the Registry using YAML
 
-h1. +はじめに+
+h1. +Introduction+
 
-今回は、プラグイン開発の中心となるMovable Typeのレジストリについてと、プラグインやテーマのレジストリ設定に利用するYAML形式のファイルについて解説します。
+The registry lies in the heart of Movable Type, and we use YAML-formatted file to extend the registry and through it to extend Movable Type
 
-h1. +レジストリの解説+
+h1. +Introduction to the Registry+
 
-レジストリとはMovable Typeの内部構造を階層的に保持するための仕組みです。階層的に設定を保持するという意味でMS Windowsのレジストリと似ています。
+The registry is a mechanism for maintaining a hierarchical internal structure of Movable Type. Similar to the MS Windows registry and in the sense that it maintains a hierarchical configuration.
 
-MT::Core ($MT_DIR/lib/MT/Core.pm)にある"$core_registry"をご覧ください。設定項目や初期値が細かく記述されていることが解ります。現時点で内容を把握する必要はありませんが、プラグイン開発の際に迷った場合など参照する事で解決策が見つかる場合もあります。
+Take a look at MT::Core ($MT_DIR/lib/MT/Core.pm). There you will see all the default values and core properties of Movable Type. You don't need to read it all right now, but when in doubt this is the authoritative reference
 
 <pre>
 BEGIN {
@@ -23,7 +23,7 @@ BEGIN {
                 display =>
                     [ 'dbserver', 'dbname', 'dbuser', 'dbpass', 'dbport', 'dbsocket' ],
             },
-（中略）
+(...)
         applications      => {
             'xmlrpc'   => { handler => 'MT::XMLRPCServer', },
             'atom'     => { handler => 'MT::AtomServer', },
@@ -43,7 +43,7 @@ BEGIN {
             },
 </pre>
 
-他にもたくさんのレジストリ情報が記載されています。たとえば、メニューに関連するレジストリの初期値はMT::App::CMS ($MT_DIR/lib/MT/App/CMS.pm)に記載されています("&core_menus", "&core_compose_menus")。
+And it contains a great number of other things. For example, the default menu of the CMS application (contained in MT::App::CMS or $MT_DIR/lib/MT/App/CMS.pm) if defined inside the functions core_menus and core_compose_menus:
 
 <pre>
 sub core_menus {
@@ -61,7 +61,7 @@ sub core_menus {
             label => "Entries",
             order => 200,
         },
-（略）
+(...)
         'tools:do_export_theme' => {
             order      => 10000,
             mode       => 'do_export_theme',
@@ -95,7 +95,7 @@ sub core_compose_menus {
                     permission => 'create_post',
                     view       => "blog",
                 },
-（略）
+(...)
                 'blog:create' => {
                     label         => "Blog",
                     order         => 400,
@@ -110,7 +110,7 @@ sub core_compose_menus {
 }
 </pre>
 
-プラグインにより設定や表示を変更する場合、レジストリへ項目を上書きや追加します。これによりMovable Typeをカスタマイズすることができます。
+To change the display settings and plug-ins, add to or overwrite the registry entries. You can customize Movable Type by it.
 
 h1. +YAMLとは？YAMLの利便性+
 
