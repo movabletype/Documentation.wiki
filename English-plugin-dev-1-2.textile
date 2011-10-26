@@ -164,17 +164,17 @@ h1. +The Syntax of YAML+
 
 Writing YAML is very simple. just note that the indentation is important and need to be aligned exactly
 
-<pre>
 Indentation (usually two spaces, but can be four or more. TAB is not allowed)
 
+<pre>
 parent:
     child:
         grandchild: hoge
 </pre>
 
-<pre>
 Example of bad indentation: foo and child are in the same level, so they should have been in the same indent level. so are grandchild and bar.
 
+<pre>
 parent:
     child:
         grandchild: hoge
@@ -182,23 +182,23 @@ parent:
     bar: foobar
 </pre>
 
-<pre>
 Array
 
+<pre>
 - foo
 - bar
 </pre>
 
-<pre>
 Hash table
 
+<pre>
 child01: foo
 child02: bar
 </pre>
 
-<pre>
-
 Multi-line string - keep the newlines
+
+<pre>
 
 description: |
         StyleCatcher lets you easily browse through styles and
@@ -210,9 +210,9 @@ StyleCatcher lets you easily browse through styles and
 then apply them to your blog in just a few clicks.
 </pre>
 
-<pre>
-
 Multi-line string - but remove the newlines
+
+<pre>
 
 description: >
         StyleCatcher lets you easily browse through styles and
