@@ -56,13 +56,10 @@ my @array = $mt->config->ArrayConfig;
 my $hash = $mt->config->HashConfig;
 </pre>
 
-h1. +まとめ+
+h1. +Summary+
 
-今回は環境変数についてご紹介しました。後々プラグインを作成するようになるとプラグインの設定をmt-config.cgiで行いたい場合が出てきます。これらは、管理画面のプラグインの設定とは毛色の違う設定になります。管理画面でプラグインの設定をする場合は、テンプレートなどを用意する必要があるため、mt-config.cgiで設定できる方が楽といった面もあります。
-
-ただし、環境変数で指定するのは基本設定を変更しない静的(static)なものを対象にするのが望ましいため、プラグインの挙動を動的に変えるために環境変数を利用するのは、お勧めできません。
-
-今回の環境変数もそうですが、Movable Typeには色々な場面で設定が変更できます。例えばStyleCatcherなどのプラグインやテーマによって拡張できるものもあります。要所要所でベストな設定方法を取っておくとMovable Type本体のバージョンアップや、プラグインのバージョンアップ時に恩恵を受けられることも少なくありません。お作法を勉強してクールなプラグインを書いていきましょう！！
+Here we introduced Configuration directive. remember that you should not try to set blog-specific data in such variable, and access to it is rather difficult. (as it is written in the mt-config.cgi file) 
+There are other config options that can store blog-level, website-level or even system-level settings. please use Configuration directives only for static data that is really server-specific. 
 
 h1. +プラグイン開発ガイド インデックス+
 
