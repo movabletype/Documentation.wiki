@@ -61,27 +61,6 @@ h1. +Summary+
 Here we introduced Configuration directive. remember that you should not try to set blog-specific data in such variable, and access to it is rather difficult. (as it is written in the mt-config.cgi file) 
 There are other config options that can store blog-level, website-level or even system-level settings. please use Configuration directives only for static data that is really server-specific. 
 
-h1. +プラグイン開発ガイド インデックス+
+h1. +Navigation+
 
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# 環境変数について
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Last:Extending the registry using yaml|English-plugin-dev-1-2]] << [[Index|English-developer-guide]]
