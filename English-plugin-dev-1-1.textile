@@ -88,7 +88,7 @@ Starting from Movable Type 3.2, each plugin is registered, and can be activated 
 
 For our first plugin, let's write plugin that only registers itself to MT.
 
-Put the following text in $MT_DIR/plugin/<plugin name>/config.yaml (for example, $MT_DIR/plugin/MyPlugin01/config.yaml)
+Put the following text in $MT_DIR/plugins/<plugin name>/config.yaml (for example, $MT_DIR/plugins/MyPlugin01/config.yaml)
 
 <pre>
 id: MyPlugin01
