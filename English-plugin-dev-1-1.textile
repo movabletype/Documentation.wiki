@@ -18,7 +18,8 @@ Plug-ins are small pieces of code that add a specific and limited function to Mo
 ** Similar to block tags, but focus on a condition. If that condition does not true, will skip the block
 
 * Global Modifier Plugin
-** Movable Typeには、dirifyやpadのように様々なグローバルモディファイアが用意されています。これらのグローバルモディファイアを追加、拡張する事でテンプレートタグにフィルタリングなどの機能を追加できます。
+** Global modifier is a type of template tag argument that has the ability to transform the contents of the some function tag. A plugin can add new global modifier similar to dirify or pad.
+
 
 * Transformer Plugin
 ** A plugin that customize some screens, similar to CustomFields
