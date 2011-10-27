@@ -28,7 +28,7 @@ config_settings:
 </pre>
 
 * handler
-** handlerは静的（static）なdefaultでは問題がある場合や、明示的に動的なdefault値を設定できるようにするためのものです。 
+** handler is a dynamic default. instead of using a simple value for default, this default is computed but the specified function 
 
 <pre>
 config_settings:
@@ -38,7 +38,7 @@ config_settings:
 </pre>
 
 * alias
-** aliasを利用すると既にある環境変数のエイリアスとして指定できます。 
+** If you change the name of a directive, but fear that existing uses already use the old name, you can specify an alias for it. (in the example below, MyErrorLogPath is an alias for MyLogPath)
 
 <pre>
 config_settings:
@@ -46,7 +46,7 @@ config_settings:
         alias: MyLogPath
 </pre>
 
-配列、ハッシュの場合、データの取得方法は以下のようになります。
+Configuration Directive can be either a scalar, array or a hash. It can be accessed in your plugin using code as seen in the example below:
 
 <pre>
 use MT;
