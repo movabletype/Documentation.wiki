@@ -90,7 +90,7 @@ Movable Type 3.2からプラグインの管理が容易になりました。プ�
 
 はじめて作るプラグインは、この *プラグインの登録* のみをおこなうプラグインです。
 
-$MT_DIR/plugin/（プラグイン名）/config.yaml という形でファイルを作成します。（ここでは$MT_DIR/plugin/MyPlugin01/config.yaml）
+$MT_DIR/plugins/（プラグイン名）/config.yaml という形でファイルを作成します。（ここでは$MT_DIR/plugins/MyPlugin01/config.yaml）
 
 <pre>
 id: MyPlugin01
