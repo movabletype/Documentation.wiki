@@ -63,4 +63,4 @@ There are other config options that can store blog-level, website-level or even 
 
 h1. +Navigation+
 
-[[Last:Extending the registry using yaml|English-plugin-dev-1-2]] << [[Index|English-developer-guide]]
+[[Last:Extending the registry using YAML|English-plugin-dev-1-2]] << [[Index|English-developer-guide]]
