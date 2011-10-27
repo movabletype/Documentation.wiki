@@ -1,20 +1,13 @@
 h1. Adding Configuration directives
 
-h1. +はじめに+
+h1. +Introduction+
 
-今回は、mt-config.cgiなどで設定する設定項目（環境変数）について解説し、プラグインで追加する方法についても解説します。
+Configuration Directive are the basic environment of Movable Type. it defines system-wide defaults, and usually contain things like paths, file names and master - switches to turn on or off a feature globally.
+These directives are set in the mt-config.cgi file
 
-h1. +環境変数とは？+
+h1. +Adding a Configuration Directive+
 
-誤解を恐れず一言で表すと「mt-config.cgiで設定できる項目」になります。
-
-もう少し言葉を足すと、Movable Typeの設定で「環境変数」と呼ばれ、mt-config.cgiで設定を行います。
-
-プラグインで利用する場合、未設定の環境変数を呼び出すとエラーになってしまいます。そこで、環境変数の追加が必要になります。
-
-h1. +環境変数の追加+
-
-環境変数の追加はconfig.yaml内で以下のように行います。 
+Add it in your plugin's config.yaml file: 
 
 <pre>
 config_settings:
@@ -22,10 +15,10 @@ config_settings:
         default: http://www.example.com/images/foo.jpg
 </pre>
 
-環境変数は、default以外にも以下のような値を取ります。
+A configuration directive can have a default, but also these options:
 
 * path
-** pathはブーリアン値（0 or 1）を取ります。1が指定された場合、相対パスで指定された環境変数を自動的に絶対パスに読み替えます。 
+** path is boolean (0 or 1) with default 0. If true, this directive is a path and relative paths will be automatically converted to pull paths
 
 <pre>
 config_settings:
