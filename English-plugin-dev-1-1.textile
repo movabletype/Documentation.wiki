@@ -71,7 +71,7 @@ $MT_DIR/
 h1. +Step in the development of plug-ins+
 
 # Create a YAML file named *config.yaml* and put it in the plugin script directory (MT/plugins/<plugin name>)
-# 実装される項目をテストするための、 *テストファイル* を作成します。
+# Create a test file for Test-driven development.
 # Write your Perl code, using the Movable Type API. The API is documented using the perldoc format, and can be viewed with the following command:
 <pre> $ cd lib
  $ perldoc MT.pm</pre>
@@ -125,8 +125,8 @@ A plugin can extend Movable Type, using some of:
 ** It is possible to extend existing objects or create new objects using the MT component
 * Managing plugin components
 ** Add new management screens to the CMS for adding, deleting and modifying your components
-* config.yamlによるプラグインの設定
-** 従来のxxx.plでのプラグインの設定も可能ですが、あたらしくonfig.yamlでの設定も可能になりました。
+* Implementation by config.yaml
+** We recommends new style plugin definition by config.yaml. Of course, You can still write a plugin by xxx.pl.
 ** xxx.plで可能だったperl関数を直接書き込むといったテクニックはconfig.yamlでも利用可能です。しかし、エラーになった場合にどの部分でエラーが発生しているかが解りにくいためお勧めしません。
 
 <pre>tags:
