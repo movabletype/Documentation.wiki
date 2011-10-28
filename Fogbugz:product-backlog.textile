@@ -413,6 +413,8 @@ h2. MTML
 * "104286":http://movabletype.fogbugz.com/default.asp?104286 FR: Improve cascading mt:Include and its context switching
 * "104737":http://movabletype.fogbugz.com/default.asp?104737 Global pre process context modifier for template engine
 * "106989":https://movabletype.fogbugz.com/default.asp?106989 Add advanced boolean logic support to author attribute (inside mt:Entries)
+* "106992":https://movabletype.fogbugz.com/default.asp?106992 Allowing previous or next entries by author - FogBugz
+
           
 h2. Multiblog
 * "45693":http://movabletype.fogbugz.com/default.asp?45693 Should we add asset MultiBlog rebuild trigger? 
