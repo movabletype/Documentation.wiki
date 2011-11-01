@@ -1,6 +1,6 @@
 h1. Plugin Localization
 
-h1. +ローカライズ技術+
+h1. +Localization Mechanics+
 
 Movable Type works around the globe, and we try to enable each user to work in his own native language. 
 
@@ -23,17 +23,17 @@ A phrases or keywords are translated to the target language. For example, in the
 <__trans phrase="Close">
 </pre>
 
-これは「"Close"というフレーズに対応した文言を辞書ファイルから読み込み、&lt;&#95;&#95;trans&gt; タグごと書き換えなさい」という指示になります。この"&lt;&#95;&#95;trans&gt;"タグは以前は"&lt;MT&#95;TRANS phrase="Close"&gt;"のように書いていました。"&lt;MT&#95;TRANS&gt;"タグも使えますが、MT5のお作法として"&lt;&#95;&#95;trans&gt;"を使って行きましょう。
+The "Close" phrase will be translated, with the result replacing the entire __trans tag. (In past versions we used other tag name, MT_TRANS. it still works, but please use the newer style, with the __trans tag name)
 
-各言語用の辞書ファイルは"$MT_DIR/lib/MT/L10N"以下に配置されます。
+The dictionary file for each language is placed below the "$MT_DIR/lib/MT/L10N" directory.
 
-|_. 言語|_. 辞書ファイル名|
-|日本語|ja.pm|
-|英語|en&#95;us.pm|
-|フランス語|fr.pm|
-|ドイツ語|de.pm|
-|スペイン語|es.pm|
-|オランダ語|nl.pm|
+|_. Language|_. Dictionary file|
+|Japanese|ja.pm|
+|English|en_us.pm|
+|French|fr.pm|
+|German|de.pm|
+|Spanish|es.pm|
+|Dutch|nl.pm|
 
 辞書の定義は、=&gt; の *左側に対象の文字列（フレーズ）* を、 *右側に変換結果* を定義するというシンプルなフォーマットです。たとえば、前述のフレーズ +Close+ について、 +閉じる+ と表示するには、日本語を表示する辞書ファイルja.pm内に、次のように定義します。
 
