@@ -15,9 +15,9 @@ Movable Type has been localized for the following languages:
 * Spanish
 * Dutch
 
-Movable Typeの管理画面にログインし、自分のユーザー情報の編集で使用言語を変更すると各言語のインターフェースで管理画面が表示されるのが確認できます。これは、各言語ごとに辞書ファイルが用意されていて、それぞれ表示を切り替えているために可能になっています。
+The default for user language is in System Overview->Settings->User->Default User Language. And then each user can set his own language in his profile page. 
 
-辞書にひもづけるためのフレーズ（キーワード）はテンプレートファイルに書かれています。例えば"$MT_DIR/tmpl/cms/error.tmpl"を見ると以下のように書かれている場所があります。
+A phrases or keywords are translated to the target language. For example, in the "$MT_DIR/tmpl/cms/error.tmpl" template there is the following line:
 
 <pre>
 <__trans phrase="Close">
