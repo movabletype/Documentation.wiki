@@ -1,4 +1,4 @@
-h1. プラグインのローカライゼーションについて
+h1. Plugin Localization
 
 h1. +はじめに+
 
