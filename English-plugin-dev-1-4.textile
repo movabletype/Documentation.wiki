@@ -1,23 +1,19 @@
 h1. Plugin Localization
 
-h1. +はじめに+
-
-今回はローカライズによる多言語対応について、その仕組みとプラグインでの利用についてを解説します。
-
 h1. +ローカライズ技術+
 
-一般的にローカライズとは、使用する言語環境に合わせてプログラムを動作させるようにすることを指します。
+Movable Type works around the globe, and we try to enable each user to work in his own native language. 
 
-ローカライズは英語で"Localization"といいますが長いため"L（１０文字）n"、すなわち"L10N"と略表記されます。
+Btw, because the word 'Localization' is so long, there is a abbreviation for that: L10N. Saying "that word with L in the beginning, N in the end, and 10 more letters that I don't remember in the middle".
 
-Movable Typeの場合、以下の言語について利用できるようにローカライズされています。
+Movable Type has been localized for the following languages:
 
-* 日本語
-* 英語
-* フランス語
-* ドイツ語
-* スペイン語
-* オランダ語
+* Japanese
+* English
+* French
+* German
+* Spanish
+* Dutch
 
 Movable Typeの管理画面にログインし、自分のユーザー情報の編集で使用言語を変更すると各言語のインターフェースで管理画面が表示されるのが確認できます。これは、各言語ごとに辞書ファイルが用意されていて、それぞれ表示を切り替えているために可能になっています。
 
