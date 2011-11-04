@@ -63,9 +63,9 @@ For which you use in your templates:
 <__trans phrase="Pages: from [_1] to [_2]" params='32%%64' >
 </pre>
 
-これで表示は「32～64ページ」となります。 *"params"* に可変値を記載し、可変項目が複数ある場合は *"[&#95;1]"* , *"[&#95;2]"* と指定していき、 *"params"* のセパレータは +"%%"+ になります。（今回は32と64は固定値ですが、他のページや管理画面内での利用など用途が広く考えられます。）
+And the output will be "32～64ページ", with the parameters embedded in place. notice the +"%%"+ separator between the different parameters. Also, in this case 32 and 64 are fixed values, but can be output of other template tags too.
 
-これらの辞書機能を、テンプレート・ファイルだけではなく、スクリプト内で利用するための関数（メソッド）として、 *translate関数* が用意されています。この関数を利用することで、エラーメッセージやログなどのスクリプトの処理結果を言語にあわせて出力できます。
+In addition to this template tag there are also translation functions that can be used inside you Perl code for printing error massages and log in the configured language
 
 h1. +言語別に処理する仕組みをプラグインにも適用する+
 
