@@ -51,13 +51,13 @@ Translation resolution order:
 # If not found, it will be searched in the default language, English, in the *en_us.pm* file
 # If still not found, for normal string it will be simply displayed, for a keyword (that start with '&#95;') there will be an error
 
-ページ数などを含んだフレーズの場合、文字列が可変なため違った指定をする必要があります。可変する場所を *"[&#95;1]"* といった形でまとめます。
+In the case that the translation need parameters, such as page number or user name, use the *"[&#95;1]"* syntax inside the phrase and the translation. for example:
 
 <pre>
 'Pages: from [_1] to [_2]' => '[_1]～[_2]ページ',
 </pre>
 
-この指定で以下のような記述が可能になります。
+For which you use in your templates:
 
 <pre>
 <__trans phrase="Pages: from [_1] to [_2]" params='32%%64' >
