@@ -67,11 +67,11 @@ And the output will be "32～64ページ", with the parameters embedded in place
 
 In addition to this template tag there are also translation functions that can be used inside you Perl code for printing error massages and log in the configured language
 
-h1. +言語別に処理する仕組みをプラグインにも適用する+
+h1. +So, how do I handle different languages in my plugin?+
 
-上で説明した内容はプラグインでも利用できます。プラグインに関連する項目について辞書ファイルを用意し、config.yamlに辞書ファイルの設定（"l10n_class: MyPlugin02::L10N"）を記載します。
+All the info above is true for plugins too. Just specify in the config.yaml file the directory of the translation dictionaries. ("l10n_class: MyPlugin02::L10N")
 
-h2. 編集前のconfig.yaml
+h2. config.yaml before adding L10N
 
 <pre>
 id: MyPlugin02
@@ -83,7 +83,7 @@ author_link: http://www.example.com/about/
 doc_link: http://www.example.com/docs/
 </pre>
 
-h2. 編集後のconfig.yaml
+h2. config.yaml after adding L10N
 
 <pre>
 id: MyPlugin02
