@@ -96,9 +96,9 @@ doc_link: http://www.example.com/docs/
 l10n_class: MyPlugin02::L10N
 </pre>
 
-h2. L10N.pm の作成
+h2. Writing L10N.pm
 
-辞書ファイルの雛形を作ります。'MT::Plugin::L10N'の継承クラスとして作成することで、細かい実装について気にする必要がなくなります。
+Just inherit from 'MT::Plugin::L10N', and let it handle everything:
 
 <pre>
 package MyPlugin02::L10N;
@@ -108,9 +108,9 @@ use base 'MT::Plugin::L10N';
 1;
 </pre>
 
-h2. en_us.pmの作成
+h2. Writing en_us.pm
 
-英語の辞書ファイルを作成します。'MyPlugin02::L10N'の継承クラスとして作成します。
+Create a file for your English translation. inherit from the 'MyPlugin02::L10N' class that we just wrote:
 
 <pre>
 package MyPlugin02::L10N::en_us;
