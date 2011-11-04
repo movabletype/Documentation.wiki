@@ -35,21 +35,21 @@ The dictionary file for each language is placed below the "$MT_DIR/lib/MT/L10N" 
 |Spanish|es.pm|
 |Dutch|nl.pm|
 
-辞書の定義は、=&gt; の *左側に対象の文字列（フレーズ）* を、 *右側に変換結果* を定義するというシンプルなフォーマットです。たとえば、前述のフレーズ +Close+ について、 +閉じる+ と表示するには、日本語を表示する辞書ファイルja.pm内に、次のように定義します。
+Inside these files, translation are simply key-value combinations of original_phrase =&gt; translation. For example, the +Close+ word is translated in the Japanese translation file ja.pm as: 
 
 <pre>
 'Close' => '閉じる',
 </pre>
 
-また、機能の解説のように、変換対象の文字列が単文でない場合、"&#95;"から始まるキーワードを利用することもできます。
+If this phrase is not a simple word or sentence, we use "&#95;" in the beginning of the phrase. for example, '_USAGE_FORGOT_PASSWORD_1'
 
 Movable Typeの管理画面は、HTMLファイルのようなテンプレートファイル（TMPLファイル）を用意して、そこに表示する内容を定義します。（実際先ほど例に挙げた"$MT_DIR/tmpl/cms/error.tmpl"を見るとHTMLファイルに似た記述になっている事が分かります。）そして表示する際、テンプレートエンジンがTMPLファイルを解析し"<&#95;&#95;trans>"タグがあれば辞書ファイルを参照して置き換えます。この際、指定されている言語の辞書ファイルに対応するフレーズが無い場合はデフォルトの英語の文言に置き換わります。また、指定した言語にも、英語辞書にも無い時はフレーズであればそのまま置き換え、"&#95;"で始まるキーワードの場合はエラーとなります。
 
-整理すると以下の様になります。
+Translation resolution order:
 
-# 指定した辞書ファイルを最初に参照します。たとえば、日本語の場合、 *ja.pm* の内容を最初に参照します。
-# 最初の参照でフレーズがみつからない場合、英語の辞書ファイル *en_us.pm* の内容を参照します。
-# 英語の辞書ファイルにもみつからない場合は、変換する対象が文字列ならば文字列を、キーワード（&#95;から始まる文字列）の場合はエラーを表示します。
+# First the phrase will be searched in the current language file (i.e. *ja.pm*)
+# If not found, it will be searched in the default language, English, in the *en_us.pm* file
+# If still not found, for normal string it will be simply displayed, for a keyword (that start with '&#95;') there will be an error
 
 ページ数などを含んだフレーズの場合、文字列が可変なため違った指定をする必要があります。可変する場所を *"[&#95;1]"* といった形でまとめます。
 
