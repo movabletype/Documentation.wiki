@@ -177,12 +177,11 @@ If you need help returning to English, click on your name in the upper-right cor
 
 h1. +Summary+
 
+As much as we like English, think that everyone around the globe knows it, or should know it, people are just more comfortable working in their native language. 
 
-今回はMovable Typeの中でローカライズの挙動と、プラグインでの利用方法を解説しました。
+Also, Movable Type itself includes translation to French, German, Spanish and Dutch too. So even it is unrealistic to support all of them right out of the bat, at least we can have the infrastructure to add support to these languages easily in the future
 
-ローカライズはMovable Typeの動作の中で、とても重要なものの中の一つです。今回きっちりと覚えて、英語文言を用意し海外の人にも使ってもらえるプラグインを作成しましょう！！もちろんドイツ語など他の言語辞書も用意できたら、すばらしいですね！！
-
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin02.zip(1.86KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin02.zip]]
 
