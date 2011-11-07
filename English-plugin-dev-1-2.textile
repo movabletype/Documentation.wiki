@@ -224,9 +224,8 @@ StyleCatcher lets you easily browse through styles and then apply them to your b
 
 h1. +Summary+
 
-It is not necessary to be a YAML expert to develop Movable Type plugins, and these basics will help you with most of the things that you need. 
+It is not necessary to be a YAML expert to develop Movable Type plugins, and these basics will help you with most of the things that you need. You will learn more about the Movable Type registry system later in this tutorial, so let't continue to the next chapter !
 
-レジストリについてはハードルが高いと思いますが、プラグイン開発を進めると徐々に解ってきますので次のステップに進みましょう。
 
 h1. +Navigation+
 
