@@ -127,7 +127,7 @@ A plugin can extend Movable Type, using some of:
 ** Add new management screens to the CMS for adding, deleting and modifying your components
 * Implementation by config.yaml
 ** We recommend new style plugin definition by config.yaml. Of course, You can still write a plugin by xxx.pl.
-** You can also write your perl functions in config.yaml just same as xxx.pl style, but it is not recommended since it will make harder to trace a bug when you are debugging. 
+** You can write your perl functions in config.yaml as a following example, but it is not recommended since it will make harder to trace a bug when you are debugging. 
 
 <pre>tags:
     function:
