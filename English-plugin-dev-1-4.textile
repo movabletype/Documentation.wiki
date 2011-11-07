@@ -127,9 +127,10 @@ use vars qw( %Lexicon );
 1;
 </pre>
 
-h2. ja.pmの作成
+h2. Writing ja.pm
 
-日本語の辞書ファイルを作成します。'MyPlugin02::L10N::en_us'の継承クラスとして作成します。
+Well, for this you need to know Japanese. And if so, did you know that we have a Japanese version of this documentation too? it is very good - take a look!
+Create a file for your Japanese translation, that inherits from MyPlugin02::L10N::en_us
 
 <pre>
 # Sample Plugin: Plugin L10N
@@ -149,9 +150,9 @@ use vars qw( %Lexicon );
 1;
 </pre>
 
-h2. ファイルの配置
+h2. Directory Structure
 
-作成した辞書ファイルを配置します。
+This is how your plugin directory will look like now:
 
 <pre>
 MT_DIR/
@@ -166,13 +167,16 @@ MT_DIR/
                |＿ ja.pm
 </pre>
 
-h2. プラグインの表示結果
+h2. View the result of your hard work
 
-ファイルを正しく配置した上で、管理画面のプラグイン設定を開くと以下の様に表示され正しく動作していることが分かります。
+If all done correctly, change your language to Japanese and look on Tools->Plugins and open the configuration of this plugin. It should look like in this screen capture:
 
 !http://www.movabletype.jp/documentation/developer/plugins/images/l10n_01.png!
 
-h1. +まとめ+
+If you need help returning to English, click on your name in the upper-right corner and look for the combo-box of the languages. select English, and click the save button below
+
+h1. +Summary+
+
 
 今回はMovable Typeの中でローカライズの挙動と、プラグインでの利用方法を解説しました。
 
