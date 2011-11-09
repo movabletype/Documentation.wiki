@@ -1,24 +1,22 @@
 h1. Test Driven Development of Plugins
 
-h1. +はじめに+
+h1. +Introduction+
 
-テストドリブンでのプラグイン開発と、それに伴ったファンクションタグプラグイン（Perl, PHP）を作成していく手順を解説します。
+Here we will see how to test your function-tags. which of course brings us to the question:
 
-h1. +ファンクションタグとは？+
+h1. +What are function-tags?+
 
-ファンクションタグは、MTタグの中でも値の出力を担っている部分です。"&lt;MTEntryTitle&gt;"などもファンクションタグの一つです。タグに与えられた情報、タグから得られた情報から文字列を作成し出力します。
+Function-tag is the code responsible for taking a tag, i.e. "&lt;MTEntryTitle&gt;" and replacing the tag with the requested info. 
 
-今回は単純なファンクションタグを作成します。
+We will make a simple tag, just to see how it works.
 
-h1. +テストドリブン開発とは？+
+h1. +What is Test-Driven Development?+
 
-従来の開発手法ではコードを書き終わってから結合テストを行うのが主でした。しかし、この手法ではエラーが出た際に問題箇所の特定がしづらく、バグの温床となってしまう場面が多々ありました。
+Traditionally the testing phase came after the development ended. However, in that method it is difficult to know where the bug is when we get an error. Plus it is possible that a bug in the beginning in the development will require change a lot of code that was written afterwards. it is easier to catch and correct bug as soon as possible.
 
-そこで、仕様書からテストケースを先に書いてしまい、単体テストや結合テストを行ってテストが正しく成功すること（もしくは明示的に失敗させること）でコードの確実性を持たせる手法として「テストドリブン開発」または「テストファースト開発」という開発手法が確立されました。
+Test Driven Development makes us write the test even before we write the code, from the spec. then we write the code to make these tests pass. 
 
-Movable Typeの開発も同様にテストケースを書きテストを行っています。
-
-そこで、プラグイン開発でもテストドリブン開発を行って行きましょう。
+In Movable Type we have a suite of tests, so we can make sure that new code does not break old features. And you can do it in your plugin too
 
 h1. +プラグインの仕様とテストケースの作成+
 
