@@ -18,55 +18,53 @@ Test Driven Development makes us write the test even before we write the code, f
 
 In Movable Type we have a suite of tests, so we can make sure that new code does not break old features. And you can do it in your plugin too
 
-h1. +プラグインの仕様とテストケースの作成+
+h1. +Creating a test case for the plugin+
 
-h2. プラグインの仕様
+h2. Test Target
 
-プラグイン（MyPlugin03）の仕様ですが、ここでは簡単に"&lt;MTHelloWorld&gt;"タグを書くと"Hello, world!"と表示されるファンクションタグとします。
+We will make a plugin (MyPlugin03) that have a tag "&lt;MTHelloWorld&gt;" that just prints "Hello, world!"
 
 <pre>
 <MTHelloWorld> => Hello, world!
 </pre>
 
-h2. テスト環境の準備
+h2. Setting up testing environment
 
-テストファイルを書く前にテスト環境の準備をします。テストする環境は仮想環境などを利用し、本番環境では絶対に行わないで下さい。理由はセキュリティ的に問題が発生する可能性があることと、テスト実行時にデータベースのリフレッシュを行うため本番データベースに負荷をかけないようにするためです。この後はMovable TypeがCentOS5で、既に動作するよう設定済みとして解説します。
+Before we write a test, we need a testing environment. It is generally not a good idea to test your code against the production database, as it can overload it or delete important information by accident. 
+The instructions below were written for CentOS5, (which is a Linux distribution) and may be a bit different on your machine. 
 
-* Six Apartのサイトからテストスクリプト群を、Movable Typeの配置場所（$MT_DIRとします）配下にダウンロード 
+* Download the code from Github
 
 <pre>
-$ cd $MT_DIR
-$ svn co http://code.sixapart.com/svn/movabletype/trunk/t/
+$ git clone git://github.com/movabletype/movabletype.git
 </pre>
 
-* Perlモジュール（Test::Deep）のインストール
+* Install the Test::Deep Perl module
 
 <pre>
 # cpan Test::Deep
 
-  以下のモジュールもインストールします（cpanコマンドが自動的にインストールするかどうかを聞いてきます）
+  The following dependancy modules will be installed. (cpan may ask for your consent)
 
     Test::Tester
     Test::NoWarnings
     Test::Builder
 </pre>
 
-* DBの準備
-
-プラグインテスト用のデータベースを作成します
+* Prepare the Database
 
 <pre>
 mysql> CREATE DATABASE mt_test;
 mysql> GRANT ALL PRIVILEGES ON mt_test.* TO mt@localhost;
 </pre>
 
-* php-mysql と php-gd をyumでインストール 
+* Install php-mysql and php-gd using the yum command 
 
 <pre>
 # yum install php-mysql php-gd
 </pre>
 
-h2. テストファイルの配置位置など
+h2. Test files location
 
 テストケースを配置するのは対象とするプラグインディレクトリの直下の"t"ディレクトリになります。
 
