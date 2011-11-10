@@ -66,10 +66,10 @@ mysql> GRANT ALL PRIVILEGES ON mt_test.* TO mt@localhost;
 
 h2. Test files location
 
-テストケースを配置するのは対象とするプラグインディレクトリの直下の"t"ディレクトリになります。
+Please create a "t" directory for your tests under the plugin's script directory
 
 <pre>
-例）00-compile.t, 01-tags.t
+i.g.）00-compile.t, 01-tags.t
 
 $MT_DIR/
 |__ plugins/
@@ -79,9 +79,9 @@ $MT_DIR/
          |＿ 01-tags.t
 </pre>
 
-h2. テストケース１（必要クラスのロードテスト, 00-compile.t）の作成
+h2. Test case #1 - class loading test, 00-compile.t
 
-プラグインに必要なクラスがロードされているか確認するためのテストケースを作成します。
+Our first test case verify that the plugin's modules can be loaded at all
 
 <pre>
 use strict;
@@ -101,15 +101,15 @@ require_ok('MyPlugin03::Tags');
 1;
 </pre>
 
-このテストケースでは以下のテストを行います。
+This test checks the following:
 
-# MyPlugin03がプラグインとして正しくロードされているか？
-# MyPlugin03::L10N クラスが正しくrequireされているか？
-# MyPlugin03::L10N::ja クラスが正しくrequireされているか？
-# MyPlugin03::L10N::en_us クラスが正しくrequireされているか？
-# MyPlugin03::L10N::Tags クラスが正しくrequireされているか？
+# Was MyPlugin03 successfully loaded?
+# Can the MyPlugin03::L10N module be 'require'-ed without error?
+# Can the MyPlugin03::L10N::ja module be 'require'-ed without error?
+# Can the MyPlugin03::L10N::en_us module be 'require'-ed without error?
+# Can the MyPlugin03::L10N::Tags module be 'require'-ed without error?
 
-テストの個数が5件なので"use Test::More tests =&gt; 5;"と指定しています。 
+The line "use Test::More tests =&gt; 5;" tells the testing framework to expect five tests. So if the test crashes halfway, it will know to tell you that not all the tests ran
 
 h2. テストケース２（タグの挙動テスト, 01-tags.t）の作成
 
