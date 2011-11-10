@@ -79,7 +79,7 @@ $MT_DIR/
          |＿ 01-tags.t
 </pre>
 
-h2. Test case #1 - class loading test, 00-compile.t
+h2. Test case #0 - class loading test, 00-compile.t
 
 Our first test case verify that the plugin's modules can be loaded at all
 
@@ -113,6 +113,12 @@ The line "use Test::More tests =&gt; 5;" tells the testing framework to expect f
 
 h2. Test case #1 - Testing tag behavior, 01-tags.t
 
+As this test's supporting code is quite long, we don't include all of it here, just the important part. You can find the complete example in the complete example download at the end of this page. 
+The parts that you need to edit are between the "#===== Edit here" line and the "#=====" mark. 
+
+The test checks your tags in both the Perl publisher and the PHP publisher. This is why the tests are written in JSON - a data representation that can be used by both languages
+
+In the test below, three 
 与えられたMTタグと、それに対して出される結果をJSON形式でテストケースファイル内に表記します。（"#===== Edit here"の場所）
 
 JSONの一行が一つのテストになっており以下のテストを行います。
