@@ -111,7 +111,7 @@ This test checks the following:
 
 The line "use Test::More tests =&gt; 5;" tells the testing framework to expect five tests. So if the test crashes halfway, it will know to tell you that not all the tests ran
 
-h2. テストケース２（タグの挙動テスト, 01-tags.t）の作成
+h2. Test case #1 - Testing tag behavior, 01-tags.t
 
 与えられたMTタグと、それに対して出される結果をJSON形式でテストケースファイル内に表記します。（"#===== Edit here"の場所）
 
