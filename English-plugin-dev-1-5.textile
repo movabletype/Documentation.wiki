@@ -118,20 +118,15 @@ The parts that you need to edit are between the "#===== Edit here" line and the 
 
 The test checks your tags in both the Perl publisher and the PHP publisher. This is why the tests are written in JSON - a data representation that can be used by both languages
 
-In the test below, three 
-与えられたMTタグと、それに対して出される結果をJSON形式でテストケースファイル内に表記します。（"#===== Edit here"の場所）
+In the test below, three things are tested:
+# For empty string we expect empty response
+# For the "&lt;MTHelloWorld&gt;" tag we expect to receive "Hello, world!"
+# For the "&lt;MTHelloWorld lower_case="1"&gt;" tag we expect to receive hello, world!"
 
-JSONの一行が一つのテストになっており以下のテストを行います。
-
-# 入力が何も無い場合、レスポンスも無い（空）
-# 入力が"&lt;MTHelloWorld&gt;"だったら、レスポンスは"Hello, world!"
-# 入力が"&lt;MTHelloWorld lower_case="1"&gt;だったら、全て小文字になりレスポンスは"hello, world!"
-
-注意） 
-
-* テストをスキップする行がある場合({"r" : "0",）のように記述してください。
-* JSONではデータの最終行に","をつけませんのでご注意ください。("hello, world!"} &lt;= コンマなし）
-* 今後のテストケースは、このJSONの部分を変更するだけで再利用できます。
+Note:
+* If you have test that your want to disable for now, change the 'r' parameter to 0: '{"r" : "0",'
+* The last line of the JSON data can not have a comma
+* You can extend this test by adding more lines to the JSON data 
 
 <pre>
 use strict;
@@ -170,7 +165,7 @@ JSON
 $test_json =~ s/^ *#.*$//mg;
 $test_json =~ s/# *\d+ *(?:TBD.*)? *$//mg;
 
-（後略）
+（excerpt）
 </pre>
 
 h2. テストの実行方法
