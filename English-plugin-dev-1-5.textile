@@ -222,7 +222,7 @@ As it is no fun to run tests one by one, or to hunt down errors in a long output
   Failed 2/2 test scripts, 0.00% okay. 7/12 subtests failed, 41.67% okay.
 </pre>
 
-h1. +Developing a function-tag+
+h1. +Developing a function-tag - Perl+
 
 We start from the plugin created in the last chapter, MyPlugin02
 
@@ -300,7 +300,7 @@ use vars qw( %Lexicon );
 
 h2. Tags.pm
 
-新規で作成されるパッケージです。ハンドラ"_hdlr_Hello_world"が実装されています。"&lt;MTHelloWorld&gt;"タグにより、このハンドラが呼ばれ戻り値として"Hello, world!"が返りブログ記事などに表示されます。
+A new module, with a function _hdlr_hello_world. this function will be called by MT when it encounter the "&lt;MTHelloWorld&gt;" tag, and we want it to return "Hello, world!"
 
 <pre>
 package MyPlugin03::Tags;
@@ -315,7 +315,7 @@ sub _hdlr_hello_world {
 1;
 </pre>
 
-h2. ファイルの配置
+h2. Current directory structure
 
 <pre>
 $MT_DIR/
@@ -334,13 +334,13 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +ファンクションタグプラグインの開発(PHP)+
+h1. +Developing a function-tag - PHP+
 
-ついPerl版のプラグインの作成で終わってしまいがちですが、ダイナミックパブリッシングに対応するためにもPHPのプラグインも同時に開発しましょう。
+now lets not forget our PHP-loving friends, and support dynamic publishing
 
 h2. function.mthelloworld.php
 
-ファイル名はファンクションタグである事と&lt;MTHelloWorld&gt;タグである事から、 function.mthelloworld.phpとなります。
+The file name expressing that this is a function tag, whose name is 'MTHelloWorld'
 
 <pre>
 <?php
@@ -350,11 +350,9 @@ h2. function.mthelloworld.php
 ?>
 </pre>
 
-function名はsmarty記法にのっとってsmarty_function_mthelloworldとなります。
+The file name and function name is according to the smarty PHP framework. It will be used when this tag will be encountered
 
-ファンクションタグとして&lt;MTHelloWorld&gt;が呼ばれると、このfunctionが"Hello, world!"を返し、ブログ記事などにダイナミックに表示されます。
-
-h2. ファイルの配置
+h2. Current directory structure
 
 <pre>
 $MT_DIR/
@@ -375,9 +373,9 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +テストの実行+
+h1. +Test Running+
 
-では、作成したプラグインに対してテストを行います。
+Lets test the new plugin
 
 h2. 00-compile.t
 
