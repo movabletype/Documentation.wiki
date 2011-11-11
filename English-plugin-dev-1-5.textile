@@ -409,7 +409,7 @@ ok 6 - perl test 3
 ok 7 - ok - php test 1 ok - php test 2 ok - php test 3 
 </pre>
 
-h2. proveコマンドでのテスト
+h2. Or with the prove command
 
 <pre>
 $ prove plugins/MyPlugin03/t/*.t
@@ -419,12 +419,12 @@ All tests successful.
 Files=2, Tests=12, 25 wallclock secs (14.38 cusr +  4.03 csys = 18.41 CPU)
 </pre>
 
-h2. 明示的にエラーを起こさせる
+h2. Understanding test errors
 
-上記のテストは全て成功しました。テストプログラムを修正して明示的にエラーを起こさせる事も可能ですが、ここではJSONのテスト情報を故意に書き換えエラーを発生させてみます。
+Now everything rosy, and all test passed. but sometimes there are bugs, and we get errors. Lets change the test files a bit, so we can get errors and explain them
 
 <pre>
-書き換え前
+Before the change
 
 #===== Edit here
 my $test_json = <<'JSON';
@@ -436,7 +436,7 @@ my $test_json = <<'JSON';
 JSON
 #=====
 
-書き換え後
+After the change
 
 #===== Edit here
 my $test_json = <<'JSON';
@@ -449,8 +449,10 @@ JSON
 #=====
 </pre>
 
+We changed 'lower_case' to 'upper_case', and made the 'w' in the second JSON line to upper 'W'.
+
 <pre>
-実行結果
+Test Output
 
 $ perl plugins/MyPlugin03/t/01-tags.t 
 1..7
