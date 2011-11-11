@@ -478,15 +478,14 @@ got: Hello, world!not ok - php test 3\#     expected: hello, world!\#          g
 # Looks like you failed 2 tests of 7.
 </pre>
 
-結果を見ると、以下のエラーがPerlとPHP共に発生した事がわかります。
+Looking at the results reveals that both Perl and PHP has encountered the following error.
 
-# test 2 で"Hello, World!"が期待されたのに"Hello, world!"が戻ってきた
-# test 3 で"hello, world!"が期待されたのに"HELLO, WORLD!"が戻ってきた
+# In test 2 "Hello, World!" was expected but "Hello, world!" came back
+# In test 3 "hello, world!" was expected but "HELLO, WORLD!" came back
 
-このように不具合箇所を修正していく事でバグの少ないコードを書いていく事ができます。
+h1. +Summary+
 
-h1. +まとめ+
-
+I know, I know. creating tests is a boring task, and you want to zoom ahead and create your cool plugin. But with each test that you create and run, you gain confidence that it is working OK, and there whatever changes you did right now did not corrupted existing functionality. 
 今回はボリュームが大きくなりましたがテストドリブンのプラグイン開発をする理由を実感していただけたでしょうか？
 
 テストドリブン開発でテストが通るようになっても、テストケースの作成の仕方しだいでは潜在的なバグが残る可能性はあります。しかし単体テストや複合テストのテストケースを先に作成する事で単純なバグの大半は修正可能になるはずです。
