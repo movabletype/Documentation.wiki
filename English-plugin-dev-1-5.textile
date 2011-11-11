@@ -168,9 +168,9 @@ $test_json =~ s/# *\d+ *(?:TBD.*)? *$//mg;
 （excerpt）
 </pre>
 
-h2. テストの実行方法
+h2. Running the tests
 
-まだプラグインが出来ていませんが、この状態でテストをするとどうなるのか試してみましょう。
+We haven't written anything that the tests are trying to verify, so lets run them and see what happens:
 
 <pre>
   $ cd $MT_DIR
@@ -194,12 +194,12 @@ h2. テストの実行方法
   ok 4 - perl test 1
   # -- error compiling: <MTHelloWorld> at line 1 is unrecognized.
   Use of uninitialized value in concatenation (.) or string at plugins/MyPlugin03/t/01-tags.t line 87.
-  （以下略）
+  （snip）
 </pre>
 
-何も実装されていないので、ブログの読み込みなど一部を除いて全てエラーになっています。
+As expected, almost everything ended up as errors. (except some setup-tests in the second test)
 
-また、テストケースを直接Perlで実行する方法と、proveコマンドを使う方法の２つがあります。proveコマンドはPerlで実行した時よりも個々の情報出力は少なめですが、実行結果を数値で表示してくれます。エラーが出るうちはperlコマンドでテストを行い、ある程度エラーが出なくなったらproveコマンドに移行するのが良いでしょう。proveコマンドは複数ファイルを指定して実行が可能です。
+As it is no fun to run tests one by one, or to hunt down errors in a long output, we use the 'prove' command to do all this for us. just tell it which files to run (wildchars are OK) and it will run them all and output a report in the end. *then* you can scan the output for errors, as you already know where they are
 
 <pre>
   $ prove plugins/MyPlugin03/t/*.t
