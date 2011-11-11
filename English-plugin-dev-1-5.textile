@@ -222,13 +222,13 @@ As it is no fun to run tests one by one, or to hunt down errors in a long output
   Failed 2/2 test scripts, 0.00% okay. 7/12 subtests failed, 41.67% okay.
 </pre>
 
-h1. +ファンクションタグプラグインの開発(Perl)+
+h1. +Developing a function-tag+
 
-前章で作成したMyPlugin02を元にプラグインを作成します。
+We start from the plugin created in the last chapter, MyPlugin02
 
 h2. config.yaml
 
-&lt;MTHelloWorld&gt;タグの追加には以下のように"tags"=&gt; "function"=&gt; "タグ名" =&gt; $プラグイン名::ハンドラ名 を記述します。
+For adding our &lt;MTHelloWorld&gt; tag, we need to add to the config.yaml the record: "tags"=&gt; "function"=&gt; "Tag name" =&gt; $PluginName::Handler
 
 <pre>
 
@@ -249,7 +249,7 @@ tags:
 
 h2. L10N.pm
 
-MyPlugin02と比べてパッケージ名だけが変更になっています。
+For now, in the localization modules, only the name of the plugin was changed:
 
 <pre>
 package MyPlugin03::L10N;
@@ -261,7 +261,7 @@ use base 'MT::Plugin::L10N';
 
 h2. L10N/en_us.pm
 
-パッケージ、クラス名、辞書の変更などが行われています。
+Likewise, here too we changed the plugin name, but also the description
 
 <pre>
 package MyPlugin03::L10N::en_us;
@@ -280,7 +280,7 @@ use vars qw( %Lexicon );
 
 h2. L10N/ja.pm
 
-L10N/en_us.pmと同じく、パッケージ名、クラス名、辞書の変更などが行われています。
+And similar changes to the Japanese translation file:
 
 <pre>
 package MyPlugin03::L10N::ja;
