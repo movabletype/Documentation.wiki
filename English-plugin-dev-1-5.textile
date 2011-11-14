@@ -486,17 +486,12 @@ Looking at the results reveals that both Perl and PHP has encountered the follow
 h1. +Summary+
 
 I know, I know. creating tests is a boring task, and you want to zoom ahead and create your cool plugin. But with each test that you create and run, you gain confidence that it is working OK, and there whatever changes you did right now did not corrupted existing functionality. 
-今回はボリュームが大きくなりましたがテストドリブンのプラグイン開発をする理由を実感していただけたでしょうか？
 
-テストドリブン開発でテストが通るようになっても、テストケースの作成の仕方しだいでは潜在的なバグが残る可能性はあります。しかし単体テストや複合テストのテストケースを先に作成する事で単純なバグの大半は修正可能になるはずです。
+And never forget to test your tests - by changing them a bit and see them failing. this helps eliminate the possibility of wrong tests that just pass without actually testing what is important to you. 
 
-またテスト中にテストケースが誤っていた事が分かったとします。その場合、単純にテストケースを変更してテストを通す事だけに注力するだけでなく、なぜエラーが発生したかを再検討してください。実はテストケースは正しく、潜在バグがそこに眠っているかもしれないからです。
+Please release the tests with the plugin itself. It may help your users, when debugging a problem, to verify that the plugin is installed and working as intended
 
-テストが終了しリリースの際には、この"t"ディレクトリは含まずにリリースしてください。なぜなら、この"t"ディレクトリは開発者しか利用しないものだからです。
-
-このドキュメントでテストドリブン開発とPHPプラグイン開発に興味を持っていただければ幸いです。
-
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin03.zip(5.87KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin03.zip]]
 
