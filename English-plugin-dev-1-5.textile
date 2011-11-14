@@ -497,4 +497,4 @@ h1. +Plugin Download+
 
 h1. +Navigation+
 
-[[Prev:Plugin localization|English-plugin-dev-1-4]] << [[Index|English-developer-guide]] >> [[Next:Future|English-plugin-dev-1-6]]
+[[Prev:Plugin localization|English-plugin-dev-1-4]] << [[Index|English-developer-guide]] >> [[Next:Developing Global Modifier Plugin|English-plugin-dev-1-6]]
