@@ -12,12 +12,12 @@ As we just read the Test Driven Development chapter, obviously we are going to w
 
 h2. Plugin Specification
 
-# タグによって与えられた文章を "rot13暗号":http://ja.wikipedia.org/wiki/ROT13 を用いて暗号化するグローバル・モディファイアを実装する。
-# 呼び出し時の引数が1のときのみ動作する @rot13="1"@
+# Enable encrypting tag content using "rot13 encryption", as described in: http://ja.wikipedia.org/wiki/ROT13
+# Should work only when @rot13="1"@ is specified as tag parameter 
 
-h2. テストケース（00-compile.t）
+h2. Test Case: 00-compile.t
 
-前回行ったMyPlugin03の内容と基本的に同じです。
+This is essentially the same as MyPlugin03 of the previous chapter
 
 <pre>
 use strict;
@@ -37,19 +37,18 @@ require_ok('MyPlugin04::Tags');
 1;
 </pre>
 
-h2. テストケース（01-tags.t）
+h2. Test case: 01-tags.t
 
-前回行ったテストからJSON部分を修正し利用します。エントリーを１件取得し、そのタイトルに対してrot13暗号をかけます。
+We will modify this test from the previous chapter. Here we will take the last entry, and apply the rot13 modifier to it
 
-テストするのは以下の４項目です。 
-
-# 空文字列をインプットすると、空文字列が戻ってくる。
-# エントリー１件を取得し、そのタイトル"A Rainy Day"が戻ってくる。
-# エントリー１件を取得し、そのタイトル"A Rainy Day"をrot13暗号化しない"A Rainy Day"が戻ってくる。(rot13="0")
-# エントリー１件を取得し、そのタイトル"A Rainy Day"をrot13暗号化した"N Enval Qnl"が戻ってくる。(rot13="1")
+In this test we will have four cases:
+# As always, for empty string we expect empty response
+# Check that the title without any modifier is what we expect
+# Check that the title with the modifier disabled is unchanged (rot13="0")
+# Check that the title with the modifier enabled is changed (rot13="1")
 
 <pre>
-（前略）
+（...snip...）
 
 #===== Edit here
 my $test_json = <<'JSON';
@@ -62,15 +61,16 @@ my $test_json = <<'JSON';
 JSON
 #=====
 
-（後略）
+（...snip...）
 </pre>
 
-h1. +rot13グローバル・モディファイアの開発（Perl）+
+h1. +Developing the rot13 global modifier (Perl)+
 
-前章で作成したMyPlugin03を元にプラグインを作成します。
+Again, we are modifying the previous MyPlugin03
 
 h2. config.yaml
 
+Add to the 
 グローバル・モディファイアを追加には以下のように"tags"=&gt; "modifier"=&gt; "モディファイア名" =&gt; $プラグイン名::ハンドラ名 を記述します。 
 
 <pre>
