@@ -8,6 +8,8 @@ Plug-ins are small pieces of code that adds functionality to your own Movable Ty
 # [[Plugin Localization|English-plugin-dev-1-4]]
 # [[Test Driven Development of Plugins|English-plugin-dev-1-5]]
 # [[Developing Global Modifier Plugin|English-plugin-dev-1-6]]
+# [[Developing Function Tags|English-plugin-dev-2-1]]
+
 
 h2. Movable Type 5.1
 
