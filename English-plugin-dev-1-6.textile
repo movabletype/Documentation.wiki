@@ -271,4 +271,4 @@ h1. +Plugin Download+
 
 h1. +Navigation+
 
-[[Prev:Test driven development of plugins|English-plugin-dev-1-5]] << [[Index|English-developer-guide]] >> [[Next:Future|English-plugin-dev-2-1]]
+[[Prev:Test driven development of plugins|English-plugin-dev-1-5]] << [[Index|English-developer-guide]] >> [[Next:Developing Function Tags|English-plugin-dev-2-1]]
