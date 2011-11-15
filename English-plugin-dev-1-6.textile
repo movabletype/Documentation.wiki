@@ -1,20 +1,16 @@
 h1. Developing Global Modifier Plugin
 
-h1. +はじめに+
+h1. +What is a Global Modifier?+
 
-今回は具体的なプラグインとしてグローバル・モディファイアプラグインを作成していく手順を解説します。
+A global modifier does post-tag processing. It can make all text upper-case or lower-case, can encode strings (i.e. URLs) and more. 
 
-h1. +グローバル・モディファイアとは？+
+For example, '&lt;MTEntryTitle lower_case="1"&gt;' will give us the entry title, lower cased. 
 
-グローバル・モディファイアは与えられた文字列に対して、すべて大文字に変換する、一部分にURLを付加するなどの加工処理を行います。
+h1. +Writing the Plugin and test cases+
 
-グローバル・モディファイアは、利用する際に'&lt;MTEntryTitle lower_case="1"&gt;'といった形で、タグに対して付与し利用します。
+As we just read the Test Driven Development chapter, obviously we are going to write test first and then the plugin itself
 
-h1. +プラグインの仕様とテストケースの作成+
-
-プラグインの仕様を決定し、それを元にテストケースの作成を作成しましょう。
-
-h2. プラグインの仕様
+h2. Plugin Specification
 
 # タグによって与えられた文章を "rot13暗号":http://ja.wikipedia.org/wiki/ROT13 を用いて暗号化するグローバル・モディファイアを実装する。
 # 呼び出し時の引数が1のときのみ動作する @rot13="1"@
