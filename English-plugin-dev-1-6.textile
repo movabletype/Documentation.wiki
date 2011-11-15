@@ -70,8 +70,7 @@ Again, we are modifying the previous MyPlugin03
 
 h2. config.yaml
 
-Add to the 
-グローバル・モディファイアを追加には以下のように"tags"=&gt; "modifier"=&gt; "モディファイア名" =&gt; $プラグイン名::ハンドラ名 を記述します。 
+Add to the file: "tags"=&gt; "modifier"=&gt; <modifier name> =&gt; $<plugin name>::<handler name>
 
 <pre>
 id: MyPlugin04
@@ -135,7 +134,7 @@ use vars qw( %Lexicon );
 
 h2. Tags.pm
 
-rot13の実装です。$arg（引数）に１が設定されていない場合は、そのままreturnします。１が設定されていた場合はrot13暗号をかけた$strをreturnします。 
+The implementation of rot13. if the $arg is not set to 1, return. if it is 1, then scramble the text using rot13 and return
 
 <pre>
 package MyPlugin04::Tags;
@@ -153,7 +152,7 @@ sub _hdlr_rot13 {
 1;
 </pre>
 
-h2. ファイルの配置
+h2. Directory structure
 
 <pre>
 $MT_DIR/
@@ -172,13 +171,11 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +rot13グローバル・モディファイアの開発（PHP）+
-
-PHP版のプラグイン開発を行います。
+h1. +Developing the rot13 global modifier (PHP)+
 
 h2. modifier.rot13.php
 
-ファイル名はグローバル・モディファイアである事と、モディファイア名がrot13である事から、modifier.rot13.phpとなります。 
+The file name specify that we have a global modifier whose name is rot13. simple.
 
 <pre>
 <?php
@@ -192,11 +189,11 @@ h2. modifier.rot13.php
 ?>
 </pre>
 
-function名はsmarty記法にのっとってsmarty_modifier_rot13となります。
+The function name is according the the smarty framework, smarty_modifier_rot13
 
-また実装に関してはPHP4.2以降にはrot13を行う"str_rot13()"関数があるので、そちらを用います。
+To make our life easier, we use the PHP function (from version 4.2) str_rot13()
 
-h2. ファイルの配置
+h2. Directory structure
 
 <pre>
 $MT_DIR/
@@ -217,9 +214,9 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +テストの実行+
+h1. +Running the tests+
 
-では、作成したプラグインに対してテストを行います。
+So lets run the tests, to see that we got it right
 
 h2. 00-compile.t
 
@@ -250,7 +247,7 @@ ok 6 - perl test 3
 ok 7 - ok - php test 1 ok - php test 2 ok - php test 3 
 </pre>
 
-h2. proveコマンドでのテスト
+h2. Or using the prove command
 
 <pre>
 $ prove plugins/MyPlugin04/t/*.t
@@ -260,7 +257,7 @@ All tests successful.
 Files=2, Tests=12, 24 wallclock secs (12.23 cusr +  4.98 csys = 17.21 CPU)
 </pre>
 
-全てのテストにパスし、初めに考えた仕様どおりに動作している事がわかります。
+Pass on the first try. excellent!
 
 h1. +まとめ+
 
