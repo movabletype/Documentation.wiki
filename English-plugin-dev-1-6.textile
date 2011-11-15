@@ -259,39 +259,16 @@ Files=2, Tests=12, 24 wallclock secs (12.23 cusr +  4.98 csys = 17.21 CPU)
 
 Pass on the first try. excellent!
 
-h1. +まとめ+
+h1. +Summary+
 
-グローバル・モディファイアは色々な場面で利用されます。（ "グローバル・モディファイアリファレンス":http://www.movabletype.jp/documentation/appendices/modifiers/ ）
+Global Modifiers have their place in the Movable Type template framework (see the complete list of core modifiers at: http://www.movabletype.org/documentation/appendices/modifiers/ ) and sometimes implementing one is better then implementing a new tag. Of course, each case for itself
 
-新規でファンクションタグを作成しなくても、新規にグローバル・モディファイアを作成する方が簡単な場合があります。これは状況や条件によるので、ケースバイケースでプラグインを作成してください。
+Now that we are professional plugin writers, the next chapters will talk more about tags, block tags and conditional tags
 
-プラグイン開発ステップ・バイ・ステップ シーズン１はこれで終了です。プラグイン作成の大枠を体感していただけたでしょうか？シーズン２ではさらにブロックタグやコンディショナルタグなどの解説に進む予定です。
-
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin04.zip(5.94KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin04.zip]]
 
-h1. +プラグイン開発ガイド インデックス+
+h1. +Navigation+
 
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# グローバル・モディファイアプラグインの開発について
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Test driven development of plugins|English-plugin-dev-1-5]] << [[Index|English-developer-guide]] >> [[Next:Future|English-plugin-dev-2-1]]
