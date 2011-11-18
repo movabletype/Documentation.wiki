@@ -18,18 +18,18 @@ We want our plugin to meet these criteria:
 ** Documentation: http://www.example.com/docs/
 ** Author: http://www.example.com/about/
 ** Resources: Tag &lt;$MTCSSByCategory$&gt;
-* ブログ記事アーカイブのテンプレートの&lt;head&gt;に"&lt;MTCSSByCategory&gt;"タグを追加するだけ
-* ブログ記事にカテゴリが無い場合は、何も出力しない
-* ブログ記事にカテゴリがある場合は以下の処理をする
-** カテゴリの親子関係を確認する
-** 親カテゴリの場合は、"cat-（$category-&gt;basename）"というフォルダ名を作成する
-** 親カテゴリがある場合は、"cat-（$parent-&t;basename）-（$category-&gt;basename）"というフォルダ名を作成する
-** 親子関係は孫や孫の子など階層に制限無し
-** このフォルダ名から、CSS名をmt-confing.cgiに設定されているStaticWebPath配下のファイルとヒモ付けます
+* The user just need to add the "&lt;MTCSSByCategory&gt;" in the entries's HTML &lt;head&gt; element
+* If there is no category associated with this entry, the tag should not output anything
+* If there is a category associated with this entry then:
+** Find the category's parent categories
+** If this category does not parent, create a folder named "cat-".$category-&gt;basename
+** If this category have a parent, create a folder named "cat-".$parent-&t;basename."-".$category-&gt;basename
+** And so on, for whatever hierarchical level that exists
+** The CSS file name should be set in the mt-confing.cgi file, and be put under the folder created, in the folder pointed by the StaticWebPath parameter
 *** mt-config.cgiに設定されているStaticWebPath配下の"support"ディレクトリ以下のCSSにひもづける　例）"/mt-static/support/css/cat-foo-subfoo/screen.css"
-** cssファイルを配置するHTMLタグを出力する　"&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" /&gt;"
-* 書き込まれたCSSファイルのパスにCSSを配置すると、CSSの要素が新設や上書きされる
-* このタグはブログ記事アーカイブ以外、例えばカテゴリアーカイブなどでは動作せずエラーとなります。
+** The tag should output the HTML tag to include the created CSS file: "&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" /&gt;"
+* If there is already a CSS file in the designated location, this file should be overwritten
+* This tag should not be used in blog archives, categories, etc. If used, it should rise an error
 
 h2. テスト環境の準備
 
