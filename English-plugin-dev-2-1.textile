@@ -31,20 +31,20 @@ We want our plugin to meet these criteria:
 * If there is already a CSS file in the designated location, this file should be overwritten
 * This tag should not be used in blog archives, categories, etc. If used, it should rise an error
 
-h2. テスト環境の準備
+h2. Preparing the test environemt
 
-"$MT_DIR/t/mysql-test.cfg"に以下の一行を追加
+Add the following line to "$MT_DIR/t/mysql-test.cfg":
 
 <pre>
 StaticWebPath /mt-static/
 </pre>
 
-h2. テストファイルの配置位置など
+h2. Directory structure
 
-従来と同じく"$MT_DIR/t/"配下になります。
+As we did in the previous chapters, we put the test files under the 't' directory
 
 <pre>
-例）00-compile.t, 01-tags.t
+i.e.）00-compile.t, 01-tags.t
 
 $MT_DIR/
 |__ plugins/
@@ -54,7 +54,7 @@ $MT_DIR/
          |＿ 01-tags.t
 </pre>
 
-h2. テストケース１（00-compile.t）の作成
+h2. Test Case 0 (00-compile.t)
 
 前々回行ったMyPlugin03と基本的に同じです。各オブジェクトが正しくロードされているかを確認します。
 
