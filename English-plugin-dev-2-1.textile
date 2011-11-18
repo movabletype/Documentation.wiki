@@ -242,11 +242,11 @@ returns output in the form of: '&lt;link rel="stylesheet" href="/mt-static/suppo
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-08.png]]
 
-h1. +ファンクションタグ プラグインの開発（PHP）+
+h1. Writing a function-tag plugin (PHP)
 
 h2. function.mtcssbycategory.php
 
-ファイル名はファンクションタグである事と&lt;MTCSCByCategory&gt;タグである事から、function.mtcssbycategory.phpとなります。
+It is a function tag, and the tag name is MTCSCByCategory, so the super computer in the basement of SixApart Japan told us that the file name should be function.mtcssbycategory.php
 
 <pre>
 <?php
@@ -285,9 +285,9 @@ h2. function.mtcssbycategory.php
 ?>
 </pre>
 
-h2. 解説
+h2. Commentary
 
-functionタグの作り方はPerl版と大きな差がありません。大きく違っている場所を *強調* しました。
+This is very similar to the Perl side that we saw previously, so in the following commentary the differences are marked in *bold*
 
 * function名は *smarty* 記法にのっとって *smarty_function_mtcssbycategory* となります。一緒に呼び出し時の"$args","$ctx"の取得を行います。Perl版とは位置が逆になっている事に注意してください。
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-09.png]]
