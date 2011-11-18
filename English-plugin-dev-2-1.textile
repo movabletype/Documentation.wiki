@@ -1,27 +1,23 @@
 h1. Developing Function Tags
 
-h1. +はじめに+
+h1. +What is a function tag？+
 
-今回は既に「テストドリブンでのプラグインの開発について」で紹介しているファンクションタグについて、改めて解説させていただきます。
+Function tag is a tag that runs a function, and is replaced by the function's output
 
-h1. +ファンクションタグとは？+
+The tag that we developed last chapter, "&lt;MTHelloWorld&gt;", was a simple one that only output "Hello, world!". However, tags can perform complex operations and access the database, for preparing their output
 
-ファンクションタグとは、タグの内部処理を行い、その結果をブログ記事やウェブページなどに出力するものです。
+h1. +Specification and Test cases for the Plugin+
 
-前回のファンクションタグ"&lt;MTHelloWorld&gt;"は、特に処理をせず毎回"Hello, world!"を出力するだけの物でしたが、今回はデータベース処理なども含めて解説します。
+h2. Specification
 
-h1. +プラグインの仕様とテストケースの作成+
+We want our plugin to meet these criteria: 
 
-h2. 仕様の策定
-
-仕様としては以下を満たす実装を行います。
-
-* システムのプラグイン設定画面での表示
-** プラグイン名：「サンプルプラグイン ファンクションタグ 1.0」
-** 詳細：「ファンクションタグ テストプラグイン」
-** 詳細＞ドキュメント：「http://www.example.com/docs/」
-** 詳細＞プラグイン作者：「http://www.example.com/about/」
-** リソース：「タグ：&lt;$MTCSSByCategory$&gt;」
+* System-level plugin setting screen
+** Plug-in Name: "Functions tag sample plugin 1.0"
+** Description: "Function Test Tag Plugin"
+** Documentation: http://www.example.com/docs/
+** Author: http://www.example.com/about/
+** Resources: Tag &lt;$MTCSSByCategory$&gt;
 * ブログ記事アーカイブのテンプレートの&lt;head&gt;に"&lt;MTCSSByCategory&gt;"タグを追加するだけ
 * ブログ記事にカテゴリが無い場合は、何も出力しない
 * ブログ記事にカテゴリがある場合は以下の処理をする
