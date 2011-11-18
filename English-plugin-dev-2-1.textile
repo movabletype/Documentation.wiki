@@ -289,13 +289,13 @@ h2. Commentary
 
 This is very similar to the Perl side that we saw previously, so in the following commentary the differences are marked in *bold*
 
-* function名は *smarty* 記法にのっとって *smarty_function_mtcssbycategory* となります。一緒に呼び出し時の"$args","$ctx"の取得を行います。Perl版とは位置が逆になっている事に注意してください。
+* The function name, in accordance with the *smarty* framework, is *smarty_function_mtcssbycategory*. also not that the order of the parameters ("$args" &amp; "$ctx") is reversed from the Perl version
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-09.png]]
 
-* @$ctx->stash('entry')@ とすると、今処理をしているEntryオブジェクトが取得できます。Entryオブジェクトが取得できない場合、エラーを出力します。
+* @$ctx->stash('entry')@ gets the entry object for us, and if does not exists return with error
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-10.png]]
 
-* Entryオブジェクトからカテゴリを取得します。取得できない場合はブログ記事にカテゴリが設定されていないため、何も出力せず処理を抜けます（return）。
+* Get the category of the Entry. If no category is set for this entry, return with no output
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-11.png]]
 
 * *basenames[]* 配列を用意し、ブログ記事に設定されているカテゴリの"basename(カテゴリアーカイブに用いるURL PATH）"を孫＞子＞親の順に格納していきます。
