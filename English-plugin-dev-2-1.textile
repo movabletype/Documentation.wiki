@@ -207,41 +207,38 @@ sub _hdlr_cssbycategory {
 
 h2. Commentary
 
-* 初めにpackage宣言をし、"use strict;"しています。
+* In the beginning of the file, we decalre the package and of course add "use strict;"
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-01.png]]
 
-* ハンドラ関数宣言と呼び出し時の"$ctx", "$args"の代入です。
+* Declare our handler function, that gets two parameters: "$ctx" and "$args"
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-02.png]]
 
-* $ctx-&gt;stash('entry')とすると、今処理をしているEntryオブジェクトが取得できます。
-Entryオブジェクトが取得できない場合、エラーを出力します。
+* $ctx-&gt;stash('entry') gives us the current Entry object that is being published. If there is no such object, return error
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-03.png]]
 
-* Entryオブジェクトからカテゴリを取得します。取得できない場合はブログ記事にカテゴリが設定されていないため、何も出力せず処理を抜けます（return）。
+* Get the entry's category. If the entry does not have a category, return with no output
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-04.png]]
 
-* @basenames配列を用意し、ブログ記事に設定されているカテゴリの"basename(カテゴリアーカイブに用いるURL PATH）" を孫＞子＞親の順に格納していきます。
-カテゴリの"parent"には親カテゴリのIDが入っています。親の場合は"0"が入っているのでそこで処理を終了します。
-カテゴリを呼び出すには１９行目の"MT::Category-&gt;load($cat_id);"を用います。今回は子や孫カテゴリですので、親カテゴリのカテゴリ idである"$cat-&gt;parent()"をloadの引数として渡します。
+* Collect the basenames of this category and all its ancestors to the @basenames array, where the root category is in the highest index location. It does so by inspecting the "$cat-&gt;parent()", which contain the parent id or zero if this is a root category. that is why we stop ("last") when seeing parent id 0. 
+When there is a parent category it is loaded (my the "MT::Category-&gt;load($cat-&gt;parent());" statement to the $cat variable, and the loop start again
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-05.png]]
 
-* @basename配列の順を「孫＞子＞親」からreverseの利用で「親＞子＞孫」の順に変更。
-変更後、'-'でjoinし文字列にします。その上で初めに"cat-"を、終わりに"/screen.css"を追加し$cat_tmpに代入します。
+* Creating the folder: as the @basenames array is in reverse order of what we need (it contain "grandchild - child - parent" while we need "parent - child - grandchild") we will just the "reverse" function before joining it using '-'. then we add the filename itself: "/screen.css"
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-06.png]]
 
-* "MT-&gt;instance"でアプリケーションの情報を取得し、その中のStaticWebPath設定を$css_dirに代入します。StaticWebPathの設定がされていない場合'/mt-static/'を指定します。
-$css_dirの末尾に'/'があるか確認し、無い場合は付加します。その後'support/css/'を追加しています。
+* "MT-&gt;instance" give us a handle to the current application running, which we use to get configuration and information. Here we ask it for the location of StaticWebPath. If there is no such directory set, we use the default '/mt-static/'.
+Next line validate that the directory have an '/' in the end (this is an annoying bit that always comes up when handling directories and files) and add 'support/css/' in the end
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-07.png]]
 
-* 最後にPATHやタグを追加しreturnします。
-returnされる値は'&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css/"&gt;'のような形になります。
+* Prepare and return the CSS link. 
+returns output in the form of: '&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css/"&gt;' 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-08.png]]
 
