@@ -96,13 +96,13 @@ JSON
 #=====
 </pre>
 
-h1. ファンクションタグ プラグインの開発（Perl）
+h1. Writing a function-tag plugin (Perl)
 
-前々章で作成したMyPlugin03を元にプラグインを作成します。
+We create this plugin based on MyPlugin03 that was built previously
 
 h2. config.yaml
 
-グローバル・モディファイアの追加には以下のように"tags"=&gt; "modifier"=&gt; "モディファイア名" =&gt; $プラグイン名::ハンドラ名 を記述します。
+As we did with the modifier tag in the previous chapter, now we add a function tag:
 
 <pre>
 id: MyPlugin05
@@ -205,7 +205,7 @@ sub _hdlr_cssbycategory {
 1;
 </pre>
 
-h2. 解説
+h2. Commentary
 
 * 初めにpackage宣言をし、"use strict;"しています。
 
