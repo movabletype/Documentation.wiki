@@ -267,7 +267,7 @@ It is a function tag, and the tag name is MTCSCByCategory, so the super computer
                 break;
             }
             $basenames[] = $cat->basename;
-            $loaded = $cat->Load("category_id = " . $cat->parent);
+            $cat = $cat->Load("category_id = " . $cat->parent);
         }
 
         $cat_tmp = 'cat-' . join ('-', array_reverse($basenames));
