@@ -56,8 +56,6 @@ $MT_DIR/
 
 h2. Test Case 0 (00-compile.t)
 
-前々回行ったMyPlugin03と基本的に同じです。各オブジェクトが正しくロードされているかを確認します。
-
 <pre>
 use strict;
 use lib qw( t/lib lib extlib );
@@ -76,16 +74,16 @@ require_ok('MyPlugin05::Tags');
 1;
 </pre>
 
-h2. テストケース２（01-tags.t）の作成
+h2. Test Case 1 (01-tags.t)
 
-テストするのは以下の３項目です。
+This test case need to verify these three things:
 
-# 空文字列をインプットすると、空文字列が戻ってくる。
-# 親子カテゴリを持ったエントリー１件を取得し、CSSのリンク"&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" /&gt;"が戻ってくる。
-# カテゴリを持たないエントリー１件を取得し、空文字列が戻ってくる。
+# Empty response for empty string
+# For entry that has a category, CSS link "&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" /&gt;" will be printed
+# For entry that does not have a category, empty response is to be returned
 
 <pre>
-（前略）
+(-omitted-)
 #===== Edit here
 my $test_json = <<'JSON';
 [
