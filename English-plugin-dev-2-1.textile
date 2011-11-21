@@ -375,16 +375,16 @@ After running the tests, it is time to insert our tag to the Entry template. Jus
 
 h1. +Putting the plugin to work+
 
-* MTの管理画面が利用できる環境を用意します。（新規作成することを推奨します。）
-* クラシック ウェブサイト ＞ クラシックブログを作成します。
-* 今回作成したMyPlugin05をPlugin配下に配置します。
-* ブログ記事 アーカイブのテンプレートに、上記の形で&lt;title&gt;の上に&lt;MTCSSByCategory&gt;を記入し保存します。
-* ブログ記事メニューのカテゴリから、親カテゴリ"foo"、子カテゴリ"subfoo"を作成してください。
-* ブログ記事を３つ投稿します。１．カテゴリなし、２．カテゴリ"foo"、３．カテゴリ"subfoo"
-* 各ブログ記事の出力結果の&lt;title&gt;タグの１行上をチェックします。（StaticWebPathが/mt-static/だった場合）
-** カテゴリなし：空行
-** 親カテゴリ：&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo/screen.css" type="text/css" /&gt;
-** 子カテゴリ：&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" /&gt;
+* Take a MT installation. (for testing a newly built plugin - we sure hope you are not using your production one)
+* Create a classic blog
+* Install the plugin (under plugins/MyPlugin05)
+* Go to Design-&gt;Templates-&gt;Entry, and enter the &lt;MTCSSByCategory&gt; tag just above the &lt;title&gt; tag
+* Go to Entries-&gt;Categories, create a category named "foo" and sub-category named "subfoo"
+* Post three blog posts: one without any category, one with category "foo" and one with category "subfoo"
+* Inspect the output pages. There should be near the &lt;title&gt; tag:
+** No category: Empty
+** Parent Category: &lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo/screen.css" type="text/css" /&gt;
+** Child category: &lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" /&gt;
 * "/mt-static/support/"以下にディレクトリ"css/cat-foo"と"css/cat-foo-subfoo"を作成します。
 * 作成したディレクトリにCSSファイル "screen.css"を作成します。
 * 簡単な例
