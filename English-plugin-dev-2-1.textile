@@ -267,7 +267,7 @@ It is a function tag, and the tag name is MTCSCByCategory, so the super computer
                 break;
             }
             $basenames[] = $cat->basename;
-            $cat = $cat->Load("category_id = " . $cat->parent);
+            $loaded = $cat->Load("category_id = " . $cat->parent);
         }
 
         $cat_tmp = 'cat-' . join ('-', array_reverse($basenames));
@@ -298,28 +298,27 @@ This is very similar to the Perl side that we saw previously, so in the followin
 * Get the category of the Entry. If no category is set for this entry, return with no output
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-11.png]]
 
-* *basenames[]* 配列を用意し、ブログ記事に設定されているカテゴリの"basename(カテゴリアーカイブに用いるURL PATH）"を孫＞子＞親の順に格納していきます。
-カテゴリの"parent"には親カテゴリのIDが入っています。親の場合は"0"が入っているのでそこで処理を終了します。
+* The *basenames[]* array hold the parenthood basename list. As in the Perl version, it is stored in "grandchild, child, parent" order. 
+The parent property contain the parent id, or 0 if this is a root category. in which case the name is saved and the loop is stopped. (break)
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-12.png]]
-$catは既にカテゴリオブジェクトなので @"$cat->Load()"@ でデータベースから値の取得ができます。何も無いところから新しくカテゴリオブジェクトをロードするには以下のようにする必要があります。
+$cat is being replaced by the new loaded category in the @"$cat->Load()"@ statement. For loading a category without destroying the previous object use this snippet:
 <pre>
 $category = new Category;
 $loaded = $category->Load("category_id = " . $cat->parent);
-$cat = $category;
+# $category now contains the loaded object
 </pre>
 
-* basename[]配列の順を「孫＞子＞親」から *array_reverse* の利用で「親＞子＞孫」の順に変更。変更後、'-'でjoinし文字列にします。その上で初めに"cat-"を、終わりに"/screen.css"を追加し$cat_tmpに代入します。
+* We need to reverse the content of basename[], and glue it together to make the desired file name. the PHP function for reversing an array is *"array_reverse"*, and for joining strings is "join"
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-13.png]]
 
-* *"MT::get_instance()"* でアプリケーションの情報を取得し、その中のStaticWebPath設定を$css_dirに代入します。StaticWebPathの設定がされていない場合'/mt-static/'を指定します。
-$css_dirの末尾に'/'があるか確認し、無い場合は付加します。その後'support/css/'を追加しています。
+* *"MT::get_instance()"* returns an application instance, which we will use to retrieve information about the website. We need the StaticWebPath parameter, that contains where the '/mt-static/' is located. (web-access-wise)
+Afterward, we make sure that $css_dir have a '/' in the end, as we want to append it 'support/css/'
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-14.png]]
 
-* 最後にPATHやタグを追加しreturnします。
-returnされる値は'&lt;link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css/"&gt;'のような形になります。
+* All that we have left is to build the return string - the HTML tag for loading the needed CSS file
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-01-15.png]]
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -340,38 +339,9 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +テストの実行+
+h1. +Running the tests+
 
-では、作成したプラグインに対してテストを行います。
-
-h2. 00-complie.t
-
-<pre>
-$ cd $MT_DIR
-$ perl plugins/MyPlugin05/t/00-compile.t
-1..5
-ok 1 - MyPlugin05 plugin loaded correctry
-ok 2 - require MyPlugin05::L10N;
-ok 3 - require MyPlugin05::L10N::ja;
-ok 4 - require MyPlugin05::L10N::en_us;
-ok 5 - require MyPlugin05::Tags;
-</pre>
-
-h2. 01-tags.t
-
-<pre>
-$ perl plugins/MyPlugin05/t/01-tags.t
-1..7
-ok 1 - 'blog-name' template found
-ok 2 - Test blog loaded
-ok 3 - Test entry loaded
-ok 4 - perl test 1
-ok 5 - perl test 2
-ok 6 - perl test 3
-ok 7 - ok - php test 1 ok - php test 2 ok - php test 3
-</pre>
-
-h2. proveコマンドでのテスト
+We use the "prove" command to run all our tests
 
 <pre>
 $ prove plugins/MyPlugin05/t/*.t
