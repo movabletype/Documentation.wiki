@@ -412,4 +412,4 @@ h1. +Download plugin+
 
 h1. +Navigation+
 
-[[Prev:Developing Global Modifier Plugin|English-plugin-dev-1-6]] << [[Index|English-developer-guide]] >> [[Next:Future|English-plugin-dev-2-1]]
+[[Prev:Developing Global Modifier Plugin|English-plugin-dev-1-6]] << [[Index|English-developer-guide]] >> [[Next:Developing Block-Tag Plugins|English-plugin-dev-2-2]]
