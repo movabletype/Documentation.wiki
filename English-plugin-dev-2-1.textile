@@ -351,29 +351,29 @@ All tests successful.
 Files=2, Tests=12, 27 wallclock secs (12.70 cusr +  5.31 csys = 18.01 CPU)
 </pre>
 
-テストでの確認は終了しました。実際に管理画面からブログ記事アーカイブの"&lt;title&gt;"タグの上に"&lt;MTCSSByCategory&gt;"タグを記入し、再構築すると"&lt;title&gt;"タグの上にカテゴリ毎のCSSファイルのリンクが書き込まれます。
+After running the tests, it is time to insert our tag to the Entry template. Just before the "&lt;title&gt;" tag, enter the "&lt;MTCSSByCategory&gt;" tag, and rebuild the site
 
-* 記入
+* Template
 
 <pre>
-（前略）
+(.. snip ..)
     <MTCSSByCategory>
     <title><$mt:EntryTitle encode_html="1"$> - <$mt:BlogName encode_html="1"$></title>
 </head>
-（後略）
+(.. snip ..)
 </pre>
 
-* 出力
+* Output
 
 <pre>
-（前略）
+(.. snip ..)
     <link rel="stylesheet" href="/mt-static/support/css/cat-foo-subfoo/screen.css" type="text/css" />
     <title>Verse 4 - none</title>
 </head>
-（後略）
+(.. snip ..)
 </pre>
 
-h1. +ブログ環境でのテスト+
+h1. +Putting the plugin to work+
 
 * MTの管理画面が利用できる環境を用意します。（新規作成することを推奨します。）
 * クラシック ウェブサイト ＞ クラシックブログを作成します。
