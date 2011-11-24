@@ -15,30 +15,28 @@ h2. Operation
 
 The difference between Perl and PHP is that in Perl all this should happen in one function call, and in PHP the function is called once in the beginning, once in the end, and between loops.
 
-h1. +プラグインの仕様とテストケースの作成+
+h1. +Test Case Specification+
 
-h2. プラグインの仕様
+h2. Plugin Usage
 
-プラグインの仕様は以下になります。
-
-* ループ部分のブロックタグ(&lt;MTCategoryBreadcrumbs&gt;)
-* パンくずを表示するファンクションタグ(&lt;MTCategoryBreadcrumbTab&gt;)
-* 配置するタグは以下のとおり
+* The block tag name: &lt;MTCategoryBreadcrumbs&gt;
+* Function tag to display the breadcrumbs: &lt;MTCategoryBreadcrumbTab&gt;
+* Tags will be use as this example:
 <pre>&lt;p&gt;&lt;MTCategoryBreadcrumbs&gt;&lt;MTCategoryBreadcrumbTab&gt;&lt;/MTCategoryBreadcrumbs&gt;&lt;/p&gt;
 </pre>
 * 利用対象はブログ記事のみ
-* カテゴリが設定されていない場合は以下の表示になり、"Top"はアーカイブトップページへのリンクが張られている
+* IF there is not category set, display "Top" like, to the Archive home
 <pre>[ Top ]
 </pre>
-* カテゴリが設定されている場合、パンくずリストに親カテゴリから順に配置する
+* If there is a category, display breadcrumbs as:
 <pre>[ Top ] < [ foo ] < [ subfoo ]
 </pre>
 * カテゴリのアーカイブが作成されていない場合、上記"foo"のようにリンクは張られない
 * カテゴリのアーカイブが作成されている場合、上記"subfoo"のようにカテゴリアーカイ
 ブへのリンクが張られる
-* 対象とするカテゴリはメインカテゴリ（☆印付きの物）のみ
+* This plugin handles on the 'main' category of an entry, the one marked in a star (☆)
 
-h2. テストケース１（00-compile.t）の作成
+h2. Test Case 0 (00-compile.t)
 
 各オブジェクトが正しくロードされているかを確認します。
 
