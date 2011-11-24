@@ -1,18 +1,11 @@
 h1. Developing Block-Tag Plugins
 
-h1. +はじめに+
+h1. +But what are block tags?+
 
-今回はブロックタグを実現するプラグインを解説します。
+Examples of block tags are &lt;MTBlogs&gt;&lt;MTEntries&gt;&lt;MTTags&gt;. They are all basically loop tags, setting the stage (and the context) for other tags, zero times or more.
+Unlike function tags, these tags need to be matched with a closing tag. for example: &lt;MTBlogs&gt;～&lt;/MTBlogs&gt;
 
-h1. +ブロックタグとは？+
-
-ブロックタグの代表格は&lt;MTBlogs&gt;&lt;MTEntries&gt;&lt;MTTags&gt;のようなタグです。
-
-&lt;MTBlogs&gt;～&lt;/MTBlogs&gt;のように利用します。
-
-これらは主にデータベースから情報を集め、その情報を元に中のファンクションタグなどに情報を与え、文字や文章を出力させます。
-
-上記のような理由でブロックタグはループ処理をしますが、Perl版の処理と、PHP版の処理で記述法が変わってきます。簡単に説明すると以下になります。
+Other usage for these tags are as transformers of the content. They can accept data in the block, an embed it in HTML of their own, (mt:app tags are doing that) transform it to something else, or doing some other operation based on it. (mt:SetVarBlock tag is saving the content of the block to the named variable)
 
 h2. Perl版
 
