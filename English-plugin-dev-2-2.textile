@@ -7,20 +7,13 @@ Unlike function tags, these tags need to be matched with a closing tag. for exam
 
 Other usage for these tags are as transformers of the content. They can accept data in the block, an embed it in HTML of their own, (mt:app tags are doing that) transform it to something else, or doing some other operation based on it. (mt:SetVarBlock tag is saving the content of the block to the named variable)
 
-h2. Perl版
+h2. Operation
 
-* タグのプログラム内で配列を用意し、そこにオブジェクトなどを格納します。
-* その後、プログラム内で配列をループさせオブジェクトなどをコンテキストに格納します
-* テンプレートのブロックタグの中に記載されているファンクションタグにコンテキストを渡し、文字などとあわせて出力します。
-* 全ての配列に対して処理を行ったらブロックタグを抜けます。
+* Collect data and objects based on Tag parameters and current context
+* For each round of the loop, set the context for the tags inside
+* Upon completion, reset back any change, and return
 
-h2. PHP版
-
-* タグのプログラム内で配列を用意し、そこにオブジェクトなどを格納します。
-* 取得した配列をコンテキストに格納します。
-* １回テンプレートのブロックタグの中に記載されているファンクションタグにコンテキストを渡し、文字などとあわせて出力します。出力後、一旦プログラムを抜けます。
-* ２回目以降はコンテキストから配列を取得し、次の行の処理を行いプログラムを抜けます。
-* 全ての配列に対して処理が終わったら、コンテキストを初期化しプログラムを抜けます。
+The difference between Perl and PHP is that in Perl all this should happen in one function call, and in PHP the function is called once in the beginning, once in the end, and between loops.
 
 h1. +プラグインの仕様とテストケースの作成+
 
