@@ -38,7 +38,7 @@ h2. Plugin Usage
 
 h2. Test Case 0 (00-compile.t)
 
-各オブジェクトが正しくロードされているかを確認します。
+Let's make sure that each module is loaded without problems
 
 <pre>
 use strict;
@@ -58,13 +58,13 @@ require_ok('MyPlugin05::Tags');
 1;
 </pre>
 
-h2. テストケース２（01-tags.t）の作成
+h2. Text Case 1 (01-tags.t)
 
-テストするのは以下の３項目です。
+We have three spec items for this test:
 
-# 空文字列をインプットすると、空文字列が戻ってくる。
-# 複数カテゴリを持ったエントリー１件を取得し、パンくずリストが戻ってくる。
-# カテゴリを持たないエントリー１件を取得し、アーカイブトップへのリンクが戻ってくる。
+# For an empty string return an empty string
+# For an entry that have a sub-category, return breadcrumbs 
+# For an entry that does not have a category, return link to the top
 
 <pre>
 途中改行されていますが、実際は９行です。
