@@ -62,9 +62,9 @@ h2. Text Case 1 (01-tags.t)
 
 We have three spec items for this test:
 
-* For an empty string return an empty string
-* For an entry that have a sub-category, return breadcrumbs 
-* For an entry that does not have a category, return link to the top
+# For an empty string return an empty string
+# For an entry that have a sub-category, return breadcrumbs 
+# For an entry that does not have a category, return link to the top
 
 <pre>
 途中改行されていますが、実際は９行です。
@@ -86,15 +86,13 @@ JSON
 #=====
  </pre>
 
-h1. +ファンクションタグ プラグインの開発（Perl）+
+h1. +Plugin Development (Perl)+
 
-前章で作成したMyPlugin05を元にプラグインを作成します。
+We create our plugin based on MyPlugin05 written in the previous section
 
 h2. config.yaml
 
-グローバル・モディファイアの追加には以下のように"tags"=&gt; "modifier"=&gt; "モディファイア名" =&gt; $プラグイン名::ハンドラ名 を記述します。
-
-"modifier"には、ブロックタグは"block"、ファンクションタグには"function"を記載します。
+Similar to function tags and modifier tags, bloc tags are declared by "tags"=&gt; "block"=&gt; "tag name"=&gt; $PluginName::HandlerName
 
 <pre>
 id: MyPlugin06
