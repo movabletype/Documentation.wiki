@@ -251,24 +251,20 @@ After that, we ask for the main category of the entry. if there is no such set, 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-03.png]]
 
-* カテゴリの配列の準備
-categories配列を用意し、ブログ記事に設定されているカテゴリを孫＞子＞親の順に格納していきます。
-カテゴリの"parent"には親カテゴリのIDが入っています。トップレベルの親の場合は"0"が入っているのでそこで処理を終了します。
-カテゴリを呼び出すには１９行目の @"MT::Category->load($cat_id);"@ を用います。今回は子や孫カテゴリですので、親カテゴリのカテゴリ idである @"$cat->parent()"@ をloadの引数として渡します。
-21行目で配列をリバースし、「孫＞子＞親」から「親＞子＞孫」の順に変更します。
+* Building Category hierarchical list
+As done in previous chapters, we collect the category and all its parents to a list. and then we reverse it, so we can display it in the desired order
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-04.png]]
 
-* ブロックタグで囲われた範囲の内部処理
-23行目で、このブロックタグの出力の先頭に（[ Top ]）（後述）を用意します。
-for文を用いてカテゴリ配列の中から一つずつカテゴリを処理します。
-25行目でコンテキストにカテゴリを設定します。
-$tokenと$builderを用意しブロックタグにはさまれた部分の処理を行います。処理に失敗した場合はビルドエラーが返ります。
+* Processing the inner block
+In line 23, we setup the Top link
+Then for every category in the array, we set this category in the context (using the "local" keyword ensuring that it will automatically be deleted afterwards) 
+Then we execute the block between the opening tag and closing tag of this block tag, for each category. And if this execution ended in error, we propagate this error to the caller
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-05.png]]
 
-* タグの終了
-ブロックタグ内の文字列を返し処理を終了します。
+* End of the tag subroutine
+Return the string that we built
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-06.png]]
 
