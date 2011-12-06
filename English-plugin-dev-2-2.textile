@@ -268,41 +268,40 @@ Return the string that we built
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-06.png]]
 
-* ハンドラ関数宣言(&lt;MTCategoryBreadcrumbTab&gt;)
-ハンドラ関数宣言と呼び出し時の"$ctx", "$args"の代入です。この関数はブロックタグの内部で利用するファンクションタグ(&lt;MTCategoryBreadcrumbTab&gt;)になります。
+* Handler function declaration for &lt;MTCategoryBreadcrumbTab&gt;
+When the handler is called, it receives "$ctx", "$args" as parameters. 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-07.png]]
 
-* コンテキスト（$ctx）からのオブジェクトの取得
-@$ctx->stash('blog')@ とすると、今処理をしているBlogオブジェクトが取得できます。Blogオブジェクトが取得できない場合、エラー表示せず処理を抜けます。
-@$ctx->stash('category')@ とすると、今処理をしているCategoryオブジェクトが取得できます。Categoryオブジェクトが取得できない場合、エラーを出力します。Categoryオブジェクトを$categoryに代入しています。
+* Retrieving the necessary objects from the context ($ctx)
+As written before, @$ctx->stash('blog')@ retrieve the blog object. If there is no such blog active, return quietly.
+@$ctx->stash('category')@ retrieve the category for which we need to print a link to. if there is no set category, rise an error.
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-08.png]]
 
-* カテゴリアーカイブURLの取得
-MT::Utilを利用し、処理中のカテゴリのアーカイブURLを取得します。（$url）
+* Getting the category archive URL
+Using MT::Util::archive_file_for function to build the URL of the category archive
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-09.png]]
 
-* カテゴリの利用チェック
-処理中のカテゴリの利用回数をカウントします。
+* Check for category usage
+We want to display a link to the category page only if someone is actually using this category. (this can be a parent category that nobody uses directly. and in that case the category page is not created) 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-10.png]]
 
-* aタグの準備
-空のaタグを用意します。その中でURLがあり、利用回数が１以上の場合、aタグ（$anchor_start, $anchor_end）をセットします。利用回数がゼロの時はカテゴリアーカイブパスが無いためリンクしません。
+* Building the "a" tag (link/anchor)
+If this category is used, then we want to add an "a" tag around the category name
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-11.png]]
 
-* カテゴリラベルの生成と処理の終了
-58行でカテゴリのラベル（表示名）を取得します。
-59行で（ &lt; [ &lt;a href="http://www.example.com/foo/subfoo/"&gt; ]）といった文字列を準備し、61行目で文字列を返します。
+* Category label creating
+In line 58, we retrieve the category display name
+And in line 59 the HTML (such as &lt; [ &lt;a href="http://www.example.com/foo/subfoo/"&gt; ]) is created and returned
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-12.png]]
 
-* パンくずリストの先頭リンクの作成
-パンくずリストの（[ Top ]）を準備する内部関数です。
-Topの部分に、アーカイブパスへのリンクが付きます。
+* Create a link to the top of the breadcrumbs
+This is an internal function, used to create the Top link, that points to the archive path of the blog
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-13.png]]
 
