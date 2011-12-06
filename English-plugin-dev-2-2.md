@@ -232,23 +232,22 @@ sub _hdlr_top_link {
 1;
 </pre>
 
-h2. 解説
+h2. Commentary
 
-* パッケージ宣言
-初めにpackage宣言をし、"use strict;"しています。
+* Package declaration
+Declaring the name of the package, and using "use strict;" as always 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-01.png]]
 
-* ハンドラ関数宣言(&lt;MTCategoryBreadcrumbs&gt;)
-ハンドラ関数宣言と呼び出し時の"$ctx", "$args"の代入です。この関数はブロックタグ(&lt;MTCategoryBreadcrumbs&gt;)になります。
+* Handler function declaration for &lt;MTCategoryBreadcrumbs&gt;
+When the handler is called, it receives "$ctx", "$args" as parameters. 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-02.png]]
 
-* コンテキスト（$ctx）からのオブジェクトの取得
-7行目、 @$ctx->stash('blog')@ とすると、今処理をしているBlogオブジェクトが取得できます。Blogオブジェクトが取得できない場合、エラー表示せず処理を抜けます。
-8～10行目、 @$ctx->stash('entry')@ とすると、今処理をしているEntryオブジェクトが取得できます。Entryオブジェクトが取得できない場合、エラーを出力します。Entryオブジェクト（ブログ記事）のカテゴリを$catに代入しています。
-カテゴリが指定されていない場合、アーカイブトップへのパス（[ Top ]）をパンくずリストの先頭として表示し処理を終了します。
-このアーカイブトップへのパスを作成するのが関数"_hdlr_top_link($blog)"（後述）になります。
+* Retrieving the necessary objects from the context ($ctx)
+At line 7, @$ctx->stash('blog')@ retrieve the blog object. If there is no such blog active, return quietly.
+At lines 8~10 @$ctx->stash('entry')@ retrieve the active entry. if there is no active entry, rise an error.
+After that, we ask for the main category of the entry. if there is no such set, we return only the top link, as specify in the spec. (the _hdlr_top_link($blog) function will be explained later)
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-03.png]]
 
