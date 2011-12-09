@@ -305,11 +305,12 @@ This is an internal function, used to create the Top link, that points to the ar
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-13.png]]
 
-h1. +ファンクションタグ プラグインの開発（PHP）+
+h1. +Plugin Development (PHP)+
 
 h2. block.mtcategorybreadcrumbs.php
 
-ファイル名はブロックタグである事と&lt;MTCategoryBreadcrumbs&gt;タグである事から、block.mtcategorybreadcrumbs.phpとなります。
+OK, this one was really complicated. We have a block tag, whose name is MTCategoryBreadcrumbs. on the other hand, it is PHP. How in the world we will call the file that holds the tag code?
+After three days of meetings, fueled by gallons of green tea and weird snacks, an answer have emerged: block.mtcategorybreadcrumbs.php
 
 <pre>
 <?php
@@ -373,10 +374,11 @@ h2. block.mtcategorybreadcrumbs.php
 ?>
 </pre>
 
-h2. 解説
+h2. Commentary
 
-* ハンドラ関数宣言(&lt;MTCategoryBreadcrumbs&gt;)
-block名はsmarty記法にのっとって smarty_block_mtcategorybreadcrumbs となります。一緒に呼び出し時の"$args", "$content", "$ctx", "$repeat"の取得をします。Perl版と異なる事に注意してください。
+* Handler Function Declaration (&lt;MTCategoryBreadcrumbs&gt;)
+The function name is according the the "smarty" framework, smarty_block_mtcategorybreadcrumbs. The function will be called with these parameters: "$args", "$content", "$ctx", "$repeat"
+This code is quite different from the Perl one
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-14.png]]
 
