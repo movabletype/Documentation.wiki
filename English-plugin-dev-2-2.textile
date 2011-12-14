@@ -526,29 +526,29 @@ Files=2, Tests=12, 44 wallclock secs ( 0.07 usr  0.18 sys + 17.69 cusr  8.18 csy
 Result: PASS
 </pre>
 
-テストでの確認は終了しました。実際に管理画面からブログ記事アーカイブの"&lt;div id="alphe-inner"&gt;"の下に、"&lt;p&gt;&lt;MTCategoryBreadcrumbs&gt;&lt;MTCategoryBreadcrumbTab&gt;&lt;/MTCategoryBreadcrumbs&gt;&lt;/p&gt;"タグを記入し、スタティックの場合は再構築後、ダイナミックではそのまま各ブログ記事にパンくずリストが書き込まれます。
+Now that the tests pass (it is so easy - writing tests, then code, then the tests pass! right? right?) we can include these tags in our blog templates. Go to the entry template, under "&lt;div id="alphe-inner"&gt;", and add "&lt;p&gt;&lt;MTCategoryBreadcrumbs&gt;&lt;MTCategoryBreadcrumbTab&gt;&lt;/MTCategoryBreadcrumbs&gt;&lt;/p&gt;". publish (either statically or dynamically) to see the results
 
-* 記入例
+* Entry Template
 
 <pre>
-（前略）
+... snip ..
 <div id="alpha">
   <div id="alpha-inner">
   <p><MTCategoryBreadcrumbs><MTCategoryBreadcrumbTab></MTCategoryBreadcrumbs></p>
-（後略）
+... snip ..
 </pre>
 
-* 出力例
+* Output page
 
 <pre>
-途中改行されていますが、実際には３行です。
+(We broke the actual output to three lines for readability)
 
-（前略）
+... snip ..
 <div id="alpha">
   <div id="alpha-inner">
   <p>[ <a href="http://narnia.na/test5/">Top</a> ] &lt; [ foo ]
  &lt; [ <a href="http://narnia.na/test5/foo/subfoo/index.html">subfoo</a> ]</p>
-（後略）
+... snip ..
 </pre>
 
 h1. +Summary+
