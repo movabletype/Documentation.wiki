@@ -382,21 +382,14 @@ This code is quite different from the Perl one
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-14.png]]
 
-* コンテキスト（$ctx）からのオブジェクトの取得
-コンテキスト($ctx)からオブジェクトを取得します。
-Blogオブジェクトを取得し、取得できなかった場合はそのまま処理を抜けます。
-Entryオブジェクトを取得し、取得できなかった場合もそのまま処理を抜けます。
-Entryオブジェクトにカテゴリが設定されていなかった場合はアーカイブトップへのリンク（[ Top ]）（後述）を返し処理を抜けます。
+* Retrieve objects from the Context ($ctx)
+Retrieve the blog and entry objects from the context, and return silently if they are not available. 
+Then fetch the entry category. If it does not have one, return the ([ Top ]) link
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-15.png]]
 
-* 初期値の設定と２回目以降の値の設定
-18行目で確認しているのは"$content"に値が設定されているかです。値が設定されていた場合、19行～32行目の操作を行います。値が設定されていた場合は34～35行目の処理を行います（後述）。
-19行目で値の永続化を行うための初期化をします。これらにはカテゴリの配列や、処理中のカテゴリ配列の行数などがあります。
-21～30行目はPerl版の12～21行の処理とほぼ同じです。カテゴリ配列に「親＞子＞孫」の順でカテゴリが定義されます。
-31行目でコンテキストにカテゴリ配列をセットします。
-32行目でカテゴリ配列の処理行数を0に設定しています。
-18行目で$contentに値が設定されていた場合、２回目以降のループである事が分かるのでコンテキストからカテゴリ配列と、カテゴリ配列の処理行数を34～35行目で取得します。
+* Initial values and settings
+In line 18 there is a check if we received content or not. If not, this is the first time that the function was called for this block, and we need to build the category list. If we got content, then this is not the first time, so we just retrieve the variables from the context. 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-16.png]]
 
