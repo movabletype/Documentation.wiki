@@ -493,7 +493,7 @@ Perl版の場合"MT::Util::archive_file_for()"が利用できましたが、PHP�
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-25.png]]
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -515,38 +515,7 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +テストの実行+
-
-では、作成したプラグインに対してテストを行います。
-
-h2. 00-compile.t
-
-<pre>
-$ cd $MT_DIR
-$ perl plugins/MyPlugin06/t/00-compile.t 
-1..5
-ok 1 - MyPlugin05 plugin loaded correctry
-ok 2 - require MyPlugin05::L10N;
-ok 3 - require MyPlugin05::L10N::ja;
-ok 4 - require MyPlugin05::L10N::en_us;
-ok 5 - require MyPlugin05::Tags;
-</pre>
-
-h2. 01-tags.t
-
-<pre>
-$ perl plugins/MyPlugin06/t/01-tags.t 
-1..7
-ok 1 - 'blog-name' template found
-ok 2 - Test blog loaded
-ok 3 - Test entry loaded
-ok 4 - perl test 1
-ok 5 - perl test 2
-ok 6 - perl test 3
-ok 7 - ok - php test 1 ok - php test 2 ok - php test 3 
-</pre>
-
-h2. proveコマンドでのテスト
+h2. Running the tests
 
 <pre>
 $ prove plugins/MyPlugin06/t/*.t
@@ -590,31 +559,8 @@ PHP版は少しだけハードルが高いですが、ご自分でプラグイ�
 
 また、実用に耐えるように、レイアウトを自由に変更できたり、CSSとの連係を取るなどの実装も練習になるので試してみてください。
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin06.zip(7.61KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin06.zip]]
 
-h1. +プラグイン開発ガイド インデックス+
-
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# ブロックタグ プラグインの開発について
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+h1. Navigation
