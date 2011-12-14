@@ -551,13 +551,13 @@ Result: PASS
 （後略）
 </pre>
 
-h1. +まとめ+
+h1. +Summary+
 
-今回のポイントは「どうやって処理をループさせるか」「どうやってコンテキスト使ってブロックタグの内側に情報を渡すか」にあります。直感的なのはやはりPerl版ではないでしょうか？
+Block tags are a nice tool to load can pass data to other tags, without polluting the global context. Also, the Perl interface is quite intuitive.
 
-PHP版は少しだけハードルが高いですが、ご自分でプラグインを書くときには是非チャレンジしてみてください。
+The PHP interface, on the other hand, is a bit bothersome. Still, please try and support it.
 
-また、実用に耐えるように、レイアウトを自由に変更できたり、CSSとの連係を取るなどの実装も練習になるので試してみてください。
+Also, while the block tags can change the layout of the block inside them, maybe using CSS, if possible, can give easier and more maintainable solution. 
 
 h1. +Plugin Download+
 
