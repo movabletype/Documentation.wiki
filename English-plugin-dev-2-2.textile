@@ -389,25 +389,28 @@ Then fetch the entry category. If it does not have one, return the ([ Top ]) lin
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-15.png]]
 
 * Initial values and settings
-In line 18 there is a check if we received content or not. If not, this is the first time that the function was called for this block, and we need to build the category list. If we got content, then this is not the first time, so we just retrieve the variables from the context. 
+In line 18 there is a check if we received content or not. 
+If we have not got content, this is the first time that the function was called for this block, and we need to build the category list. We also set a counter, to remember where we are
+If we got content, then this is not the first time, so we just retrieve the variables from the context. 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-16.png]]
 
-* ループ処理
-カテゴリ配列の行数が、処理行数を超えなければ、39～40行目でカテゴリを取得しコンテキストにカテゴリをセットし、41行目で処理行数を１プラスします（次の処理で次の行を参照させるため）。
-42行目ではループが続くという事で$repeatにtrueをセットし、このif文を抜けます。 38行目で処理行数が超えている（全ての行の処理が終わった）場合、永続化されている情報を開放し、$repeatにfalseをセットしてループを終了します。
+* main loop
+If we still haven't exceed the number of categories in the array, put the relevant category in the context, and advance the counter by 1. 
+If the counter is bigger the the array, we are done. clean up the context (which we localized in line 19) by calling restore. 
+The repeat variable tells the template engine if this blog should be done again. so we set it accordingly.
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-17.png]]
 
-* 関数の終了
-ループ中であっても、ループが終わっていてもPHP版のブロックタグは関数を抜けます。ここでは、$counterが１のとき（つまりループの初回）に処理中の文字列 $content の先頭へ、アーカイブトップへのリンク（[ Top ]）（後述）を付与します。これで「Top＞親」という出力になります。
-初回以外は $content をそのまま（「Top＞親＞子」）返して関数を抜けます。
+* End of the loop
+If this is after the first round, stick the 'Top' link in the beginning of the content. otherwise, return the content as it is. 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-18.png]]
 
-* パンくずリストの先頭リンクの作成
-Perl版と同じくパンくずリストの（[ Top ]）を準備する内部関数です。
-Topの部分に、アーカイブパスへのリンクが付きます。
+To summarize: this function will be called once without content, and then the template engine will parse the inner block, and will call the function again with the resulting content. Then it will take the output of the function and append it to the document, and will repeat to process the inner block as long as the function set the repeat parameter to 1.
+
+* Create a link to the top
+A helper function, like the one that was in the Perl implementation
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-19.png]]
 
