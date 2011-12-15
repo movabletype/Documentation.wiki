@@ -563,4 +563,6 @@ h1. +Plugin Download+
 
 [[MyPlugin06.zip(7.61KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin06.zip]]
 
-h1. Navigation
+h1. +Navigation+
+
+[[Prev:Developing Function Tags|English-plugin-dev-2-1]] << [[Index|English-developer-guide]] >> [[Next:Developing Conditional Tags Plugins|English-plugin-dev-2-3]]
