@@ -378,7 +378,7 @@ h2. Block-tag function logic
 
 To summarize: 
 # this function will be called once without content (for setup)
-# As long as the function set repeat to 1 do:
+# As long as the function set $repeat to 1 do:
 ## the inner block will parsed 
 ## the function will be called again with the resulting content
 ## the output of the function will be appended to the document
@@ -423,7 +423,7 @@ A helper function, like the one that was in the Perl implementation
 
 h2. function.mtcategorybreadcrumbtab.php
 
-ファイル名はファンクションタグである事と&lt;MTCategoryBreadcrumbTab&gt;タグである事から、function.mtcategorybreadcrumbtab.phpとなります。
+This a function tag, and we need a file name for it. As we don't want to overload our precious super computer, we will just take the last file name for function tag, replace the tag name with mtcategorybreadcrumbtab, and hope that it will be OK: function.mtcategorybreadcrumbtab.php
 
 <pre>
 <?php
@@ -463,20 +463,18 @@ h2. function.mtcategorybreadcrumbtab.php
 ?>
 </pre>
 
-h2. 解説
+h2. Commentary 
 
-* ハンドラ関数宣言(&lt;MTCategoryBreadcrumbTab&gt;)ブロックタグのループ内で利用されるファンクションタグです。
-function名はsmarty記法にのっとって smarty_function_mtcategorybreadcrumbtab となります。一緒に呼び出し時の"$args", "$ctx"の取得をします。Perl版と異なる事に注意してください。
+* Function name according to the smarty framework, and getting two parameters: "$args" and "$ctx"
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-20.png]]
 
-* コンテキスト（$ctx）からのオブジェクトの取得
-ブログとカテゴリのオブジェクトをコンテキストから取得します。
+* Retrieving objects from the context: we need the blog object and the category object (that the MTCategoryBreadcrumbs block tag set for us)
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-21.png]]
 
-* カテゴリアーカイブURLの取得
-Perl版の場合"MT::Util::archive_file_for()"が利用できましたが、PHP版には用意されていないため、&lt;MTCategoryArchiveLink&gt; ( $MT_DIR/php/lib/function.mtcategoryarchivelink.php ) のPHPコードから必要な物を引用しました。
+* Getting the category archive URL
+In Perl we have a utility function "MT::Util::archive_file_for()" that calculate this, but not in PHP. The following code was stolen from the &lt;MTCategoryArchiveLink&gt; tag ($MT_DIR/php/lib/function.mtcategoryarchivelink.php)
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-22.png]]
 
