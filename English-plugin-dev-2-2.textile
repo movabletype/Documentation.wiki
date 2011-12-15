@@ -374,6 +374,15 @@ After three days of meetings, fueled by gallons of green tea and weird snacks, a
 ?>
 </pre>
 
+h2. Block-tag function logic
+
+To summarize: 
+# this function will be called once without content (for setup)
+# As long as the function set repeat to 1 do:
+## the inner block will parsed 
+## the function will be called again with the resulting content
+## the output of the function will be appended to the document
+
 h2. Commentary
 
 * Handler Function Declaration (&lt;MTCategoryBreadcrumbs&gt;)
@@ -406,8 +415,6 @@ The repeat variable tells the template engine if this blog should be done again.
 If this is after the first round, stick the 'Top' link in the beginning of the content. otherwise, return the content as it is. 
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-18.png]]
-
-To summarize: this function will be called once without content, and then the template engine will parse the inner block, and will call the function again with the resulting content. Then it will take the output of the function and append it to the document, and will repeat to process the inner block as long as the function set the repeat parameter to 1.
 
 * Create a link to the top
 A helper function, like the one that was in the Perl implementation
