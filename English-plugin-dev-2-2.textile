@@ -478,19 +478,18 @@ In Perl we have a utility function "MT::Util::archive_file_for()" that calculate
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-22.png]]
 
-* カテゴリの利用チェック
-処理中のカテゴリの利用回数をカウントします。具体的にはMT::Placementsオブジェクトを対象のカテゴリIDでfetchし、 @$placements[0]@ が存在したら対象のカテゴリが利用されている（$count = 1;）ものとします。
+* Does this category in use?
+Count in how many places this category is used, by loading MT::Placement objects for this category. Actually, we don't really need to count, just check the at least one placement exists
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-23.png]]
 
-* aタグの準備
-空のaタグを用意します。その中でURLがあり、利用回数が１以上の場合、aタグ（$anchor_start, $anchor_end）をセットします。利用回数がゼロの時はカテゴリアーカイブパスが無いためリンクしません。
+* Prepare the "a" tag
+If there is at least one placement, we want to wrap the category name in an "a" tag. If not, we will display only the category name without a link. For this, we have $anchor_start and $anchor_end that are initialized to empty strings, and is there is a placement then are set to the 'a' tag
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-24.png]]
 
-* カテゴリラベルの生成と処理の終了
-30行でカテゴリのラベル（表示名）を取得します。
-31行で（ &lt; [ &lt;a href="http://www.example.com/foo/subfoo/"&gt; ]）といった文字列を準備し、33行目で文字列を返します。
+* Building the output
+Now all that was left is to build the output string together, with the category label, and return it
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-25.png]]
 
