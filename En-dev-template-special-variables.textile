@@ -8,12 +8,26 @@ There are some predefined variables in Movable Type CMS screen templates, that c
 </mt:setvarblock>
 </pre>
 
+h1. Header variables
+
+All these should be set *before* loading the header template. (cms/(include|dialog)/header.tmpl)
+
+h2. html_head
+
+adds HTML to the head tag of the page. want to inject additional CSS file? this is the place
+
+h2. js_include
+
+Use this one to add additional JavaScript scripts to the page. will be added to the head tag, after the loading of the jQuery library and MT's own libraries
+
+h2. optimize_ui
+
+Setting this to true will disable loading of jQuery. 
+
+h1. Footer variables
+
 h1. jq_js_include
 
 The content of this variable will be added to a big JavaScript block in the bottom of the page, along with all MT's jQuery code, wrapped inside a anonymous function scope. (but you don't get to use jQuery as '$')
-
-h1. html_head
-
-adds HTML to the head tag of the page. want to inject additional CSS file? this is the place
 
 
