@@ -42,7 +42,7 @@ h2. html_body_footer
 
 h2. open_dialog
 
-if set to true, the page will open a dialog immediately on load. use the "dialog_mode" and "dialog_params" for setting which page will be loaded in the dialog box. the URL used will be: script_url?__mode=&gt;dialog_mode&lt;&amp;&gt;dialog_params&lt; 
+if set to true, the page will open a dialog immediately on load. use the "dialog_mode" and "dialog_params" for setting which page will be loaded in the dialog box. the URL used will be: <pre>script_url?__mode=&lt;dialog_mode&gt;&amp;&lt;dialog_params&gt;</pre> 
 
 h2. jq_js_include
 
