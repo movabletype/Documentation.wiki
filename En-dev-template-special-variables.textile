@@ -7,3 +7,13 @@ There are some predefined variables in Movable Type CMS screen templates, that c
 ... your code here ...
 </mt:setvarblock>
 </pre>
+
+h1. jq_js_include
+
+The content of this variable will be added to a big JavaScript block in the bottom of the page, along with all MT's jQuery code, wrapped inside a anonymous function scope. (but you don't get to use jQuery as '$')
+
+h1. html_head
+
+adds HTML to the head tag of the page. want to inject additional CSS file? this is the place
+
+
