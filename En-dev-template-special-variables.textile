@@ -24,10 +24,27 @@ h2. optimize_ui
 
 Setting this to true will disable loading of jQuery. 
 
+h2. html_body
+
+inject some HTML to the very beginning of the document - right after the opening tag of 'body', and inside the main container div tag
+
+h2. form_header
+
+h2. content_header
+
 h1. Footer variables
 
-h1. jq_js_include
+h2. related_content
+
+h2. form_footer
+
+h2. html_body_footer
+
+h2. open_dialog
+
+if set to true, the page will open a dialog immediately on load. use the "dialog_mode" and "dialog_params" for setting which page will be loaded in the dialog box. the URL used will be: script_url?__mode=&gt;dialog_mode&lt;&amp;&gt;dialog_params&lt; 
+
+h2. jq_js_include
 
 The content of this variable will be added to a big JavaScript block in the bottom of the page, along with all MT's jQuery code, wrapped inside a anonymous function scope. (but you don't get to use jQuery as '$')
-
 
