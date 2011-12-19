@@ -1,0 +1,9 @@
+h1. Template Special Variables
+
+There are some predefined variables in Movable Type CMS screen templates, that can be used to inject code to various parts on the finished HTML. For using them, just append them you code, such as:
+
+<pre>
+<mt:setvarblock name="var name" append="1">
+... your code here ...
+</mt:setvarblock>
+</pre>
