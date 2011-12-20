@@ -1,32 +1,26 @@
 h1.  Registry: list_properties 
 
-h2. list_properties の構造
+h2. list_properties structure
 
-リスティングフレームワークでは、リストプロパティと呼ばれる要素をレジストリに追加することで、リスト画面に、表示列やフィルタなどの機能を追加していくことが出来ます。一つのプロパティのなかには、以下の諸動作を一括で定義します。
+list_properties define which properties will be visible on the listing screen and how they will be rendered. It define these three subjects:
 
-* カラムの表示の定義
-* フィルタリングの定義
-* ソートの定義
+* View column appearance
+* Filtering items according to this property
+* Sorting the item list based on this property
 
-例えばentryのリストにtitleというプロパティを追加する場合、
-
-* titleプロパティの表示形式
-* titleプロパティでのフィルタ方法の定義
-* titleプロパティでのソート方法の定義
-
-を、そのプロパティの属性として記述することになります。もちろん、フィルタのみを行うようなプロパティも記述可能です。
+For example, if we add a title column to an entry, we should add it to the config.yaml file:
 
 ```yaml
 list_properties:
-    entry:                # __mode=list&_type=entryのリクエストで
-        title:            # titleという列で
+    entry:                # when __mode=list&_type=entry is requested
+        title:            # for the title column
             label: Entry
             html: $Core::MT::Entry::title_html
-            # ...以下、ブログ記事のタイトルを表示/フィルタする場合の設定
+            # ... to be continued
         body:
             label: Body
             html: $Core::MT::Entry::body_html
-            # ...以下、ブログ記事の本文を表示/フィルタする場合の設定
+            # ... to be continued
 ```
 
 h2. プロパティの継承
