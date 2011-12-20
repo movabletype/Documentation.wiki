@@ -156,14 +156,8 @@ h2. Customizing further
 
 h3. list_common.tmpl 
 
-If @listing/foo_list_header.tmpl@ exists in the template search path, it will be included automatically. You can customize listing screens or add JavaScript code by accessing MTML variables in the included template.
-
-
-```xml
-<mt:setvarblock name="jq_js_include" append="1"> 
-    // Some JavaScript 
-</mt:setvarblock>
-```
+If @listing/foo_list_header.tmpl@ exists in the template search path, it will be included automatically before the header. You can customize listing screens or add JavaScript code by accessing MTML variables in the included template.
+See [[Template Special Variables|En-dev-template-special-variables]]
 
 h2. JavaScript and jQuery API in Common Listing Screen
 
