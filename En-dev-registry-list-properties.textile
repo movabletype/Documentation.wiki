@@ -23,12 +23,12 @@ list_properties:
             # ... to be continued
 ```
 
-h2. プロパティの継承
+h2. Inheriting from a default property type
 
-リストプロパティには継承関係を設定することが出来ます。@base@ に継承元となるリストIDとプロパティIDを、ドット @.@ でつないだ文字列を指定します。
+You can set up the property to inherent one of the default property types, using the @base@ field
+In the example below, we define the title property to be kind of a label
 
 ```yaml
-#entryリストのtitleプロパティを、__virtual.labelから継承し、labelだけ変更
 list_properties:
     entry:
         title:
@@ -38,8 +38,8 @@ list_properties:
 
 h3. Auto
 
-プロパティに @auto@ フラグを指定することで、該当カラムのスキーマから判断される継承元を自動的に設定できます。プロパティIDと同じ名前のカラムがオブジェクトに存在している必要があります。
-表示名については自動で設定されませんので、 @label@ をあわせて指定してください。
+Auto will ask the listing framework to try to deduce the viewing setting from the database schema. 
+The only thing that it can not deduce is the label, that you have to specify.
 
 ```yaml
 list_properties:
@@ -47,16 +47,10 @@ list_properties:
         title:
             auto: 1
             label: Title
-        # EntryオブジェクトのTitleカラムはstring型なので、自動的に
-        # @__virtual.string@ を継承し、テキスト検索型のフィルタと
-        # ソートルーチンを利用できる
         keyword: Keyword
-        # これは
-        # keyword:
-        #     auto: 1
-        #     label: Keyword
-        # のシンタックスシュガー
 ```
+title is of type string in the schema, so it will automatically inherent from @__virtual.string@ the filtering (based on text search) and sorting 
+the keyword field is a syntactic sugar for defining auto=1 and label="Keyword"
 
 h2. 指定可能な値
 
