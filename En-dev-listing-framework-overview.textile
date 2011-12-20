@@ -46,20 +46,7 @@ h2. Registry
 
 You can create or customize a list by adding value to the following registry keys.
 
-h3. listing_screens
-
-Define the overall behavior of the list.
-
-```yaml
-listing_screens:
-    object:
-        object_label: Profile Events
-        primary: event
-        default_sort_key: id
-```
-
-primary is the primary column, and it will be rendered wider. the rest are self-explaining
-
+- listing_screens := Define the overall behavior of the list.
 - list_properties := Add columns and filters to the list.
 - system_filters := Add built-in filters to the list.
 - list_actions := Add actions for the objects in the list.
@@ -82,7 +69,7 @@ list_actions:
 ```
 
 * [[Registry: listing-screens|Ja-dev-registry-listing-screens]]
-* [[Registry: list_properties|Ja-dev-registry-list-properties]]
+* [[Registry: list_properties|En-dev-registry-list-properties]]
 * [[Registry: system_filters|Ja-dev-registry-system-filters]]
 * [[Registry: list_actions|Ja-dev-registry-list-actions]]
 * [[Registry: content_actions|Ja-dev-registry-content-actions]]
