@@ -78,7 +78,7 @@ You can choose from: hidden, string, integer, float, date, single_select, id, la
 
 h3. bulk_html
 
-リストとして表示するコンテンツの内容を一括で生成するサブルーチンを指定します。
+a function that should return a list of the HTML to display in the cells of this property. Should return one HTML string for every object
 
 ```perl
 bulk_html => sub {
@@ -115,11 +115,18 @@ bulk_sort => sub {
 
 h3. condition
 
-プロパティが利用可能となる条件を判定するサブルーチンを指定します。
+Return true if this property should be display in this context. Some fields are useful only on blog scope, system scope, for admin user and more
+
+```perl
+condition => sub {
+   my $obj = shift;
+   ....
+}
+```
 
 h3. default_sort_order
 
-初期ソートの方向を指定します。ascend か descend が指定できます。デフォルトは ascend です。
+Initial sort direction, can be either ascend or descend. default: ascend
 
 h3. display
 
