@@ -152,7 +152,8 @@ For examples, see tmpl/cms/include/basic_filter_forms.tmpl
 
 h3. grep
 
-SQL では絞り込みが行えない場合などに、全アイテムのロード後に実行されるPerlコードによってオブジェクトのフィルタリングを実装する場合にサブルーチンを指定します。パフォーマンスの劣化を招く恐れがあります。
+If, for some reason, it is impossible to filter the objects in the SQL level, (using the cms_pre_load_filtered_list.object callback) and there is a need for Perl-level filtering. 
+This can cause performance degradation, as all the objects will have to be loaded first
 
 ```perl
 grep => sub {
@@ -163,7 +164,7 @@ grep => sub {
 
 h3. html
 
-テーブルに表示する HTML を返すサブルーチンを指定します。
+The HTML to be put in this table cell. will be called for each object separately
 
 ```perl
 html => sub {
@@ -175,7 +176,8 @@ html => sub {
 
 h3. html_link
 
-テーブルに表示するコンテンツにリンクを指定できます。
+If the content of this table cell should be a link, use this field. It specify that link.
+Should be used together with "raw", that will specify the displaying text for the link.
 
 ```perl
 html_link => sub {
