@@ -130,14 +130,12 @@ Initial sort direction, can be either ascend or descend. default: ascend
 
 h3. display
 
-テーブルへの表示を行うかを指定します。 以下のうちの一つを指定します。
+Should the property be displayed by default. possible values:
 
-- force := 必ず表示。ユーザーは表示オプションで非表示とすることは出来ません。
-- default := 初期状態では表示。ユーザーは表示オプションで非表示とすることが出来ます。
-- optional := 初期状態では非表示。ユーザーは表示オプションで表示させることが出来ます。
-- none := 常に非表示
-
-省略した場合 @optional@ となります。
+- force := Always show. the user can not hide this column
+- default := Initially show. the user can hide it in the Display Options menu
+- optional := Initially hide. the user can show it using the menu (this is the default value)
+- none := Always hide.
 
 h3. filter_editable
 
@@ -149,7 +147,8 @@ h3. filter_label
 
 h3. filter_tmpl
 
-フィルタアイテムとして利用する MTML テンプレートを指定します。
+A template (MTML) for creating a filter from this field. Can be either the template string itself, or a function returning it. 
+For examples, see tmpl/cms/include/basic_filter_forms.tmpl
 
 h3. grep
 
