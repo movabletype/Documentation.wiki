@@ -52,7 +52,7 @@ list_properties:
 title is of type string in the schema, so it will automatically inherent from @__virtual.string@ the filtering (based on text search) and sorting 
 the keyword field is a syntactic sugar for defining auto=1 and label="Keyword"
 
-h2. 指定可能な値
+h2. Field reference
 
 h3. args_via_param
 
@@ -68,11 +68,13 @@ CGIパラメータからフィルタを生成するサブルーチンを指定�
 
 h3. auto
 
-プロパティの自動継承を行うかを指定します。デフォルトは偽です。
+Automatically deduce viewing style from the database schema. default: false
 
 h3. base
 
-プロパティの継承元を指定します。デフォルトはundef (継承元なし)です。
+Specify which of the default property type to inherent from. default is undef. (do not inherent)
+You can choose from: hidden, string, integer, float, date, single_select, id, label, title, name, created_on, modified_on, author_name, tag and object_count.
+(All are listed in MT::Core, search for "list_properties")
 
 h3. bulk_html
 
