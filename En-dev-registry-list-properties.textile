@@ -80,9 +80,11 @@ Automatically deduce viewing style from the database schema. default: false
 
 h3. base
 
-Specify which of the default property type to inherent from. default is undef. (do not inherent)
-You can choose from: hidden, string, integer, float, date, single_select, id, label, title, name, created_on, modified_on, author_name, tag and object_count.
+Specify which of the property to inherent from. default is undef. (do not inherent)
+The default types are: hidden, string, integer, float, date, single_select, id, label, title, name, created_on, modified_on, author_name, tag and object_count.
 (All are listed in MT::Core, search for "list_properties")
+For inheriting from one of the default type, you should write: "__virtual.string"
+Or it is possible to inherent from other property. i.e. "entry.created_on"
 
 h3. bulk_html
 
