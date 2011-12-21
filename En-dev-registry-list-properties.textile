@@ -212,8 +212,8 @@ The name for the column - to put in the heading of the table
 
 h3. label_via_param
 
-When there is a filter active, use this to change the title of the column
-The $val is the column name, as used by the filter
+see @args_via_param@ for explanation on when this is used.
+This will change the heading label for the property
 
 ```perl
 label_via_param => sub {
