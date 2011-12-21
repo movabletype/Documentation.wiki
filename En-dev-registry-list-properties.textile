@@ -69,7 +69,7 @@ acting as parameter to the @filter@ parameter. (in this case the function should
 ```perl
                     args_via_param => sub {
                         my $prop = shift;
-                        my ( $app, $val ) = @_;  # $val にパラメータ"filter_val"の値が入る
+                        my ( $app, $val ) = @_;
                         return { option => 'equal', string => $val };
                     },
 ```
