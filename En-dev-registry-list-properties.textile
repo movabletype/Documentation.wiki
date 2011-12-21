@@ -56,7 +56,15 @@ h2. Field reference
 
 h3. args_via_param
 
-CGIパラメータからフィルタを生成するサブルーチンを指定します。
+When the list is loaded initially with a filter, convert this filter parameters to loading instructions.
+Usually the list is loaded without a filter initially, here are some of the cases that it does currently in the system:
+Filter profile pictures assets for a user, a list of entries / pings belong to a category, comments that belong 
+to specific commenter and so on
+
+the @filter_val@ parameter is either a comma-separated list with one value for each property, (in this case
+the function gets the part that match to this property in the $val parameter) or is simply a single value,
+acting as parameter to the @filter@ parameter. (in this case the function should access it directly using
+@app->param('filter_val')@. and there should be probably only one property with args_via_param in this object)
 
 ```perl
                     args_via_param => sub {
