@@ -177,7 +177,7 @@ html => sub {
 h3. html_link
 
 If the content of this table cell should be a link, use this field. It specify that link.
-Should be used together with "raw", that will specify the displaying text for the link.
+Should be used together with "raw", that will specify the displaying HTML inside the 'a' tag.
 
 ```perl
 html_link => sub {
@@ -195,15 +195,17 @@ html_link => sub {
 
 h3. init
 
-MT::ListProperty クラスのインスタンスが作成された際の初期化ルーチンを指定できます。
+This function is used to initialize the MT::ListProperty object, gets $prop as parameter.
+This function is quite rare.
 
 h3. label
 
-プロパティの表示名を指定します。
+The name for the column - to put in the heading of the table
 
 h3. label_via_param
 
-フィルタの表示名をリクエストパラメータから生成するサブルーチンを指定できます。
+When there is a filter active, use this to change the title of the column
+The $val is the column name, as used by the filter
 
 ```perl
 label_via_param => sub {
@@ -220,7 +222,7 @@ label_via_param => sub {
 
 h3. raw
 
-オブジェクトの値を返すサブルーチンを指定します。
+Raw HTML to put in this table cell
 
 raw => sub {
     my $prop = shift;
@@ -230,7 +232,8 @@ raw => sub {
 
 h3. sort
 
-ソートの指定を行うサブルーチンを指定します。 @MT::Object::load@ に渡される @$terms@ @$args@ を受け取って、必要なパラメータを指定してください。
+Inject instruction for the load function on how to sort this field. Gets the @$terms@ and @$args@ of the loading as parameters.
+TODO: need to verify that it is actually used...
 
 ```perl
 sort => sub {
@@ -243,8 +246,8 @@ sort => sub {
 
 h3. sub_fields
 
-サブフィールドの一覧を指定します。同じカラム内に、ユーザーが表示/非表示を選択可能な表示要素を含めることが出来ます。複数のサブフィールドを配列で指定します。各サブフィールドの指定は、 @class@, @label@ と @display@ の値を持つハッシュで表現します。
-JavaScriptにより、@class@ で指定したCSSクラスに対して、自動的に表示/非表示の処理が行われます。
+Sub-fields to add to the cell. each needs @class@, @label@ and @display@.
+The class is used by the JavaScript to show and hide this sub-field, using the Display Options menu
 
 ```yaml
 list_properties:
