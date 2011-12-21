@@ -248,6 +248,7 @@ h3. sub_fields
 
 Sub-fields to add to the cell. each needs @class@, @label@ and @display@.
 The class is used by the JavaScript to show and hide this sub-field, using the Display Options menu
+TODO: Is it used?
 
 ```yaml
 list_properties:
@@ -262,7 +263,8 @@ list_properties:
 
 h3. terms
 
-オブジェクトのフィルタリングを行うサブルーチンを指定します。 @MT::Object::load@ に渡される @$terms@ @$args@ を受け取って、必要なパラメータを指定してください。
+When a filter is active, specify the @$terms@ and @$args@ for object loading so it will satisfy the filter
+TODO: check if used
 
 ```perl
 terms => sub {
@@ -275,7 +277,7 @@ terms => sub {
 
 h3. validate_item
 
-フィルタリングの実行前にリクエストパラメータの整合性を確認するサブルーチンを指定します。
+Check that the filter options are sane, before continue processing it. return true if it is
 
 ```perl
 validate_item => sub {
@@ -291,7 +293,7 @@ validate_item => sub {
 
 h3. view
 
-このプロパティが利用可能なスコープを指定します。
+Specify in which scopes this property is available. For example, when viewing in blog scope we probably don't want to see the blog name, while in system scope we do what to see for which blog this object belongs
 
 ```perl
 view => [ 'system', 'website', ],
@@ -300,7 +302,7 @@ view => [ 'system', 'website', ],
 h2. See Also
 
 * [[Lising Framework Overview|En-dev-listing-framework-overview]]
-* [[Registry: listing_screens|Ja-dev-registry-listing-screens]]
-* [[Registry: system_filters|Ja-dev-registry-system-filters]]
-* [[Registry: list_actions|Ja-dev-registry-list-actions]]
-* [[Registry: content_actions|Ja-dev-registry-content-actions]]
+* [[Registry: listing_screens|En-dev-registry-listing-screens]]
+* [[Registry: system_filters|En-dev-registry-system-filters]]
+* [[Registry: list_actions|En-dev-registry-list-actions]]
+* [[Registry: content_actions|En-dev-registry-content-actions]]
