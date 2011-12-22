@@ -68,11 +68,11 @@ list_actions:
             # Add an action "buzz" to the list "foo"
 ```
 
-* [[Registry: listing-screens|Ja-dev-registry-listing-screens]]
+* [[Registry: listing-screens|Ja-dev-registry-listing-screens]] (Japanese)
 * [[Registry: list_properties|En-dev-registry-list-properties]]
-* [[Registry: system_filters|Ja-dev-registry-system-filters]]
-* [[Registry: list_actions|Ja-dev-registry-list-actions]]
-* [[Registry: content_actions|Ja-dev-registry-content-actions]]
+* [[Registry: system_filters|Ja-dev-registry-system-filters]] (Japanese)
+* [[Registry: list_actions|Ja-dev-registry-list-actions]] (Japanese)
+* [[Registry: content_actions|Ja-dev-registry-content-actions]] (Japanese)
 
 h2. Callbacks
 
