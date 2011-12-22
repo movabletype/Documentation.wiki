@@ -52,6 +52,13 @@ list_properties:
 title is of type string in the schema, so it will automatically inherent from @__virtual.string@ the filtering (based on text search) and sorting 
 the keyword field is a syntactic sugar for defining auto=1 and label="Keyword"
 
+h2. Filtering
+
+For enabling filtering based on a property, it needs at least filter_tmpl and terms.
+If the filter can not be expressed in SQL terms, use 'grep' instead of 'terms'.
+See also filter_label for changing the name in the filter list.
+Or you can just set the base to a default type, and inherent its filter
+
 h2. Field reference
 
 h3. args_via_param
@@ -234,11 +241,13 @@ h3. raw
 
 Raw HTML to put in this table cell
 
+```perl
 raw => sub {
     my $prop = shift;
     my ( $obj, $app, $opts ) = @_;
     return $obj->title;
 },
+```
 
 h3. sort
 
