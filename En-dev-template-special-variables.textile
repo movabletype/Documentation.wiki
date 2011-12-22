@@ -30,7 +30,11 @@ inject some HTML to the very beginning of the document - right after the opening
 
 h2. form_header
 
+inject HTML just above the form title
+
 h2. content_header
+
+inject HTML just below the form title
 
 h1. Footer variables
 
