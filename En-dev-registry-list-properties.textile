@@ -273,8 +273,8 @@ list_properties:
 
 h3. terms
 
-When a filter is active, specify the @$terms@ and @$args@ for object loading so it will satisfy the filter
-TODO: check if used
+When a filter is active, this property is used to turn the html-form parameters to SQL statement.
+The return value will be added to the @$terms@ parameter of the object loading.
 
 ```perl
 terms => sub {
