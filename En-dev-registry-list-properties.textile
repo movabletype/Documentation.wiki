@@ -153,7 +153,7 @@ h3. filter_editable
 
 h3. filter_label
 
-フィルタアイテムの選択欄で、テーブルのヘッダとは異なる表示を行う場合に指定します。
+Set the name of the filter in the list. If omitted, the label property will be used 
 
 h3. filter_tmpl
 
