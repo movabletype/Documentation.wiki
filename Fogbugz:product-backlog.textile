@@ -55,6 +55,7 @@ h2. Backup
 * "45783":http://movabletype.fogbugz.com/default.asp?45783 Automatically increase the value of CGIMaxUpload for sysadmin trying to restore the system
 * "56723":http://movabletype.fogbugz.com/default.asp?56723 Selectable directory (instead of TempDir) for files to be backed up
 * "80291":http://movabletype.fogbugz.com/default.asp?80291 Backing up single blog system should not behave differently between blog specific backup and system level backup
+* "107162: Backup file name should respect timezone preference - FogBugz":https://movabletype.fogbugz.com/default.asp?107162
 
           
 h2. Category/Folder
@@ -282,6 +283,7 @@ h2. Install
           
 h2. Listing
 * "106227":http://movabletype.fogbugz.com/default.asp?106227 Request for new 'is before the last x days' filter
+* "86116: Sort objects in 'manage' menus by alphanumerics only whenever possible - FogBugz":https://movabletype.fogbugz.com/default.asp?86116
 
           
 h2. Mail
