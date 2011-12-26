@@ -14,7 +14,7 @@ h2. 設定可能な値
 - object_label_plural := リスト画面に表示するオブジェクトの表示名の複数形を指定します。
 - object_type := リスト画面に表示するオブジェクトの @class_type@ を指定します。省略した場合、このリスト画面のIDが使用されます。
 - permission := リスト画面にアクセスするために必要なpermit_actionを指定します。複数の値をカンマ区切りで指定できます。
-- primary := プライマリ表示[1]を行うカラムの @property_id@ を指定します。
+- primary := プライマリ表示[1]を行うカラムの @property_id@ を指定します。配列で複数の値を指定することも出来ます。
 - scope_mode :=
 
  ListingFrameworkでは、基本的にオブジェクトのblog_idカラムに対する条件を付与します。scope_modeを指定すると、現在のscopeに応じてどのようにblog_idの条件を設定するかを変更できます。
