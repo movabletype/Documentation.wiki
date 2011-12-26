@@ -140,7 +140,7 @@ h3. display
 - optional := 初期状態では非表示。ユーザーは表示オプションで表示させることが出来ます。
 - none := 常に非表示
 
-省略した場合 @optional@ となります。
+省略した場合 @optional@ となります。なお、listing_screenでprimaryに指定したカラムについては(複数指定した場合には、そのうちの一つ以上のカラムに)、必ずforceを指定するようにしてください。
 
 h3. filter_editable
 
