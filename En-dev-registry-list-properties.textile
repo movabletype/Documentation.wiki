@@ -154,6 +154,8 @@ Should the property be displayed by default. possible values:
 - optional := Initially hide. the user can show it using the menu (this is the default value)
 - none := Always hide.
 
+Note that you must set 'force' display setting to the 'primary' column which was specified at listing_screens registry. If you have multiple primary columns, set 'force' to at least one.
+
 h3. filter_editable
 
 ユーザーがフィルタアイテムの編集を行えるかを指定します。
