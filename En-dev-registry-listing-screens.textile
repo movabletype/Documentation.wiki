@@ -13,7 +13,9 @@ h2. Possible values
 - object_label := リスト画面に表示するオブジェクトの表示名を指定します。
 - object_label_plural := Same as object_label, only in plural form
 - object_type := The object type that needed listing. if omitted, the screen ID will be used
-- permission := The permit_action needed for accessing the list. multiple values should be comma-separated 
+- permission := The permit_action needed for accessing the list. 
+multiple values should be comma-separated, and the user need to have at least one of them to see the list. 
+Can also be a hash with "inherit" and "permit_action" keys. In this case "permit_action" is as described above, and "inherit" specify that if this list is in website context, the user can have permission on the website or on any of the website children blogs
 - primary := Primary fields to be displayed in wide. [1] multiple value should be written as an array
 - scope_mode :=
 
