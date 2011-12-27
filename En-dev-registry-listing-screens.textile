@@ -1,20 +1,20 @@
 h1. Registry: listing_screens
 
-リスト画面の全体の振る舞いを設定します。
+Define and set overall behavior for listing screen
 
-h2. 設定可能な値
+h2. Possible values
 
-- condition := 現在のコンテキストでこのリスト画面を表示するか判定するサブルーチンを指定します。
+- condition := Specify a subroutine to define if this screen should be displayed in this context. Can be used to check permissions
 - contents_label := このリスト画面で扱うオブジェクトが子要素をもつ場合、子要素の表示名を指定します。
-- contents_label_plural := このリスト画面で扱うオブジェクトが子要素をもつ場合、子要素の表示名の複数形を指定します。
-- default_sort_key := リスト画面を開いたときの初期ソートを行うプロパティの @property_id@ を指定します。
-- feed_label := リスト画面が出力するフィードのラベルを指定します。
-- feed_link := リスト画面と関連付けられるフィードのリンクを指定します。
+- contents_label_plural := Same as contents_label, only in plural form
+- default_sort_key := When opening the screen, the items will be sorted by this key. usually it is simply the id, or modification date, or title. On the screen the user can select to sort by different key
+- feed_label := If there is a RSS feed for these objects, specify feed_label and feed_link and they will be added to the screen
+- feed_link := see feed_label
 - object_label := リスト画面に表示するオブジェクトの表示名を指定します。
-- object_label_plural := リスト画面に表示するオブジェクトの表示名の複数形を指定します。
-- object_type := リスト画面に表示するオブジェクトの @class_type@ を指定します。省略した場合、このリスト画面のIDが使用されます。
-- permission := リスト画面にアクセスするために必要なpermit_actionを指定します。複数の値をカンマ区切りで指定できます。
-- primary := プライマリ表示[1]を行うカラムの @property_id@ を指定します。配列で複数の値を指定することも出来ます。
+- object_label_plural := Same as object_label, only in plural form
+- object_type := The object type that needed listing. if omitted, the screen ID will be used
+- permission := The permit_action needed for accessing the list. multiple values should be comma-separated 
+- primary := Primary fields to be displayed in wide. [1] multiple value should be written as an array
 - scope_mode :=
 
  ListingFrameworkでは、基本的にオブジェクトのblog_idカラムに対する条件を付与します。scope_modeを指定すると、現在のscopeに応じてどのようにblog_idの条件を設定するかを変更できます。
