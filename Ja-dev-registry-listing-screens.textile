@@ -16,14 +16,14 @@ h2. 設定可能な値
 - permission := リスト画面にアクセスするために必要なpermit_actionを指定します。複数の値をカンマ区切りで指定できます。
 - primary := プライマリ表示[1]を行うカラムの @property_id@ を指定します。配列で複数の値を指定することも出来ます。
 - scope_mode :=
+ListingFrameworkでは、基本的にオブジェクトのblog_idカラムに対する条件を付与します。scope_modeを指定すると、現在のscopeに応じてどのようにblog_idの条件を設定するかを変更できます。
 
- ListingFrameworkでは、基本的にオブジェクトのblog_idカラムに対する条件を付与します。scope_modeを指定すると、現在のscopeに応じてどのようにblog_idの条件を設定するかを変更できます。
-
-- wide := 現在のスコープと、下位のスコープを含めたblog_idを検索対象とします。
-- this := 常に現在のスコープのblog_idのみを検索対象とします。
-- none := blog_idを検索条件に含めません。
+|wide|現在のスコープと、下位のスコープを含めたblog_idを検索対象とします。|
+|this|常に現在のスコープのblog_idのみを検索対象とします|
+|none|blog_idを検索条件に含めません。|
 
 =:
+
 - screen_label := 画面の表示名を指定します。
 - search_label := クイック検索の表示名を指定します。
 - search_type := クイック検索の対象となるオブジェクトを指定します。
