@@ -22,8 +22,23 @@ h2. Possible values
 - xhr := is not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
 - mode := When the button is clicked, a call to this __mode will be done. please define this method in the applications->cms->methods section
 - code := Instead of defining a CMS method, Perl code handler can be used, and MT will automagically will route it
-- continue_prompt_handler := If this is an irreversible action, or generally unwise, this string will be shown to the user warning him
+- continue_prompt := If this is an irreversible action, or generally unwise, this string will be shown to the user warning him
+- continue_prompt_handler := in case that continue_prompt needs to be generated on the fly
 - js_message := Will use this name instead of the label when referring to this action in message boxes
+
+h2. Handler return value
+
+h3. in the XHR case
+
+- true := the operation is success, and the filtered list will be refreashed
+- hash ref := 
+same as true, but will transfer some parameters to the filtered_list method
+
+|messages|will appear on the top of the screen|
+|validated|Tells the filtered list processor that we validated the fields already, no need to do it again|
+|saved_label|-|
+
+=:
 
 h2. See Also
 
