@@ -21,6 +21,7 @@ Can also be a hash with "inherit" and "permit_action" keys. In this case "permit
 - primary := Primary fields to be displayed in wide. [1] multiple value should be written as an array
 - scope_mode :=
 Specify how to handle the current blog context. Objects should be shown for:
+
 |wide|This blog / website and all its children|
 |this|only this blog|
 |none|all objects, regardless the blog they belong to|
