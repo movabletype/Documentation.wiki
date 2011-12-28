@@ -1,14 +1,14 @@
 h1. Registry: system_filters
 
-system_filters からビルトインフィルタを登録する事が出来ます。
+The system_filters option let you define built-in filters
 
-h2. 設定可能な値
+h2. Possible values:
 
-- condition := 現在のコンテキストでこのビルトインフィルタを表示するか判定するサブルーチンを指定します。
-- view := このビルトインフィルタを表示するスコープを指定します。
-- label := ビルトインフィルタの表示名を指定します。
-- order := ビルトインフィルタの表示順を決める重み付けを指定します。
-- items := フィルタの内容を指定します。詳細は後述します。
+- condition := A subroutine that determine if this filter should be available in this context
+- view := The Scope that this filter should be available in
+- label := The name of the filter
+- order := Specify order - the lower the number the higher it will appear
+- items := The filtering specification. see below for details
 
 h2. Architecture of the "items"
 
