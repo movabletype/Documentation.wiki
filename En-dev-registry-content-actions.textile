@@ -1,5 +1,13 @@
 h1. Registry: content_actions
 
+h2. Possible values
+
+- args := can be a hash ref or code ref that returns a hash ref, and possible key inside is @_type@
+- mode := 
+- id := 
+- return_args := 
+
+
 h2. See Also
 
 * [[Lising Framework Overview|En-dev-listing-framework-overview]]
