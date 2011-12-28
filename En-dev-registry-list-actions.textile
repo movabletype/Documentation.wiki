@@ -12,6 +12,7 @@ list_actions:
             xhr: 1
             code:  $ActionStreams::ActionStreams::Plugin::itemset_hide_events
 ```
+
 h2. Possible values
 
 - label := Will appear on the button
