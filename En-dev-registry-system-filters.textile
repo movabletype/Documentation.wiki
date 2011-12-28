@@ -26,9 +26,9 @@ Built-in filter, like the user-defined counterparts, can combine multiple filter
 ]
 ```
 
-h2. その他
+h2. Note
 
-* アンダースコアから始まる識別子で定義されたビルトインフィルタは、隠れフィルタとなり、フィルタ選択画面には表示されなくなります。このようなビルトインフィルタは、CGIへのリクエストパラメータ経由で呼び出されたときにのみ利用されます。
+If the filter label begins with an underscore, the filter become hidden, and is only available with as HTTP request parameter. 
 
 h2. See Also
 
