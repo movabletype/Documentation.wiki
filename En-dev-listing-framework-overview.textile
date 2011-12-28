@@ -72,7 +72,7 @@ list_actions:
 * [[Registry: list_properties|En-dev-registry-list-properties]]
 * [[Registry: system_filters|En-dev-registry-system-filters]]
 * [[Registry: list_actions|En-dev-registry-list-actions]]
-* [[Registry: content_actions|Ja-dev-registry-content-actions]] (Japanese)
+* [[Registry: content_actions|En-dev-registry-content-actions]]
 
 h2. Callbacks
 
