@@ -70,7 +70,7 @@ list_actions:
 
 * [[Registry: listing-screens|En-dev-registry-listing-screens]]
 * [[Registry: list_properties|En-dev-registry-list-properties]]
-* [[Registry: system_filters|Ja-dev-registry-system-filters]] (Japanese)
+* [[Registry: system_filters|En-dev-registry-system-filters]]
 * [[Registry: list_actions|Ja-dev-registry-list-actions]] (Japanese)
 * [[Registry: content_actions|Ja-dev-registry-content-actions]] (Japanese)
 
