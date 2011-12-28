@@ -29,6 +29,12 @@ Built-in filter, like the user-defined counterparts, can combine multiple filter
 h2. Note
 
 If the filter label begins with an underscore, the filter become hidden, and is only available with as HTTP request parameter. 
+This is used, for example, to show comments-for-entry listing. (in manage entries screen, click on the comments count) 
+The URL should be built as:
+
+```url
+mt.cgi?__mode=list&_type=comment&blog_id=0&filter_key=_comments_by_entry&filter_val=1
+```
 
 h2. See Also
 
