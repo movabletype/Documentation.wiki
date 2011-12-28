@@ -14,11 +14,12 @@ list_actions:
 ```
 h2. Possible values
 
-label := Will appear on the button
-button := If not exists and true, this option will enter to the drop-down action selection instead of being a button
-order := The action with the smallest number will appear first
-xhr := is not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
-code := code handler for the button
+- label := Will appear on the button
+- button := If not exists and true, this option will enter to the drop-down action selection instead of being a button
+- order := The action with the smallest number will appear first
+- xhr := is not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
+- code := Perl code handler for the button
+- continue_prompt_handler := If this is an irreversible action, or generally unwise, this string will be shown to the user warning him
 
 h2. See Also
 
