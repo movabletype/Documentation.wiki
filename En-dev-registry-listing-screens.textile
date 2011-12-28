@@ -10,7 +10,7 @@ h2. Possible values
 - default_sort_key := When opening the screen, the items will be sorted by this key. usually it is simply the id, or modification date, or title. On the screen the user can select to sort by different key
 - feed_label := If there is a RSS feed for these objects, specify feed_label and feed_link and they will be added to the screen
 - feed_link := see feed_label
-- object_label := リスト画面に表示するオブジェクトの表示名を指定します。
+- object_label := Name of the object type. used for the filter label / message boxes etc.
 - object_label_plural := Same as object_label, only in plural form
 - object_type := The object type that needed listing. if omitted, the screen ID will be used
 - permission := The permit_action needed for accessing the list. 
@@ -19,7 +19,6 @@ Can also be a hash with "inherit" and "permit_action" keys. In this case "permit
 - primary := Primary fields to be displayed in wide. [1] multiple value should be written as an array
 - scope_mode :=
 Specify how to handle the current blog context. Objects should be shown for:
-
 |wide|This blog / website and all its children|
 |this|only this blog|
 |none|all objects, regardless the blog they belong to|
