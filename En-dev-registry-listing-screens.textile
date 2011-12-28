@@ -2,6 +2,8 @@ h1. Registry: listing_screens
 
 Define and set overall behavior for listing screen
 
+At minimum, @primary@ and @default_sort_key@ should be specified
+
 h2. Possible values
 
 - condition := Specify a subroutine to define if this screen should be displayed in this context. Can be used to check permissions that can not be expressed with simple permit_action string
@@ -31,6 +33,22 @@ If blog_id is not supplied, this option is ignored
 - template := For rendering the listing using a template other then the default list_common.tmpl
 - view := Specify the scope for this screen. multiple values should be written as an array
 
+h2. Example
+
+```yaml
+listing_screens:
+    profileevent:
+        object_label: Profile Events
+        primary: event
+        default_sort_key: id
+        condition: |
+            sub {
+                my ($app) = @_;
+                my $user = $app->user;
+                return 1 if $user->is_superuser();
+                return $user->id eq $app->param('author_id');
+            }
+```
 
 h2. See Also
 
