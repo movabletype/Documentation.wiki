@@ -12,13 +12,13 @@ h2. Possible values:
 
 h2. Architecture of the "items"
 
-ビルトインフィルタは、ユーザー定義のフィルタと同様、複数のフィルタアイテムを組み合わせて作成します。items以下に、利用するフィルタアイテムの識別子と、フィルタアイテムに対して渡す条件の値のペアを、複数指定します。
+Built-in filter, like the user-defined counterparts, can combine multiple filters to achieve the desired view. There filters are specified in the @items@ field, (there can be more then one) and each have two sub-fields: @type@ - the object property that this filter works on, and @args@ - a hash simulating the the parameter sent from the web page when a user applies a filter
 
 ```perl
-[                                #itemsは複数のフィルタ定義を並べた配列リファレンス
-    {                            #個別のフィルタ定義
-        type => 'foo',           #このフィルタに対応するListPropertyの識別子をtypeとして指定
-        args => {                #ListPropertyのtermsに渡す値を記述
+[
+    {
+        type => 'foo',
+        args => {
             option => 'equal',
             value  => 'Hoge',
         }
@@ -32,9 +32,9 @@ h2. その他
 
 h2. See Also
 
-* [[Lising Framework Overview|Ja-dev-listing-framework-overview]]
-* [[Registry: listing_screens|Ja-dev-registry-listing-screens]]
-* [[Registry: list_properties|Ja-dev-registry-list-properties]]
-* [[Registry: list_actions|Ja-dev-registry-list-actions]]
-* [[Registry: content_actions|Ja-dev-registry-content-actions]]
+* [[Lising Framework Overview|En-dev-listing-framework-overview]]
+* [[Registry: listing_screens|En-dev-registry-listing-screens]]
+* [[Registry: list_properties|En-dev-registry-list-properties]]
+* [[Registry: list_actions|En-dev-registry-list-actions]]
+* [[Registry: content_actions|En-dev-registry-content-actions]]
 
