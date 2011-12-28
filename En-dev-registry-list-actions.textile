@@ -20,7 +20,8 @@ h2. Possible values
 - core := If true, and button is not true, the action will still appear in the drop-down action selection, but above the "plugin actions" divider
 - order := The action with the smallest number will appear first
 - xhr := is not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
-- code := Perl code handler for the button
+- mode := When the button is clicked, a call to this __mode will be done. please define this method in the applications->cms->methods section
+- code := Instead of defining a CMS method, Perl code handler can be used, and MT will automagically will route it
 - continue_prompt_handler := If this is an irreversible action, or generally unwise, this string will be shown to the user warning him
 - js_message := Will use this name instead of the label when referring to this action in message boxes
 
