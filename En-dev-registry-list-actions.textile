@@ -28,6 +28,14 @@ h2. Possible values
 
 h2. Handler return value
 
+h3. for non-XHR case
+
+It is probably the best to redirect back to the listing screen
+
+```perl
+$app->forward('list', ....)
+```
+
 h3. in the XHR case
 
 - true := the operation is success, and the filtered list will be refreashed
@@ -39,6 +47,8 @@ same as true, but will transfer some parameters to the filtered_list method
 |saved_label|-|
 
 =:
+
+- false := The function declares that it handled redirection by itself
 
 h2. See Also
 
