@@ -5,7 +5,7 @@ Define and set overall behavior for listing screen
 h2. Possible values
 
 - condition := Specify a subroutine to define if this screen should be displayed in this context. Can be used to check permissions that can not be expressed with simple permit_action string
-- contents_label := このリスト画面で扱うオブジェクトが子要素をもつ場合、子要素の表示名を指定します。
+- contents_label := A hack used in Entry and Category - will be passed to the template as-is
 - contents_label_plural := Same as contents_label, only in plural form
 - default_sort_key := When opening the screen, the items will be sorted by this key. usually it is simply the id, or modification date, or title. On the screen the user can select to sort by different key
 - feed_label := If there is a RSS feed for these objects, specify feed_label and feed_link and they will be added to the screen
@@ -18,13 +18,13 @@ multiple values should be comma-separated, and the user need to have at least on
 Can also be a hash with "inherit" and "permit_action" keys. In this case "permit_action" is as described above, and "inherit" specify that if this list is in website context, the user can have permission on the website or on any of the website children blogs
 - primary := Primary fields to be displayed in wide. [1] multiple value should be written as an array
 - scope_mode :=
+Specify how to handle the current blog context. Objects should be shown for:
 
- ListingFrameworkでは、基本的にオブジェクトのblog_idカラムに対する条件を付与します。scope_modeを指定すると、現在のscopeに応じてどのようにblog_idの条件を設定するかを変更できます。
+|wide|This blog / website and all its children|
+|this|only this blog|
+|none|all objects, regardless the blog they belong to|
 
-- wide := 現在のスコープと、下位のスコープを含めたblog_idを検索対象とします。
-- this := 常に現在のスコープのblog_idのみを検索対象とします。
-- none := blog_idを検索条件に含めません。
-
+If blog_id is not supplied, this option is ignored
 =:
 - screen_label := Page title
 - search_label := see search_type 
