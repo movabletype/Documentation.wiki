@@ -7,9 +7,11 @@ h2. Possible values
 - mode := defines the __mode parameter of the link. without it, the URL won't be created
 - args := Additional URL parameters. can be a hash ref or code ref that returns a hash ref
 - id := if defined, the &lt;a&gt; tag will have this id
-- return_args := If true, 
+- return_args := If true, will use the current query parameters as a basis for the link parameters
 - class := the &lt;a&gt; tag class. (it always gets "icon-left" class too)
 - dialog := if true, link will be opened as a dialog
+- confirm_msg := if defined, user will ask for confirmation before continuing
+- label := The link text
 
 h2. Notes
 
