@@ -1,12 +1,19 @@
 h1. Registry: content_actions
 
+It is possible to inject links between the form title and the action button / listing by defining them under content_actions
+
 h2. Possible values
 
-- args := can be a hash ref or code ref that returns a hash ref, and possible key inside is @_type@
-- mode := xx
-- id := xx
-- return_args := xx
+- mode := defines the __mode parameter of the link. without it, the URL won't be created
+- args := Additional URL parameters. can be a hash ref or code ref that returns a hash ref
+- id := if defined, the &lt;a&gt; tag will have this id
+- return_args := If true, 
+- class := the &lt;a&gt; tag class. (it always gets "icon-left" class too)
+- dialog := if true, link will be opened as a dialog
 
+h2. Notes
+
+Inside @args@, if @_type@ is not defined it will be defaulted to the listing screen type
 
 h2. See Also
 
