@@ -1,5 +1,25 @@
 h1. Registry: list_actions
 
+defines which buttons will appear on top and bottom of the list.
+Example:
+```yaml
+list_actions:
+    profileevent:
+        hide:
+            label: Hide
+            button: 1
+            order: 100
+            xhr: 1
+            code:  $ActionStreams::ActionStreams::Plugin::itemset_hide_events
+```
+h2. Possible values
+
+label := Will appear on the button
+button := If not exists and true, this option will enter to the drop-down action selection instead of being a button
+order := The action with the smallest number will appear first
+xhr := is not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
+code := code handler for the button
+
 h2. See Also
 
 * [[Lising Framework Overview|En-dev-listing-framework-overview]]
