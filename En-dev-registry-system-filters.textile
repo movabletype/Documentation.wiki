@@ -1,0 +1,40 @@
+h1. Registry: system_filters
+
+system_filters からビルトインフィルタを登録する事が出来ます。
+
+h2. 設定可能な値
+
+- condition := 現在のコンテキストでこのビルトインフィルタを表示するか判定するサブルーチンを指定します。
+- view := このビルトインフィルタを表示するスコープを指定します。
+- label := ビルトインフィルタの表示名を指定します。
+- order := ビルトインフィルタの表示順を決める重み付けを指定します。
+- items := フィルタの内容を指定します。詳細は後述します。
+
+h2. Architecture of the "items"
+
+ビルトインフィルタは、ユーザー定義のフィルタと同様、複数のフィルタアイテムを組み合わせて作成します。items以下に、利用するフィルタアイテムの識別子と、フィルタアイテムに対して渡す条件の値のペアを、複数指定します。
+
+```perl
+[                                #itemsは複数のフィルタ定義を並べた配列リファレンス
+    {                            #個別のフィルタ定義
+        type => 'foo',           #このフィルタに対応するListPropertyの識別子をtypeとして指定
+        args => {                #ListPropertyのtermsに渡す値を記述
+            option => 'equal',
+            value  => 'Hoge',
+        }
+    },
+]
+```
+
+h2. その他
+
+* アンダースコアから始まる識別子で定義されたビルトインフィルタは、隠れフィルタとなり、フィルタ選択画面には表示されなくなります。このようなビルトインフィルタは、CGIへのリクエストパラメータ経由で呼び出されたときにのみ利用されます。
+
+h2. See Also
+
+* [[Lising Framework Overview|Ja-dev-listing-framework-overview]]
+* [[Registry: listing_screens|Ja-dev-registry-listing-screens]]
+* [[Registry: list_properties|Ja-dev-registry-list-properties]]
+* [[Registry: list_actions|Ja-dev-registry-list-actions]]
+* [[Registry: content_actions|Ja-dev-registry-content-actions]]
+
