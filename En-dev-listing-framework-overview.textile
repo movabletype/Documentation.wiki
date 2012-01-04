@@ -97,12 +97,19 @@ The last two fields, date and time, are not a real fields in the object, that ju
 
 h3. Accessing the listing
 
-use the URL:
+Let's inject some values to the database, if you still haven't entered new objects to the system:
+
+```sql
+insert into mt_sunrise ( sunrise_city, sunrise_country, sunrise_time, sunrise_witon) values ('Haifa', 'IL', NOW(), 0);
+```
+
+now use the URL:
 
 ```
 mt.cgi?__mode=list&_type=sunrise
 ```
 
+... and you see an empty list. before you start cursing, go to "display options" and mark all the columns. ah, now we can see a list!
 You probably either want to make it a menu item, or put it as a link in other page.
 
 h3. Adding to the Registry
