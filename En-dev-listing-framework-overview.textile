@@ -35,7 +35,35 @@ __PACKAGE__->install_properties({
 });
 ```
 
+h3. Building the listing
+
+The following code goes to the config.yaml file of the plugin. 
+
+```yaml
+object_types:
+    sunrise: MyPlugin::Sunrise
+listing_screens:
+    sunrise:
+        object_label: Sunrise Listing
+        primary: city
+        default_sort_key: id
+        condition: |
+            sub {
+                my ($app) = @_;
+                return $app->user->is_superuser();
+            }
+list_properties:
+    sunrise:
+        country:
+        city: City
+        date:
+            label: Date
+        time:
+        witon:
+```
+
 h3. Adding to the Registry
+
 
 The following example in plugin's config.yaml adds a custom column to "Manage Entries" list. 
 
