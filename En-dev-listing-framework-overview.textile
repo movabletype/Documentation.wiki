@@ -12,7 +12,28 @@ Existing @list_actions@ and URL links ( such as @http://example.com/mt.cgi?__mod
 
 h2. Example
 
-Suppose that you have a new object in your plugin, named MyPlugin::Sunrise, who is recording the sunrise times in different cities around the world. It have a few fields: country, city, date, sunrise time, and a small boolean "was I there or not", which we will shorten to "witon".
+Suppose that you have a new object in your plugin, named MyPlugin::Sunrise, who is recording the sunrise times in different cities around the world. It have a few fields: country, city, date, sunrise time, and a small boolean "was I there or not", which we will shorten to "witon". For the object itself, we choose the descriptive model name "sunrise".
+Of course, we want to create a listing for this object. (the creation of new objects of this kind is left as an exercise to the reader, but should probably include another form)
+
+The object's Perl module will be something like this:
+
+```perl
+package MyPlugin::Sunrise;
+use strict;
+use warnings;
+use base qw( MT::Object );
+
+__PACKAGE__->install_properties({
+    column_defs => {
+        id         => 'integer not null auto_increment',
+        country    => 'string(2)',
+        city       => 'string(20)',
+        time       => 'datetime',
+        witon      => 'boolean not null',
+    },
+    datasource  => 'sunrise',
+});
+```
 
 h3. Adding to the Registry
 
