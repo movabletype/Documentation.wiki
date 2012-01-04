@@ -100,7 +100,7 @@ h3. Accessing the listing
 Let's inject some values to the database, if you still haven't entered new objects to the system:
 
 ```sql
-insert into mt_sunrise ( sunrise_city, sunrise_country, sunrise_time, sunrise_witon) values ('Haifa', 'IL', NOW(), 0);
+insert into mt_sunrise (sunrise_city, sunrise_country, sunrise_time, sunrise_witon) values ('Haifa', 'IL', NOW(), 0);
 ```
 
 now use the URL:
@@ -111,6 +111,22 @@ mt.cgi?__mode=list&_type=sunrise
 
 ... and you see an empty list. before you start cursing, go to "display options" and mark all the columns. ah, now we can see a list!
 You probably either want to make it a menu item, or put it as a link in other page.
+
+h2. Customizing the listing
+
+Now you can customize the listing. You probably want to set the order of fields, and tell the listing to display some fields by default. Add action buttons, filters and some CSS to make it pretty. all the details are here:
+
+* [[Registry: listing-screens|En-dev-registry-listing-screens]]
+* [[Registry: list_properties|En-dev-registry-list-properties]]
+* [[Registry: system_filters|En-dev-registry-system-filters]]
+* [[Registry: list_actions|En-dev-registry-list-actions]]
+* [[Registry: content_actions|En-dev-registry-content-actions]]
+
+- listing_screens := Define the overall behavior of the list.
+- list_properties := Add columns and filters to the list.
+- system_filters := Add built-in filters to the list.
+- list_actions := Add actions for the objects in the list.
+- content_actions := Add actions for the listing screen.
 
 h3. Adding to the Registry
 
