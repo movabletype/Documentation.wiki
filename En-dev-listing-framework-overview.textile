@@ -78,6 +78,32 @@ list_properties:
 First we told MT to register a new object class, (with object_types) and informed it that we want a listing screen for it. (listing_screens) and that only a superuser is allowed to see it.
 Then we specify (in list_properties) which fields should be in the listing. 
 
+Of these fields, City and witon are the easiest: we just let MT handle everything. 
+Country is a bit more difficult: we store in the database just the shortcut, but want to display the full country name. So we use a handler to generate the name. um, maybe we should actually write it: (in Sunrise.pm)
+
+```perl
+my %country_names = ( US => "United State", JP => "Japan", IL => "Israel");
+sub country_name {
+    my ($prop, $obj, $app, $options) = @_;
+    my $cc = $obj->country();
+    return $country_names{$cc} || $cc;
+}
+```
+
+There. and we already handled all the important cases. (Or maybe it will be better use a module like Locale::Country)
+
+The last two fields, date and time, are not a real fields in the object, that just keep one time field containing both day and time. we need to extract the info in both cases, and do it with inline subroutine inside the YAML. 
+
+h3. Accessing the listing
+
+use the URL:
+
+```
+mt.cgi?__mode=list&_type=sunrise
+```
+
+You probably either want to make it a menu item, or put it as a link in other page.
+
 h3. Adding to the Registry
 
 
