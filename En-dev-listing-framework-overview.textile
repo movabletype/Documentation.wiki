@@ -100,7 +100,9 @@ h3. Accessing the listing
 Let's inject some values to the database, if you still haven't entered new objects to the system:
 
 ```sql
-insert into mt_sunrise (sunrise_city, sunrise_country, sunrise_time, sunrise_witon) values ('Haifa', 'IL', NOW(), 0);
+insert into mt_sunrise 
+    (sunrise_city, sunrise_country, sunrise_time, sunrise_witon) 
+    values ('Haifa', 'IL', NOW(), 0);
 ```
 
 now use the URL:
