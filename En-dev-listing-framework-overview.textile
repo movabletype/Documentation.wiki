@@ -6,9 +6,13 @@ The listing Framework provides a common listing user interface for objects that 
 
 h3. Backward compatibility 
 
-This new listing framework doesn't use @mtapp:listing@ template tag. @mtapp:listing@ is still supported for the backward compatibility, but it does not provide new functions such as filtering or sorting.
+In the past, the listing function used @mtapp:listing@ template tag, to render the list in the template. In the new listing framework we don't use it anymore, but instead use a customizable template to render lists.
+However, @mtapp:listing@ is still supported for the backward compatibility, but it does not provide new functions such as filtering or sorting.
 Existing @list_actions@ and URL links ( such as @http://example.com/mt.cgi?__mode=list&_type=entry&filter=status&filter_val=2@ ) should work fine in most cases.
 
+h2. Example
+
+Suppose that you have a new object in your plugin, named MyPlugin::Sunrise, who is recording the sunrise times in different cities around the world. It have a few fields: country, city, date, sunrise time, and a small boolean "was I there or not", which we will shorten to "witon".
 
 h3. Adding to the Registry
 
