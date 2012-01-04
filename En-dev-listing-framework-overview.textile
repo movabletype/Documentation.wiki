@@ -37,7 +37,7 @@ __PACKAGE__->install_properties({
 
 h3. Building the listing
 
-The following code goes to the config.yaml file of the plugin. 
+The following code goes to the config.yaml file of the plugin
 
 ```yaml
 object_types:
@@ -55,12 +55,28 @@ listing_screens:
 list_properties:
     sunrise:
         country:
+            label: Country
+            html: $MyPlugin::MyPlugin::Sunrise::country_name
         city: City
         date:
-            label: Date
+            label: Date 
+            html: |
+                sub {
+                    my ($prop, $obj, $app, $options) = @_;
+                    return substr($obj->time, 0, 8);
+                }
         time:
-        witon:
+            label: Time
+            html: |
+                sub {
+                    my ($prop, $obj, $app, $options) = @_;
+                    return substr($obj->time, 8);
+                }
+        witon: Was I There
 ```
+
+First we told MT to register a new object class, (with object_types) and informed it that we want a listing screen for it. (listing_screens) and that only a superuser is allowed to see it.
+Then we specify (in list_properties) which fields should be in the listing. 
 
 h3. Adding to the Registry
 
