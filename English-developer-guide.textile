@@ -23,6 +23,10 @@ h2. Translation and Localization
 * [[How to translate Movable Type to other languages]]
 * [[Translation Resources(migrated from old wiki)|Translation-and-Localization]]
 
+h2. Plugin config.yaml Reference
+
+[[The (in)Complete Reference for config.yaml|En-dev-config-yaml-ref]]
+
 h2. Miscellaneous Tips
 
 * [[Template Tag Recipes|Template-Tag-Recipes]]
