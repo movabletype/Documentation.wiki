@@ -1,0 +1,77 @@
+h1. Listing Framework CALLBACKS
+
+h3. list_template_param.object
+
+The *list_template_param* callback will be called just before building the list template, similar to  @template_param@ for the common template.
+
+h4. Synopsis
+
+```perl
+sub list_template_param_foo {
+    my $cb = shift;
+    my ( $app, $param, $tmpl ) = @_;
+    # Do something
+}
+```
+
+h4. Attributes
+
+- $app := An instance of the MT::App.
+- $param := A hash reference of parameters that is passed to build the template.
+- $tmpl := @MT::Template@ object to build the template.
+
+h4. Return Value
+
+This callback does not require a return value.
+
+
+h3. cms_pre_load_filtered_list.object
+
+The *cms_pre_load_filtered_list* callback will be called just before loading the object when the list is requested.
+
+
+h4. Synopsis
+
+```perl
+sub cms_pre_load_filtered_list_foo {
+    my $cb = shift;
+    my ( $app, $filter, $options, $cols ) = @_;
+    # Do something
+}
+```
+
+h4. Attributes
+
+- $app := An instance of the MT::App class.
+- $filter := An instance of the MT::Filter class.
+- $options := A hash reference of the current filter that includes @$terms@.
+- $cols := An array reference of the list of requested columns.
+
+
+h4. Return Value
+
+This callback does not require a return value.
+
+h3. cms_filtered_list_param.object
+
+The *cms_filtered_list_param* callback will be called just before rendering the generated list.
+
+h4. Synopsis
+
+```perl
+sub cms_filtered_list_param_foo {
+    my $cb = shift;
+    my ( $app, $res, $objs ) = @_;
+    # Do something
+}
+```
+
+h4. Attributes
+
+- $app := An instance of the MT::App class.
+- $res := An array reference of the matched objects that were modified for rendering.
+- $objs := An array reference of the matched objects.
+
+h4. Return Value
+
+This callback does not require a return value.
