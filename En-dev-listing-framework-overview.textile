@@ -122,6 +122,10 @@ Now you can customize the listing. You probably want to set the order of fields,
 * [[Registry: list_actions|En-dev-registry-list-actions]] - Add actions for the objects in the list
 * [[Registry: content_actions|En-dev-registry-content-actions]] - Add links to related pages above the list
 
+h2. CALLBACKS
+
+See [[Listing Calbacks|En-dev-listing-callbacks]]
+
 h2. Notes
 
 h3. Initializing a list
