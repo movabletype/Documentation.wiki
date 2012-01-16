@@ -1,20 +1,16 @@
-h1. コンディショナルタグ プラグインの開発について
+h1. Developing Conditional Tags Plugins
 
-h1. +はじめに+
+h1. +What are conditional Tags?+
 
-今回はコンディショナルタグを実現するプラグインを解説します。
+Examples for built-in conditional tags: &lt;MTIf&gt;&lt;MTIfBlog&gt;&lt;MTIfCategory&gt;
 
-h1. +コンディショナルタグとは？+
+Also, conditional tags can support an 'else' case: &lt;MTIfBlog&gt;〜&lt;MTElse&gt;〜&lt;/MTIfBlog&gt;
 
-コンディショナルタグの代表格は&lt;MTIf&gt;&lt;MTIfBlog&gt;&lt;MTIfCategory&gt;などのタグです。
+Conditional tags are the 'if' of the Movable Type template language, and make it possible to change the output in response to a variety to cases.
 
-&lt;MTIfBlog&gt;〜&lt;MTElse&gt;〜&lt;/MTIfBlog&gt; のように利用します。
+As in block tags, (which conditional tags are a special case of) the PHP and Perl implementation differs quite a bit
 
-これらは条件分岐を実装したMTタグです。
-
-コンディショナルタグもブロックタグと同じようにPerl版とPHP版で記述方法が若干違いますがPHPの実装の章で解説させていただきます。
-
-h1. +プラグインの仕様とテストケースの作成+
+h1. +Example Plugin specification and tests+
 
 h2. プラグインの仕様
 
