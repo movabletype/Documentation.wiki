@@ -12,26 +12,24 @@ As in block tags, (which conditional tags are a special case of) the PHP and Per
 
 h1. +Example Plugin specification and tests+
 
-h2. プラグインの仕様
+h2. Plugin Usage
 
-プラグインの仕様は以下になります。
-
-* タグ名（&lt;MTCategoryIfToplevel&gt;）
-* ブログ記事アーカイブで利用する
-* メインのカテゴリがトップレベル（親）カテゴリの時は正、違えば負
-* ブログ記事にカテゴリが設置されていない場合も負
-* 以下のようにタグを記述する
+* Tag name: &lt;MTCategoryIfToplevel&gt;
+* For usage in the blog achive tamplates
+* Should be negative if the entry does not have a category associated
+* Should be positive if the category is top-level
+* Should have an 'else' case. example:
 
 <pre>
 <MTCategoryIfToplevel>
-<p>このブログ記事にはトップレベルカテゴリが設定されています。</p>
+<p>This entry is set to a top-level category</p>
 <MTElse>
-<p>このブログ記事にはカテゴリが設定されていないか、トップレベルカテゴリ以外が設定されています。</p>
+<p>This entry either does not have a category set or the category is not top-level</p>
 </MTCategoryIfToplevel
 </pre>
 
-* 結果が正な場合 @<p>このブログ記事にはトップレベルカテゴリが設定されています。</p>@ が表示される
-* 結果が負な場合 @<p>このブログ記事にはカテゴリが設定されていないか、トップレベルカテゴリ以外が設定されています。</p>@ が表示される
+* In the above example, if positive @<p>This entry is set to a top-level category</p>@ will appear
+* In the above example, if negative @<p>This entry either does not have a category set or the category is not top-level</p>@ will appear
 
 h2. テストケース１（00-compile.t）の作成
 
