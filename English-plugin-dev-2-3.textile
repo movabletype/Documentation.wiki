@@ -187,7 +187,7 @@ h1. +Conditional Tag Plugin Development (PHP)+
 
 h2. block.mtcategoryiftoplevel.php
 
-ファイル名はコンディショナルタグの場合でもblockタグとして扱い、&lt;MTCategoryIfToplevel&gt;タグである事から、block.mtcategoryiftoplevel.phpとなります。
+A conditional tag is a variant of a block tag, so we use the block tag file naming convention, and for the &lt;MTCategoryIfToplevel&gt; tag we use block.mtcategoryiftoplevel.php
 
 <pre>
 <?php
@@ -212,22 +212,22 @@ h2. block.mtcategoryiftoplevel.php
 ?>
 </pre>
 
-h2. 解説
+h2. Commentary
 
-* ハンドラ関数宣言(&lt;MTCategoryIfToplevel&gt;)
-block名はsmarty記法にのっとって smarty_block_mtcategoryiftoplevel となります。一緒に呼び出し時の"$args", "$content", "$ctx", "$repeat"の取得をします。Perl版と異なる事に注意してください。
+* handler declaration
+As the block tag, according the the smarty notation, the function name for &lt;MTCategoryIfToplevel&gt; is smarty_block_mtcategoryiftoplevel, and receive four parameters: "$args", "$content", "$ctx" and "$repeat"
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-03-05.png]]
 
-* 正・負判定
-１行目で$contentに何もセットされない場合は２〜１５行が実行されます。セットされていた場合は１７行目で次の処理に移行します。
-４行目で$ctxからブログ記事（エントリ）オブジェクトを取得します。５行目でブログ記事のカテゴリを取得します。
-６行目でカテゴリが取得できない（カテゴリが設定されていない）場合、$flagに0（負）を設定し、１５行目で処理を戻します。
-カテゴリが取得できた場合は、親カテゴリのIDが0の場合、設定されているカテゴリは親カテゴリなので$flagに1（正）を設定し、１５行目で処理を戻します。親カテゴリのIDが0以外の場合、親カテゴリではないため、$flagに0（負）を設定し、１５行目で処理を戻します。
+* Testing the condition
+As explained in the block-tag chapter, the $content variable is not set on the first time that the function is called for a block (that is before the block is processed) and set on the next time.
+In both cases, we hand off the actual block handling to the helper function @$ctx->_hdlr_if()@. it does the 'else' handling for us. 
+If this is the first time, ($content is unset) we get the entry from the context, and check the main category, as was done in the Perl side. And we pass the results to _hdlr_if as an extra parameter.
+On the second time, we just call _hdlr_if. presumably it saved everything it needs to know inside $ctx
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-03-06.png]]
 
-h1.  +ファイルの配置+
+h1.  +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -248,37 +248,9 @@ $MT_DIR/
          |＿01-tags.t
 </pre>
 
-h1. +テストの実行+
+h1. +Testing the Plugin+
 
-では、作成したプラグインに対してテストを行います。
-
-h2. 00-compile.t
-
-<pre>
-$ perl plugins/MyPlugin07/t/00-compile.t 
-1..5
-ok 1 - MyPlugin07 plugin loaded correctry
-ok 2 - require MyPlugin07::L10N;
-ok 3 - require MyPlugin07::L10N::ja;
-ok 4 - require MyPlugin07::L10N::en_us;
-ok 5 - require MyPlugin07::Tags;
-</pre>
-
-h2. 01-tags.t
-
-<pre>
-$ perl plugins/MyPlugin07/t/01-tags.t 
-1..7
-ok 1 - 'blog-name' template found
-ok 2 - Test blog loaded
-ok 3 - Test entry loaded
-ok 4 - perl test 1
-ok 5 - perl test 2
-ok 6 - perl test 3
-ok 7 - ok - php test 1 ok - php test 2 ok - php test 3 
-</pre>
-
-h2. proveコマンドでのテスト
+h2. Running the tests with prove
 
 <pre>
 $ prove plugins/MyPlugin07/t/*.t
