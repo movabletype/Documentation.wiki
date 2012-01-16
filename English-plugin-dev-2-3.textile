@@ -25,15 +25,15 @@ h2. Plugin Usage
 <p>This entry is set to a top-level category</p>
 <MTElse>
 <p>This entry either does not have a category set or the category is not top-level</p>
-</MTCategoryIfToplevel
+</MTCategoryIfToplevel>
 </pre>
 
 * In the above example, if positive @<p>This entry is set to a top-level category</p>@ will appear
 * In the above example, if negative @<p>This entry either does not have a category set or the category is not top-level</p>@ will appear
 
-h2. テストケース１（00-compile.t）の作成
+h2. Test Case: 00-compile.t
 
-以前に行ったものと同じです。各オブジェクトが正しくロードされているかを確認します。
+Verify that each module loads OK
 
 <pre>
 use strict;
@@ -53,16 +53,15 @@ require_ok('MyPlugin07::Tags');
 1;
 </pre>
 
-h2. テストケース２（01-tags.t）の作成
+h2. Test Case: 01-tags.t
 
-テストするのは以下の３項目です。
-
-# 空文字列をインプットすると、空文字列が戻ってくる
-# メインカテゴリにトップレベルカテゴリが設定されている場合文字列"AAA"が返る
-# メインカテゴリにトップレベルカテゴリが設定されていない場合文字列"BBB"が返る
+We want to test three cases:
+# For empty string we should get an empty response
+# For entry that have a top-level category, we should get "AAA"
+# For entry that does not, we should get "BBB"
 
 <pre>
-（前略）
+... snip ...
 #===== Edit here
 my $test_json = <<'JSON';
 [
@@ -72,10 +71,10 @@ my $test_json = <<'JSON';
 ]
 JSON
 #=====
-（後略）
+... snip ...
 </pre>
 
-h1. +コンディショナルタグ プラグインの開発（Perl）+
+h1. +Conditional Tag Plugin Development (Perl)+
 
 前章で作成したMyPlugin06を元にプラグインを作成します。
 
