@@ -76,15 +76,11 @@ JSON
 
 h1. +Conditional Tag Plugin Development (Perl)+
 
-前章で作成したMyPlugin06を元にプラグインを作成します。
+We will base our example on MyPlugin6 that was written in the previous chapter
 
 h2. config.yaml
 
-グローバル・モディファイアの追加には以下のように"tags"=&gt; "modifier"=&gt; "モディファイア名?" =&gt; $プラグイン名::ハンドラ名 を記述します。
-
-"modifier"には、ブロックタグは"block"を記載します。
-
-モディファイア名の後に"?"が入っているのに注意してください。このように書くとブロックタグではなくコンディショナルタグと認識されます。
+The declaration of this tag is identical to a block tag, but it contains a '?' in the end, marking it as a conditional tag instead of a normal block tag
 
 <pre>
 id: MyPlugin07
@@ -164,7 +160,7 @@ sub hdlr_category_if_toplevel {
 1;
 </pre>
 
-h2. 解説
+h2. Commentary
 
 * パッケージ宣言
 初めにpackage宣言をし、"use strict;"しています。
