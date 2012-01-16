@@ -162,28 +162,28 @@ sub hdlr_category_if_toplevel {
 
 h2. Commentary
 
-* パッケージ宣言
-初めにpackage宣言をし、"use strict;"しています。
+* Package Declaration
+Package Declaration and of course, "use strict"
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-03-01.png]]
 
-* ハンドラ宣言（&lt;MTCategoryIfToplevel&gt;）
-ハンドラ関数宣言と呼び出し時の"$ctx", "$args"の代入です。この関数はブロックタグ(&lt;MTCategoryIfToplevel&gt;)になります。
+* Tag handler declaration
+Function that the template engine will call when seeing a &lt;MTCategoryIfToplevel&gt; tag. it gets the context (@$ctx@) and the tags arguments (@$args@) as parameters
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-03-02.png]]
 
-* コンテキスト（$ctx）からのオブジェクトの取得
-７行めでコンテキストからブログ記事オブジェクト（エントリオブジェクト）を取得します。
-８行めでエントリのカテゴリを取得します。取得できない（カテゴリが設定されていない）場合は0（負）を返します。
+* Retrieving objects from the context
+In line 7, it gets the current entry from the context, and then (in line 8) the main entry's category.
+If no main entry is set, returns 0 - mean negative
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-03-03.png]]
 
-* 正・負の判定
-親カテゴリのカテゴリIDをチェックし、値が"0"だった場合は親カテゴリなので1（正）を返します。値が"0"以外だった場合は親カテゴリではないので0（負）を返します。
+* Final Test
+Check the main category's parent category. If 0, means that the category has no parent => it is a top-level => return positive. otherwise, return negative
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-03-04.png]]
 
-h1. +コンディショナルタグ プラグインの開発（PHP）+
+h1. +Conditional Tag Plugin Development (PHP)+
 
 h2. block.mtcategoryiftoplevel.php
 
