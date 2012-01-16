@@ -261,40 +261,38 @@ Files=2, Tests=12, 29 wallclock secs ( 0.08 usr  0.07 sys + 15.45 cusr  4.73 csy
 Result: PASS
 </pre>
 
-テストでの確認は終了しました。実際に管理画面からブログ記事アーカイブの"&lt;div id="alphe-inner"&gt;"の下にタグを記入し、スタティックの場合は再構築後、ダイナミックではそのまま各ブログ記事にトップレベルカテゴリに関する事が書き込まれます。
+Now that the tests ran, we can try it out by putting this tag inside the "&lt;div id="alphe-inner"&gt;" HTML tag, in the entries template
 
-* 記入例
+* Template
 
 <pre>
-（前略）
+... snip ...
 <div id="alpha">
   <div id="alpha-inner">
     <MTCategoryIfToplevel>
-    <p>このブログ記事にはトップレベルカテゴリが設定されています。</p>
+    <p>This entry is of a top-level category</p>
     <MTElse>
-    <p>このブログ記事にはカテゴリが設定されていないか、トップレベルカテゴリ以外が設定されています。</p>
+    <p>This entry either does not have a category set, or the category is not top-level</p>
     </MTCategoryIfToplevel>
-（後略）
+... snip ...
 </pre>
 
-* 出力例
+* Output
 
 <pre>
-（前略）
+... snip ...
 <div id="alpha">
   <div id="alpha-inner">
 
-    <p>このブログ記事にはトップレベルカテゴリが設定されています。</p>
-（後略）
+    <p>This entry is of a top-level category</p>
+... snip ...
 </pre>
 
-h1. +まとめ+
+h1. +Summary+
 
-前回のブロックタグと同じく、Perl版はコード内で処理をし、PHP版はコードを一旦抜けるようになっています。
+Ummm.... tags are fun? :-)
 
-やはり直感的なのはPerl版ですが、PHP版も今回の解説でご理解頂いたと思います。Perl版のプラグインを書く場合は一緒にPHP版も書いてみましょう。
-
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin07.zip(5.98KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin07.zip]]
 
