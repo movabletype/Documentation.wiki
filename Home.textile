@@ -20,6 +20,9 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 
 * [[FogBugz:Product Backlog]]
 
+h3. Feature requests 
+
+* Add templates without changing the current theme (en)([[ja|FR-ja-styles]])
 
 h2. Events
 
