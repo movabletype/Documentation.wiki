@@ -180,6 +180,7 @@ h2. Dynamic
           
 h2. Editor
 * "47519":http://movabletype.fogbugz.com/default.asp?47519 Implement Rich Text Media/Asset Integration
+* "107337":https://movabletype.fogbugz.com/default.asp?107337 Insert multiple assets to the entry by selecting checkboxes instead of a radio button - FogBugz
 * "92825":http://movabletype.fogbugz.com/default.asp?92825 Reset 'Display Options' sort order to the default
 * "100719":http://movabletype.fogbugz.com/default.asp?100719 Body/Extended fields must also be hidable and reorder-able
 * "101121":http://movabletype.fogbugz.com/default.asp?101121 Refactor DefaultEntryPrefs for extensibility
