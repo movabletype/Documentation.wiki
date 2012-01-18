@@ -167,6 +167,7 @@ h2. Custom Fields
 * "94743":http://movabletype.fogbugz.com/default.asp?94743 Enable administrator to set default custom field order
 * "100524":http://movabletype.fogbugz.com/default.asp?100524 Can specify custom fields in each entry
 * "104062":http://movabletype.fogbugz.com/default.asp?104062 FR: Scalable Custom Fields
+* "107342":https://movabletype.fogbugz.com/default.asp?107342 Grouping custom fileds
 
           
 h2. Dynamic
