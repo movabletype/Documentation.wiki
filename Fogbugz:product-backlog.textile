@@ -227,7 +227,8 @@ h3. Other
 * "102237":http://movabletype.fogbugz.com/default.asp?102237 Own buttons in the Entry/Page Editor
 * "102238":http://movabletype.fogbugz.com/default.asp?102238 Saving a draft without reloading the page
 * "107347":https://movabletype.fogbugz.com/default.asp?107347 Allow user to save a new entry as draft even if the required fields are not filled - FogBugz
-          
+* "107351":https://movabletype.fogbugz.com/default.asp?107351 Notify users when the other users are editing a same entry/page/template - FogBugz
+
 h2. Enterprise
 * "103097":http://movabletype.fogbugz.com/default.asp?103097 Request to include FileMgr/FTP.pm and SFTP.pm drivers in future releases
 * "103662":http://movabletype.fogbugz.com/default.asp?103662 Members are removed when restoreing groups
