@@ -70,7 +70,7 @@ h2. Category/Folder
 * "74882":http://movabletype.fogbugz.com/default.asp?74882 Support for category selection for mt:categories/mt:subcategories
 * "80239":http://movabletype.fogbugz.com/default.asp?80239 Ccreate directories from folders even when nothing is published to folder
 * "104073":http://movabletype.fogbugz.com/default.asp?104073 FR: Better usability to manage categories and folders
-
+* "107348":https://movabletype.fogbugz.com/default.asp?107348 Category as a required field - FogBugz
           
 h2. Comment
 * "63627":http://movabletype.fogbugz.com/default.asp?63627 Modifying comment prefs should automatically rebuild the Javascript template
