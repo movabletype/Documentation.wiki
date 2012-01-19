@@ -37,6 +37,7 @@ h3. Using
 * "68755":http://movabletype.fogbugz.com/default.asp?68755 Remove inline styles information from inserted assets - rely on CSS and classnames
 * "85408":http://movabletype.fogbugz.com/default.asp?85408 MT should not allow assets that have been used in entries to be deleted without warning
 * "104151":http://movabletype.fogbugz.com/default.asp?104151 FR: Filter assets by folders when inserting on the editor
+* "107350":https://movabletype.fogbugz.com/default.asp?107350 Insert Asset link with the Asset label instead of the filename - FogBugz
 
 h3. Managing
 
