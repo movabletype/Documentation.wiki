@@ -205,7 +205,7 @@ h2. Editor
 * "102237":http://movabletype.fogbugz.com/default.asp?102237 Own buttons in the Entry/Page Editor
 * "102238":http://movabletype.fogbugz.com/default.asp?102238 Saving a draft without reloading the page
 * "104245":http://movabletype.fogbugz.com/default.asp?104245 FR: Full Screen mode for the template editor
-
+* "107347":https://movabletype.fogbugz.com/default.asp?107347 Allow user to save a new entry as draft even if the required fields are not filled - FogBugz
           
 h2. Enterprise
 * "103097":http://movabletype.fogbugz.com/default.asp?103097 Request to include FileMgr/FTP.pm and SFTP.pm drivers in future releases
@@ -418,7 +418,7 @@ h2. MTML
 * "104737":http://movabletype.fogbugz.com/default.asp?104737 Global pre process context modifier for template engine
 * "106989":https://movabletype.fogbugz.com/default.asp?106989 Add advanced boolean logic support to author attribute (inside mt:Entries)
 * "106992":https://movabletype.fogbugz.com/default.asp?106992 Allowing previous or next entries by author - FogBugz
-
+* "107346":https://movabletype.fogbugz.com/default.asp?107346 mt:AuthorDate / mt:AuthorModifiedDate - FogBugz
           
 h2. Multiblog
 * "45693":http://movabletype.fogbugz.com/default.asp?45693 Should we add asset MultiBlog rebuild trigger? 
