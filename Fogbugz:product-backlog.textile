@@ -193,31 +193,39 @@ h2. Dynamic
 
           
 h2. Editor
-* "47519":http://movabletype.fogbugz.com/default.asp?47519 Implement Rich Text Media/Asset Integration
-* "107337":https://movabletype.fogbugz.com/default.asp?107337 Insert multiple assets to the entry by selecting checkboxes instead of a radio button - FogBugz
+
+h3. Rich Text
+
+* "104066":http://movabletype.fogbugz.com/default.asp?104066 Simple Textarea and extra Rich text editor
+* "106090":http://movabletype.fogbugz.com/default.asp?106090 Ability to disable text formatting options
+* "79942":http://movabletype.fogbugz.com/default.asp?79942 Add ability for each user to choose a rich text editor he/she likes
+* "80298":http://movabletype.fogbugz.com/default.asp?80298 Have textarea custom fields surface text formatting buttons
+* "80716":http://movabletype.fogbugz.com/default.asp?80716 Make switching to third-party editor in compose more usable
+* "93444":http://movabletype.fogbugz.com/default.asp?93444 Implement WYMEditor editor plugin
+* "104245":http://movabletype.fogbugz.com/default.asp?104245 FR: Full Screen mode for the template editor
+
+h3. Display Option
+
 * "92825":http://movabletype.fogbugz.com/default.asp?92825 Reset 'Display Options' sort order to the default
 * "100719":http://movabletype.fogbugz.com/default.asp?100719 Body/Extended fields must also be hidable and reorder-able
 * "101121":http://movabletype.fogbugz.com/default.asp?101121 Refactor DefaultEntryPrefs for extensibility
+* "105749":http://movabletype.fogbugz.com/default.asp?105749 Lock the order of fields on Edit Enrty/Page screen.
+
+h3. Other
+
+* "47519":http://movabletype.fogbugz.com/default.asp?47519 Implement Rich Text Media/Asset Integration
 * "102240":http://movabletype.fogbugz.com/default.asp?102240 Collapse list of Assets in the Editor
 * "103010":http://movabletype.fogbugz.com/default.asp?103010 Word count for entry and extended entry fields
-* "104066":http://movabletype.fogbugz.com/default.asp?104066 Simple Textarea and extra Rich text editor
 * "104432":http://movabletype.fogbugz.com/default.asp?104432 remove_html filter chokes on MS Word 'creative' tagging
 * "104687":http://movabletype.fogbugz.com/default.asp?104687 Category selector usability improvement : wider area
 * "105143":http://movabletype.fogbugz.com/default.asp?105143 Want Batch Edit Entries feature even if you don't have 'Edit All Entries' permission
-* "105749":http://movabletype.fogbugz.com/default.asp?105749 Lock the order of fields on Edit Enrty/Page screen.
-* "106090":http://movabletype.fogbugz.com/default.asp?106090 Ability to disable text formatting options
 * "27834":http://movabletype.fogbugz.com/default.asp?27834 Next / Prev with the selected filter on edit entry screen
 * "47379":http://movabletype.fogbugz.com/default.asp?47379 Enh/plugin idea: Fogbugz-like keyboard command generated text scraps
 * "53334":http://movabletype.fogbugz.com/default.asp?53334 Feature suggestion: align='justify'
 * "55595":http://movabletype.fogbugz.com/default.asp?55595 hAtom microformat support to QuickPost
-* "79942":http://movabletype.fogbugz.com/default.asp?79942 Add ability for each user to choose a rich text editor he/she likes
-* "80298":http://movabletype.fogbugz.com/default.asp?80298 Have textarea custom fields surface text formatting buttons
 * "80441":http://movabletype.fogbugz.com/default.asp?80441 Filtering of copy and paste from MS Word
-* "80716":http://movabletype.fogbugz.com/default.asp?80716 Make switching to third-party editor in compose more usable
-* "93444":http://movabletype.fogbugz.com/default.asp?93444 Implement WYMEditor editor plugin
 * "102237":http://movabletype.fogbugz.com/default.asp?102237 Own buttons in the Entry/Page Editor
 * "102238":http://movabletype.fogbugz.com/default.asp?102238 Saving a draft without reloading the page
-* "104245":http://movabletype.fogbugz.com/default.asp?104245 FR: Full Screen mode for the template editor
 * "107347":https://movabletype.fogbugz.com/default.asp?107347 Allow user to save a new entry as draft even if the required fields are not filled - FogBugz
           
 h2. Enterprise
