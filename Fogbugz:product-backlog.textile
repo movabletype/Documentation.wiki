@@ -15,34 +15,46 @@ h2. API
 
           
 h2. Asset
+
+h3. Uploading
+* "25820":http://movabletype.fogbugz.com/default.asp?25820 Remember upload path last used for file upload dialog
+* "28987":http://movabletype.fogbugz.com/default.asp?28987 Problems with non ascii file names for uploaded files
+* "81802":http://movabletype.fogbugz.com/default.asp?81802 Add an 'uploaded_assets' folder similar to the 'import' folder
+* "84318":http://movabletype.fogbugz.com/default.asp?84318 upload files asynchronously
+* "100637":http://movabletype.fogbugz.com/default.asp?100637 Multiple file uploading
+* "104081":http://movabletype.fogbugz.com/default.asp?104081 FR: Default asset upload directory
+* "89597":http://movabletype.fogbugz.com/default.asp?89597 make avatar upload path a system-level setting
+* "104165":http://movabletype.fogbugz.com/default.asp?104165 FR: Optional config directive or Upload callback to dirify asset filenames
+* "82206":http://movabletype.fogbugz.com/default.asp?82206 Per-user upload limits on assets
+* "82390":http://movabletype.fogbugz.com/default.asp?82390 Bulk asset importing
+* "29628":http://movabletype.fogbugz.com/default.asp?29628 Ability to set a default upload location for file uploads
+* "64234":http://movabletype.fogbugz.com/default.asp?64234 Allow user to specify default folder other than root?
+* "51777":http://movabletype.fogbugz.com/default.asp?51777 Feature request: image handling like Vox
+
+h3. Using
+
+* "68753":http://movabletype.fogbugz.com/default.asp?68753 Use checkboxes as opposed to radio buttons when inserting assets into a post
+* "68755":http://movabletype.fogbugz.com/default.asp?68755 Remove inline styles information from inserted assets - rely on CSS and classnames
+* "85408":http://movabletype.fogbugz.com/default.asp?85408 MT should not allow assets that have been used in entries to be deleted without warning
+* "104151":http://movabletype.fogbugz.com/default.asp?104151 FR: Filter assets by folders when inserting on the editor
+
+h3. Managing
+
 * "102360":http://movabletype.fogbugz.com/default.asp?102360 Global assets?
+* "67164":http://movabletype.fogbugz.com/default.asp?67164 Nice to have a directive to disable automatic creation of thumbnails
+* "80011":http://movabletype.fogbugz.com/default.asp?80011 Add ability to select the image quality of thumbnail
+* "80745":http://movabletype.fogbugz.com/default.asp?80745 AssetCount should not include thumbnails in its count
+
+
+h3. Other
+
 * "102763":http://movabletype.fogbugz.com/default.asp?102763 Unable to specify custom field value when uploading an asset from compose screen
 * "103565":http://movabletype.fogbugz.com/default.asp?103565 Asset relation works strange
 * "104518":http://movabletype.fogbugz.com/default.asp?104518 Implement simple crop for MT::Asset::Image::thumbnail_* methods
-* "25820":http://movabletype.fogbugz.com/default.asp?25820 Remember upload path last used for file upload dialog
-* "28987":http://movabletype.fogbugz.com/default.asp?28987 Problems with non ascii file names for uploaded files
-* "29628":http://movabletype.fogbugz.com/default.asp?29628 Ability to set a default upload location for file uploads
-* "51777":http://movabletype.fogbugz.com/default.asp?51777 Feature request: image handling like Vox
-* "64234":http://movabletype.fogbugz.com/default.asp?64234 Allow user to specify default folder other than root?
-* "67164":http://movabletype.fogbugz.com/default.asp?67164 Nice to have a directive to disable automatic creation of thumbnails
-* "68753":http://movabletype.fogbugz.com/default.asp?68753 Use checkboxes as opposed to radio buttons when inserting assets into a post
-* "68755":http://movabletype.fogbugz.com/default.asp?68755 Remove inline styles information from inserted assets - rely on CSS and classnames
-* "80011":http://movabletype.fogbugz.com/default.asp?80011 Add ability to select the image quality of thumbnail
-* "80745":http://movabletype.fogbugz.com/default.asp?80745 AssetCount should not include thumbnails in its count
-* "81802":http://movabletype.fogbugz.com/default.asp?81802 Add an 'uploaded_assets' folder similar to the 'import' folder
-* "82206":http://movabletype.fogbugz.com/default.asp?82206 Per-user upload limits on assets
-* "82390":http://movabletype.fogbugz.com/default.asp?82390 Bulk asset importing
 * "82490":http://movabletype.fogbugz.com/default.asp?82490 Modularize CMS asset upload/creation/processing code for easy use by plugin/tool-based importers
-* "84318":http://movabletype.fogbugz.com/default.asp?84318 upload files asynchronously
-* "85408":http://movabletype.fogbugz.com/default.asp?85408 MT should not allow assets that have been used in entries to be deleted without warning
-* "89597":http://movabletype.fogbugz.com/default.asp?89597 make avatar upload path a system-level setting
 * "95169":http://movabletype.fogbugz.com/default.asp?95169 mt:Assets breaks inside a dialog box under some conditions
 * "96552":http://movabletype.fogbugz.com/default.asp?96552 Major performance enhancement: image resizing
 * "100525":http://movabletype.fogbugz.com/default.asp?100525 Limit the dimensions of uploaded images 
-* "100637":http://movabletype.fogbugz.com/default.asp?100637 Multiple file uploading
-* "104081":http://movabletype.fogbugz.com/default.asp?104081 FR: Default asset upload directory
-* "104151":http://movabletype.fogbugz.com/default.asp?104151 FR: Filter assets by folders when inserting on the editor
-* "104165":http://movabletype.fogbugz.com/default.asp?104165 FR: Optional config directive or Upload callback to dirify asset filenames
 * "105541":http://movabletype.fogbugz.com/default.asp?105541 It should not be allowed to remove '@userpic' tag for userpic image
 
           
