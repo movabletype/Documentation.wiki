@@ -1,26 +1,25 @@
 h1. Plugin Debugging
 
-h1. +はじめに+
+It is nice that everything works just as you have intended, right?
+If only. Now lets see how to deal with the inevitable bugs
 
-今回はプラグイン開発の中で何度もぶつかる「バグ」を「退治する方法（デバッグ）」を解説します。
+h1. +Debug Testing+
 
-h1. +テストでのデバッグ+
+We are TDD guys, right? when we see a bug, first thing to do it to write a test that will fail because of this bug.
 
-これまでの解説でテストドリブン開発について何度も触れてきました。ここでエラーが発生すると情報が表示されるので、それに沿ってバグを見つけデバッグをするのが、まず行うべき事です。
+Some recurring problems for example:
 
-例えば以下のような場合が考えられます。
-
-* テスト途中でエラーが発生する
-** 必要とされているモジュールが入っていない
-*** 正しく読み込まれているかを00-compile.tで確認する、必要であれば00-complie.tに行を追加してテストを行う
-** コード上のモジュールの読み先が誤っている
-*** 例）本来読み込むのは”MyPlugin07/lib/MyPlugin07/Tags.pm"だが、記述ミスで"MyPlugin06/lib/MyPlugin06/Tags.pm"を呼んでいる
-** シンタックスエラー
-*** 表示されるエラーメッセージを元にコードを修正する
-* プラグイン一覧画面で正しい情報が表示されない、多言語対応されない
-** config.yamlの情報が正しいか確認・修正する
-** L10N.pm, L10N/en_us.pm, L10N/ja.pm に正しくパスが通っているか確認・修正する
-** 同じく、内容が正しいか確認・修正する（例：L10Nには @"Test Code" => ”テストコード"@ と書かれているが、config.yamlには”Test Codes"と書いてあるため日本語化されない）
+* Errors that occurs when running the tests
+** A module is missing
+*** Either add the module that you forgot to write, or correct 00-compile.t, so it won't test file that should not exist
+** The code is referring an incorrect location
+*** for example, you copied code from MyPlugin06, and forgot to change all the places to you new plugin's name
+** Syntax Error
+*** Modify the code based on this error
+* Does not display the correct information, or the plugin is not multilingual
+** Amend config.yaml
+** Verify that L10N.pm, L10N/en_us.pm and L10N/ja.pm are in the correct location
+** Similarly, verify that the content is correct. For example, if in the L10N file it is written: @"Test Code" => ”テストコード"@, and in config.yaml it is written "Test Codes", then the text will not be translated
 
 h1. +doLog関数によるログ取得（perl版）+
 
