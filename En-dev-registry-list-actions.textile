@@ -25,6 +25,7 @@ h2. Possible values
 - continue_prompt := If this is an irreversible action, or generally unwise, this string will be shown to the user warning him
 - continue_prompt_handler := in case that continue_prompt needs to be generated on the fly
 - js_message := Will use this name instead of the label when referring to this action in message boxes
+- condition := Should this action appear?
 
 h2. Handler return value
 
