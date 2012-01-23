@@ -23,7 +23,7 @@ Some recurring problems for example:
 
 h1. +Debug logging: using doLog (Perl)+
 
-通常「printfデバッグ」などと呼ばれる方法ですが、Perl版のプラグインではprintfが利用できないため代わりとなるdoLog関数を用意し、それを利用します。
+If MT is installed on your local computer, you can use @print STDERR@ to spill information to the webserver's error log. Otherwise, it is possible to use MT's own logging to provide information. For doing that easily, define a function named doLog:
 
 <pre>
 sub doLog {
@@ -39,34 +39,34 @@ sub doLog {
 }
 </pre>
 
-* $msg : ログに残したい文言
-* level : ログレベル
+* $msg : Message to write in the log
+* level : Log level, can be one of:
 
-|MT::Log::INFO()|1|情報|
-|MT::Log::WARNING()|2|警告|
-|MT::Log::ERROR()|4|エラー|
-|MT::Log::SECURITY()|8|セキュリティ|
-|MT::Log::DEBUG()|16|デバッグ|
+|MT::Log::INFO()|1|
+|MT::Log::WARNING()|
+|MT::Log::ERROR()|
+|MT::Log::SECURITY()|8|
+|MT::Log::DEBUG()|16|
 
-* $class : ログクラス
-5.1からクラスが細かく設定出きるようになりました
+* $class : Error class. 
+Starting MT5.1, you can set the object type that this error message belongs to:
 
-|author|ユーザー|5.1〜|
-|blog|ブログ|5.1〜|
-|website|ウェブサイト|5.1〜|
-|entry|ブログ記事||
-|page|ウェブページ|5.1〜|
-|category|カテゴリ|5.1〜|
-|folder|フォルダ|5.1〜|
-|tag|タグ|5.1〜|
-|comment|コメント||
-|ping|トラックバック||
-|search|検索||
-|asset|アイテム|5.1〜|
-|template|テンプレート|5.1〜|
-|theme|テーマ|5.1〜|
-|publish|公開||
-|system|システム|5.1〜（旧 ログ）|
+|author|5.1〜|
+|blog|5.1〜|
+|website|5.1〜|
+|entry||
+|page|5.1〜|
+|category|5.1〜|
+|folder|5.1〜|
+|tag|5.1〜|
+|comment||
+|ping||
+|search||
+|asset|5.1〜|
+|template|5.1〜|
+|theme|5.1〜|
+|publish||
+|system|5.1〜（旧 ログ）|
 
 呼び出し方は以下のように行います。
 
