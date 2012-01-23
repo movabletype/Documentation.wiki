@@ -111,16 +111,17 @@ This variable is bit-flag style, meaning that if you are interested only in stac
 
 The debug panel popping on the right is useful to inspecting SQL queries and cache hit/miss, HTTP headers and such
 
-h1. +perlデバッガでデバッグをする（簡易版）+
+h1. +Using the Perl Debugger+
 
-MT内でどんな情報がやりとりされているのか、perlのデバッガ機能を使って確認します。
-この方法は簡易版ですので、ちゃんとプラグインのトレースを行いたい方は以下のドキュメントが有用ですので参考にしてください。
+It is possible to use the Perl internal debugger to debug MT. There is a blog post about it, but in Japanese.
+Still, if you ignore the Japanese around the code, it is still useful. You should just know that @$DB::signal=1@ statement is telling the debugger to stop the program execution and move to stepping mode. (so put it in the right place)
+The rest is just configuring the TTY, (which is your command line box) Apache and MT to talk together.
 
 [[Movable Type のプラグインをperl debuggerでデバッグする（エムロジック放課後プロジェクト）|http://labs.m-logic.jp/2008/04/debugging_plugin_with_perl_debugger.html]]
 
-h2. perlデバッガの起動
+h2. Starting the Perl debugger manually
 
-以下のコマンドでPerlデバッガを起動します。
+Use the following commands:
 
 <pre>
 $ cd $MT_DIR
@@ -134,7 +135,7 @@ Enter h or `h h' for help, or `man perldebug' for more help.
   DB<1> 
 </pre>
 
-ウェブサイトID : 1 のオブジェクトをロードし、内容を参照します。
+Then you can play with MT - for example loading and inspecting Website #1:
 
 <pre>
   DB<1> $site = MT::Website->load(1);
@@ -162,14 +163,14 @@ Enter h or `h h' for help, or `man perldebug' for more help.
       'allow_commenter_regist' => 1
       'allow_comments_default' => 1
       'allow_pings' => 1
-（後略）
+... snip ...
 </pre>
 
-このようにデータを取得し、正しく結果が得られたか確認します。具体的なPerlデバッガの利用法はここでは割愛します。
+Here we ensure that the correct data is loaded. other uses to the debugger are not discussed here
 
-h1. +PHP版プラグインのデバッグ+
+h1. +Debugging PHP plugin+
 
-PHP版のプラグインはprintfが利用できるので、プラグインから直にデバッグ出力をしてしまいましょう。その出力を元にデバッグを進めて下さい。
+The only available way to debug a PHP plugin is using a printf, to add debug info to the page
 
 h1. +まとめ+
 
