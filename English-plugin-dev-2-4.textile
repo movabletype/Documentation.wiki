@@ -43,8 +43,8 @@ sub doLog {
 * level : Log level, can be one of:
 
 |MT::Log::INFO()|1|
-|MT::Log::WARNING()|
-|MT::Log::ERROR()|
+|MT::Log::WARNING()|2|
+|MT::Log::ERROR()|4|
 |MT::Log::SECURITY()|8|
 |MT::Log::DEBUG()|16|
 
@@ -68,48 +68,48 @@ Starting MT5.1, you can set the object type that this error message belongs to:
 |publish||
 |system|5.1〜（旧 ログ）|
 
-呼び出し方は以下のように行います。
+Calling the doLog function:
 
-* 単純な呼び出し例
-値や、関数の戻り値、メッセージなどを出力します。
+* Simple example: just output a message
 
 <pre>
 doLog($some_msg_or_value);
 </pre>
 
-* クラスを指定した呼び出し例
-後で検索しやすいようにクラスを指定します。（5.1からクラスが細かく設定出きるようになりました）
+* Calling with class: making it easier to find it later in the logs. (by using filtering)
 
 <pre>
 doLog($some_msg_or_value, 'entry');
 </pre>
 
-* Data::Dumperを利用したデータの詳細出力例
-MTオブジェクトやリファレンスなどを階層的に展開して表示します。ログの出力量が多いため利用時は気をつけてください。
+* Dumping data using Data::Dumper into the logs
+This will dump a hierarchical data into the logs, in somewhat readable form. 
+As it produce a log of data, please use with care.
 
 <pre>
 use Data::Dumper;
 doLog(Dumper($MT_Blog_Object));
 </pre>
 
-この様にすると、システムログとしてデータが保存されますので、これを参考にデバッグしていきます。
-プラグイン公開時には必要ないので、必ず当該箇所を忘れずにコメントアウトするか、削除してください。
+All these will save data to the system log, where it can be read and used.
+After debugging, please be sure to remove these debug lines.
 
-h1. +デバッグモードを利用したデバッグ+
+h1. +Using the Debug Mode+
 
-システムメニューで、『全般』から『デバッグモード』を編集すると管理画面にデバッグ情報が「警告とメッセージ」として画面下部に表示されます。
+In "System Overview"->"Settings"->"General", there is a "Debug Mode" option.
+Activating this will present to you any warning message that was produced while viewing the screen, and also a debug panel popping out from the right.
+Possible flags:
 
-|0|デバッグ無し|
-|1|処理秒数とデバッグメッセージ|
-|2|処理秒数とスタックトレース|
-|4|処理秒数と発行したSQL文|
-|8|構築時に４分の１秒以上かかっている箇所の一覧|
-|128|リクエスト・レスポンスをSTDERRに出力する|
+|0|Debug mode disabled|
+|1|Warning messages and page rendering time|
+|2|stack trace|
+|4|SQL queries and timing|
+|8|List of points that took more then quarter a second to process|
+|128|Dump response to STDERR|
 
-設定値は加算することで出力するメッセージを一緒に出力することができます。例えばスタックトレースとSQL文を出力したい場合は2+4=6で、6を指定します。
-モード128は大量のデータが出力されるので、気をつけて設定してください。
+This variable is bit-flag style, meaning that if you are interested only in stack-trace and SQL queries, you should set this variable to 2+4=6.
 
-また、0以外を設定すると画面右にデバッグ用のツールバーが表示されます。そこから発行したSQL文やCache、リクエスト値、HTTPヘッダが参照できるので、こちらも参考にしてデバッグ作業ができます。
+The debug panel popping on the right is useful to inspecting SQL queries and cache hit/miss, HTTP headers and such
 
 h1. +perlデバッガでデバッグをする（簡易版）+
 
