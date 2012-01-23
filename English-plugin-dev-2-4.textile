@@ -183,4 +183,4 @@ Good luck.
 
 h1. +Navigation+
 
-[[Prev:Developing Conditional Tags Plugins|English-plugin-dev-2-3]] << [[Index|English-developer-guide]] >> [[Next:Plugin Configuration|English-plugin-dev-2-5]]
+[[Prev:Developing Conditional Tags Plugins|English-plugin-dev-2-3]] << [[Index|English-developer-guide]] >> [[Next:Plugin Configuration|English-plugin-dev-3-1]]
