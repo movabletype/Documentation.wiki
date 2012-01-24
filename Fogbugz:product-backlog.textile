@@ -580,31 +580,53 @@ h2. Spam
 * "26216":http://movabletype.fogbugz.com/default.asp?26216 SpamLookup: Implement more robust recognition of regex/non-regex strings
 * "29548":http://movabletype.fogbugz.com/default.asp?29548 spamlookup configuration link
 * "39442":http://movabletype.fogbugz.com/default.asp?39442 One click banning of IP addresses.
-* "49938":http://movabletype.fogbugz.com/default.asp?49938 Allow for junk log messages with ABSTAIN value
 * "50598":http://movabletype.fogbugz.com/default.asp?50598 Put Spam Lookup Settings on Spam Settings Page
+* "49938":http://movabletype.fogbugz.com/default.asp?49938 Allow for junk log messages with ABSTAIN value
+
 
           
 h2. System
-* "82736":http://movabletype.fogbugz.com/default.asp?82736 System level comment/reg settings
+
+h3. Logging
+
+System log should be resource friendly. 
+
+* "2987":http://movabletype.fogbugz.com/default.asp?2987 Activity Log: size warning and option to schedule periodic automated resets
+
+Also logging system should:
+
+* "29590":http://movabletype.fogbugz.com/default.asp?29590 Record log messages in the default language setting
+* "107360":https://movabletype.fogbugz.com/default.asp?107360 Add callback to customize logging message
+
+* Enable/Disable which log to be recorded
+** "100749":http://movabletype.fogbugz.com/default.asp?100749 Disable Search log
+** "105045":http://movabletype.fogbugz.com/default.asp?105045 View Schwartz error log
+** "31115":http://movabletype.fogbugz.com/default.asp?31115 Record permission changes
+** "51780":http://movabletype.fogbugz.com/default.asp?51780 Record missing required perl module
+** "65376":http://movabletype.fogbugz.com/default.asp?65376 Record SQL for the performance analysis
+** "56468":http://movabletype.fogbugz.com/default.asp?56468 Better logging for RebuildQueue
+** "32844":http://movabletype.fogbugz.com/default.asp?32844 Record when OneHourMaxPings and OneDayMaxPings are hit
+
+
+Some of the important logs should be shown in the message center.
+
+* "52838":http://movabletype.fogbugz.com/default.asp?52838 An 'MT Message Center' (for notifications
+
+
+h3. Other
+
 * "100647":http://movabletype.fogbugz.com/default.asp?100647 Allow config for login cookie name to avoid conflicts with multiple installations
-* "100749":http://movabletype.fogbugz.com/default.asp?100749 Add option to disable logging (of search requests)
+* "82736":http://movabletype.fogbugz.com/default.asp?82736 System level comment/reg settings
 * "101704":http://movabletype.fogbugz.com/default.asp?101704 Batch Edit Activity Feed output
 * "102522":http://movabletype.fogbugz.com/default.asp?102522 Add host info to error messages
 * "103361":http://movabletype.fogbugz.com/default.asp?103361 Add config directive to disable CodeMirror template editor formatting
-* "103639":http://movabletype.fogbugz.com/default.asp?103639 Improving Activity log usability and performance 
-* "105045":http://movabletype.fogbugz.com/default.asp?105045 No places to view Schwartz Error log in CMS
-* "2987":http://movabletype.fogbugz.com/default.asp?2987 Activity Log: size warning and option to schedule periodic automated resets
 * "6476":http://movabletype.fogbugz.com/default.asp?6476 Enable an MT Web root setting/restriction
 * "28028":http://movabletype.fogbugz.com/default.asp?28028 Provide ability to restrict non-feedback public interfaces
-* "29590":http://movabletype.fogbugz.com/default.asp?29590 System activity log messages are saved in language of author
-* "31115":http://movabletype.fogbugz.com/default.asp?31115 No activity log record for change of user permissions.
-* "32844":http://movabletype.fogbugz.com/default.asp?32844 SystemLog 'max pings' events
+
 * "48674":http://movabletype.fogbugz.com/default.asp?48674 Backup should be available as schedule-able task
-* "51780":http://movabletype.fogbugz.com/default.asp?51780 Activity log should report when MT can't find required module
-* "52838":http://movabletype.fogbugz.com/default.asp?52838 An 'MT Message Center' (for notifications
+
 * "53521":http://movabletype.fogbugz.com/default.asp?53521 Date language setting effects more than just date formatting
-* "56468":http://movabletype.fogbugz.com/default.asp?56468 Better logging for RebuildQueue
-* "65376":http://movabletype.fogbugz.com/default.asp?65376 Add SQL logging support to performance logging
+
 * "74216":http://movabletype.fogbugz.com/default.asp?74216 Remote IP Hiding if TransparentProxyIPs enabled
 * "79964":http://movabletype.fogbugz.com/default.asp?79964 Let clone function also clone 'link to file' settings of templates
 * "80117":http://movabletype.fogbugz.com/default.asp?80117 Improve handling of CMS login URL
