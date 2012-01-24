@@ -18,4 +18,4 @@ Also logging system should:
 
 Some of the important logs should be shown in the message center.
 
-* "52838":http://movabletype.fogbugz.com/default.asp?52838 An 'MT Message Center' (for notifications
+* "52838":http://movabletype.fogbugz.com/default.asp?52838 An 'MT Message Center' (for notifications)
