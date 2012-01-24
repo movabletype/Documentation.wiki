@@ -22,7 +22,9 @@ Feature request cases those are assigned to "A Future Release", and "The Next Re
 
 h3. Feature requests 
 
+* [[Better system logging|Feature Request : Logging]]
 * Revamp styles, add templates without changing the current theme (en)([[ja|Feature Request : Styles : ja]])
+
 
 h2. Events
 
