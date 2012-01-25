@@ -19,13 +19,18 @@ h2. Possible values
 - button := If not exists and true, this option will enter to the drop-down action selection (under "plugin actions") instead of being a button
 - core := If true, and button is not true, the action will still appear in the drop-down action selection, but above the "plugin actions" divider
 - order := The action with the smallest number will appear first
-- xhr := is not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
+- xhr := if not true, on click the page will reload. if true, the action will be done and only the list will be reloaded
+- dialog := if true, on click the result will be shown in a dialog box
 - mode := When the button is clicked, a call to this __mode will be done. please define this method in the applications->cms->methods section
 - code := Instead of defining a CMS method, Perl code handler can be used, and MT will automagically will route it
 - continue_prompt := If this is an irreversible action, or generally unwise, this string will be shown to the user warning him
+- no_prompt := cause the listing to not ask for action confirmation
 - continue_prompt_handler := in case that continue_prompt needs to be generated on the fly
 - js_message := Will use this name instead of the label when referring to this action in message boxes
 - condition := Should this action appear?
+- min, max := minimum and maximum for the number of element in the list to be selected
+- input := if true, the user will be prompted to enter a value (input_label is used to set the prompt message) and whatever the user wrote will be submitted as the itemset_action_input parameter
+- input_label := see input
 
 h2. Handler return value
 
