@@ -1,19 +1,15 @@
 h1. Plugin Configuration
 
-h1. +はじめに+
+Sometimes plugins need additional information to act. Here is how to make a configuration panel in the Setting->Plugin screen
 
-プラグインの設定方法は環境変数を利用する方法もありますが、今回は管理画面のプラグイン設定で簡単に設定する方法を解説します。
+h1. +Why a plugin needs configuration?+
 
-h1. +プラグイン設定とは？+
+Some plugins need basic data to function. This include API keys and secrets, or account ids on web services. 
 
-プラグイン設定とは、名前のとおり設定によりプラグインの挙動を変更するための設定方法です。
+Others use this information to tweaking their behavior, or on which item to act on.
 
-環境変数が「静」の設定だとすると、管理画面から行うのは「動」の設定と言えます。これはウェブブラウザ経由で簡単に設定を変更出きるためです。
-
-各プラグインの管理画面に「設定」項目を表示し、そこで設定をする事でプラグインに情報が反映されます。
-
-例）MultiBlogプラグインの設定画面
-[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/03-01-01.png]]
+i.e. MultiBlog plugin setting screen
+[[https://github.com/movabletype/Documentation/raw/master/assets/English-plugin-dev/images/03-01-01.png]]
 
 h1. +今回作成するプラグインの仕様+
 
