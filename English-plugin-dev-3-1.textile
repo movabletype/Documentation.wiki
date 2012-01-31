@@ -26,20 +26,19 @@ Expected (very expected) screen:
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/03-01-02.png]]
 
 
-h2. ファンクションタグ（&lt;MTHelloWorld2&gt;）
+h2. Our function Tag (&lt;MTHelloWorld2&gt;)
 
-プラグイン設定画面で設定された[言葉]により、「こんにちは、○○！」と表示するファンクションタグを作成します。
+This tag will output "Hello xx!", depending on the settings.
 
-* システムレベルの[言葉]を取得する
-* ブログレベルでの[言葉]を取得する
-* なにも設定されていなかった場合の初期値の[言葉]を「世界」にする
-* ブログレベルの[言葉]を設定していたら、「こんにちは、（ブログレベル設定）！」と出力しタグを終了する
-* ブログレベルの設定が無く、システムレベルの[言葉]を設定していたら、「こんにちは、（システムレベル設定）！」と出力しタグを終了する
-* ブログレベル、システムレベルの両方の[言葉]を設定していなかった場合は「こんにちは、世界！」と出力しタグを終了する
+* Should have ability to set the name system-level
+* Should have ability to set the name blog-level
+* If neither blog-level nor system-level is set, use the default: "World".
+* When rendering the tag, the function should use:
+** Blog level settings, if set
+** Otherwise, system level settings, is set
+** Otherwise, the default, "World"
 
-
-h1. +管理画面設定の開発+
-
+h1. +Plugin Development+
 
 h2. config.yaml
 
@@ -69,24 +68,23 @@ tags:
         HelloWorld2: $MyPlugin08::MyPlugin08::Tags::_hdlr_hello_world_2
 </pre>
 
-* "blog_config_template", "system_config_template" に、設定画面のテンプレート名を設定します（詳細後述）
-* "settings"で設定名を"word_setting_blog", "word_setting_system"とし、それぞれ初期値"default"は空欄、設定の"scope"をそれぞれ"blog"と"system"にします。
-
+* "blog_config_template" and "system_config_template" entries are notifying MT that this plugin have blog-level and system-level configuration screens. 
+* The "Settings" entry tells MT which values this plugin needs. Here we define two type of settings: one system-level, and one blog-level so every blog can have its own settings. both of them have a blank default
 
 h2. word_setting_blog.tmpl
 
-ブログの設定画面で使用するテンプレートです。このファイルは"MyPlugin08/tmpl/word_setting_blog.tmpl"に配置します。
-ブログ設定"word_setting_blog"を設定するためのテンプレートです。
+The settings panel template, to be used in the blog-wide plugin configuration. This file should be located in "MyPlugin08/tmpl/word_setting_blog.tmpl", and is used to set "word_setting_blog".
 
 <pre>
 <mtapp:setting id="word_setting_blog" label="<__trans phrase='_MyPlugin08_Word'>"
     hint="<__trans phrase="Please input the word, 'Hello, xxx!'">" show_hint=1>
     <input type="text" name="word_setting_blog" id="word_setting_blog"
-        value="<mt:GetVar name="word_setting_blog">" />
+        value="<mt:Var name="word_setting_blog">" />
 </mtapp:setting>
 </pre>
 
-この記述を行うと管理画面内のプラグイン設定で自動的に以下のようにHTMLを作成します。（わかりやすいよう整形してあります）
+The template will output the following HTML code in the plugin configuration screen. 
+(of course, we tidied it a bit)
 
 <pre>
 <!-- Plugin Config -->
@@ -97,23 +95,23 @@ h2. word_setting_blog.tmpl
         <input type="hidden" name="blog_id" value="2" />
         <input type="hidden" name="return_args" value="__mode=cfg_plugins&amp;_type=blog&amp;blog_id=2&amp;id=2" />
         <input type="hidden" name="plugin_sig" value="MyPlugin08" />
-        <input type="hidden" name="magic_token" value="（略）" />
+        <input type="hidden" name="magic_token" value="(cut)" />
 
         <fieldset>
             <div id="word_setting_blog-field" class="field field-left-label ">
                 <div class="field-header">
-                     <label id="word_setting_blog-label" for="word_setting_blog">言葉</label>
+                     <label id="word_setting_blog-label" for="word_setting_blog">Word</label>
                 </div>
                 <div class="field-content ">
                     <input type="text" name="word_setting_blog" id="word_setting_blog" value="" />
-                    <div class="hint">表示させたい言葉を入力してください。'こんにちは、xxx！'</div>
+                    <div class="hint">Please input the word, 'Hello, xxx!'</div>
                 </div>
             </div>
         </fieldset>
 
         <div class="actions-bar settings-actions-bar last-child">
             <button mt:mode="save_plugin_config" type="submit"
-                class="save action primary-button first-child last-child">変更を保存</button>
+                class="save action primary-button first-child last-child">Save Changes</button>
         </div>
     </form>
 </div>
@@ -122,18 +120,18 @@ h2. word_setting_blog.tmpl
 
 h2. word_setting_system.tmpl
 
-システムの設定画面で使用するテンプレートです。このファイルは"MyPlugin08/tmpl/word_setting_system.tmpl"に配置します。
-システム設定"word_setting_system"を設定するためのテンプレートです。
+The settings panel template, to be used in the system-wide plugin configuration. This file should be located in "MyPlugin08/tmpl/word_setting_blog.tmpl", and is used to set "word_setting_system".
 
 <pre>
 <mtapp:setting id="word_setting_system" label="<__trans phrase='_MyPlugin08_Word'>"
     hint="<__trans phrase="Please input the word, 'Hello, xxx!'">" show_hint=1>
     <input type="text" name="word_setting_system" id="word_setting_system"
-        value="<mt:GetVar name="word_setting_system">" />
+        value="<mt:Var name="word_setting_system">" />
 </mtapp:setting>
 </pre>
 
-この記述を行うと管理画面内のプラグイン設定で自動的に以下のようにHTMLを作成します。（わかりやすいよう整形してあります）
+The template will output the following HTML code in the plugin configuration screen. 
+(of course, we tidied it a bit)
 
 <pre>
 <!-- Plugin Config -->
@@ -143,29 +141,29 @@ h2. word_setting_system.tmpl
         <input class="first-child hidden" name="__mode" value="save_plugin_config" type="hidden">
         <input class="hidden" name="return_args" value="__mode=cfg_plugins&amp;_type=blog&amp;blog_id=0&amp;id=2">
         <input class="hidden" name="plugin_sig" value="MyPlugin08" type="hidden">
-        <input class="hidden" name="magic_token" value="（略）" type="hidden">
+        <input class="hidden" name="magic_token" value="(cut)" type="hidden">
 
     <fieldset>
         <div id="word_setting_system-field" class="field field-left-label  first-child last-child">
             <div class="field-header first-child">
-                <label class="first-child last-child" id="word_setting_system-label" for="word_setting_system">言葉</label>
+                <label class="first-child last-child" id="word_setting_system-label" for="word_setting_system">Word</label>
             </div>
             <div class="field-content  last-child">
                 <input class="first-child text" name="word_setting_system" id="word_setting_system" value="" type="text">
-                <div class="hint last-child">表示させたい言葉を入力してください。'こんにちは、xxx！'</div>
+                <div class="hint last-child">Please input the word, 'Hello, xxx!'</div>
             </div>
         </div>
     </fieldset>
 
     <div class="actions-bar settings-actions-bar last-child">
         <button mt:mode="save_plugin_config" type="submit"
-            class="save action primary-button first-child last-child">変更を保存</button>
+            class="save action primary-button first-child last-child">Save Changes</button>
     </div>
 </form>
 </div>
 </pre>
 
-これで管理画面で設定する準備が整いました。
+Now your configuration screens are functional and ready
 
 h1. +ファンクションタグ プラグイン（&lt;MTHelloWorld2&gt;）の開発（Perl）+
 
