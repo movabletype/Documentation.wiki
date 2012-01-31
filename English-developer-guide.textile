@@ -13,6 +13,7 @@ Plug-ins are small pieces of code that adds functionality to your own Movable Ty
 # [[Developing Conditional Tags Plugins|English-plugin-dev-2-3]]
 # [[Plugin Debugging|English-plugin-dev-2-4]]
 # [[Plugin Configuration|English-plugin-dev-3-1]]
+# [[Callbacks and Hooks|English-plugin-dev-3-2]]
 
 h2. Movable Type 5.1
 
