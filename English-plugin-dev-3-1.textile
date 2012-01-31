@@ -202,7 +202,7 @@ sub _hdlr_hello_world_2 {
 
 h1. +Plugin Development (&lt;MTHelloWorld2&gt;, PHP)+
 
-PHP版もPerl版とほとんど変わらない構造ですが、関数名などが違います。また、ローカライズもPerl版の物を利用しないため手順を追加する必要があります。
+The PHP version have a very similar structure as the Perl version, but uglier because it is PHP, and sometimes needs intermediate steps.
 
 h2. function.mthelloworld2.php
 
@@ -228,22 +228,18 @@ h2. function.mthelloworld2.php
 ?>
 </pre>
 
-* MTオブジェクト @$mt@ を、 @MT::get_instance()@ を使って取得します
-* @$ctx->stash('blog_id')@ をつかって、"blog:12"のような文字列 @$blog_id@ を取得します
-* プラグイン設定 @$cfg@ を @$mt->db()->fetch_plugin_data('MyPlugin08', 'configuration:' . $blog_id)@ を実行し取得します。
-** ブログ設定 @$word_blog@ を @$cfg['word_setting_blog']@ として取得します。
-* プラグイン設定 @$cfg@ を @$mt->db()->fetch_plugin_data('MyPlugin08', 'configuration')@ を実行し取得します。
-** ブログ設定 @$word_sys@ を @$cfg['word_setting_system']@ として取得します。
-* @$word_default@ として初期値「世界」を設定します
-** テンプレート内などではローカライズとして @<__trans>@ を利用していましたが、プログラム内では @$mt->translate()@ を利用します
-* 三項演算子を利用して、ブログ設定がある場合は @$word_blog@ を、ブログ設定が無い場合はシステム設定 @$word_sys@ を、両方無い場合はデフォルトの @$word_default@ を @$word@ に設定します。
-* 「こんにちは、 @$word@ ！」を返します。
+* Getting MT instance by calling @MT::get_instance()@
+* Taking the blog_id from the stash, and building blog scope string
+* We use @$mt->db()->fetch_plugin_data@ to fetch the whole configuration data for this plugin and for this scope, twice. (once for every scope, blog-level and system level)
+** the we extract the variable that is of interest to us from the fetched configuration data
+* Setting @$word_default@ to the translated "word"
+** In templates we use the @<__trans>@ tag to translate strings, and in PHP we use the @$mt->translate()@ command
+* Using the ternary operator, we check the blog settings, system settings and default in the correct order
+* Outputting "Hello $word!"
 
 h2. init.MyPlugin08.php
 
-PHP版のプラグインでローカライズをする場合、Perl版のL10N.pmなどを使った方法が使えません。
-
-そこで、プラグインを初期化する時に実行される @init.（プラグイン名）.php@ ファイルを用意し、Perl版の"L10N/ja.pm"などに変わる物を読み込ませます。
+The PHP system have a L10N system similar to the Perl side, we just need to init it first. the "init.<plugin>.php" files are loaded on PHP startup, and can be used to abuse the system. and load our L10N files.
 
 <pre>
 <?php
@@ -254,13 +250,13 @@ if (!@include_once("lib/l10n_$lang.php")) {
 ?>
 </pre>
 
-処理自体はとても簡単で、DefaultLanguagenの設定を読み最初の２文字を使ってローカライズファイルを読み込みます。読み込めなかった場合、"l10n_en.php"が読み込まれます。
+The language file to be loaded is set using the first two characters from the DefaultLanguage configuration. If no such file exists, we simply load the English version "l10n_en.php"
 
 これらのコードはプラグインのハンドラ関数に直接書けばよいのですが、複雑なプラグインで関数が増えてくると毎回書かなくてはならないので、初期化時に読み込むようにします。
 
 h2. l10n_en.php
 
-今回のPHP版プラグインでは英語文言を必要としないため、 @$Lexicon_en@ は空になります。
+This PHP plugin does not require English lexicon. so @$Lexicon_en@ is empty
 
 <pre>
 <?php
@@ -272,7 +268,7 @@ $Lexicon_en = array(
 
 h2. l10n_ja.php
 
-日本語のローカライズファイルです。Lexiconが @$Lexicon_ja@ となっているのに気をつけてください。
+The Japanese lexicon, stored in @$Lexicon_ja@
 
 <pre>
 <?php
@@ -284,7 +280,7 @@ $Lexicon_ja = array(
 ?>
 </pre>
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -312,12 +308,11 @@ $MT_DIR/
          |＿word_setting_system.tmpl
 </pre>
 
-h1. +&lt;MTHelloWorld2&gt;の動作確認+
+h1. +Test driving &lt;MTHelloWorld2&gt;+
 
+h2. Add tags to a template in your blog:
 
-h2. ブログ記事テンプレートにタグを追加
-
-以下のようにブログ記事テンプレートにタグを"alpha-inner"直下に追加します。
+Add the tag immediately below the "alpha-inner" div element
 
 <pre>
                     <div id="alpha">
@@ -325,16 +320,15 @@ h2. ブログ記事テンプレートにタグを追加
                         <p><mt:HelloWorld2></p>
 </pre>
 
+h2. Checking various configuration combinations
 
-h2. 設定の反映の確認
+Settings combination map:
 
-以下のような設定で表示結果を見ます。
-
-|システム設定|ブログ設定|表示結果|
-|||「こんにちは、世界！」|
-|システム||「こんにちは、システム！」|
-||ブログ|「こんにちは、ブログ！」|
-|システム|ブログ|「こんにちは、ブログ！」|
+|System Settings|Blog Settings|Output|
+|||Hello, world!|
+|system||Hello, system!|
+||blog|Hello, blog!|
+|system|blog|Hello, blog!|
 
 注目していただきたいのは、システム設定に何かしら設定されていた場合でも、ブログ設定が当てはまるという事です。
 これはプログラム内でそのように作ってあるからですが、もちろん逆（両方設定されていたらシステム設定を利用する）も可能です。
