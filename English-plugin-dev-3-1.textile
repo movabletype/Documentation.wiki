@@ -330,43 +330,18 @@ Settings combination map:
 ||blog|Hello, blog!|
 |system|blog|Hello, blog!|
 
-注目していただきたいのは、システム設定に何かしら設定されていた場合でも、ブログ設定が当てはまるという事です。
-これはプログラム内でそのように作ってあるからですが、もちろん逆（両方設定されていたらシステム設定を利用する）も可能です。
-ただ、システムデフォルトでシステム設定しておき、ブログ設定でそれを上書きするのが通常の利用のされ方なので、あえて逆に作る意味は特殊な例になります。
+Notice that blog settings are overriding the system-level settings. Of course, it is also possible to make the plugin prefer the system-level settings, but this is very rare and special notice in this case is in order.
 
-h1. +まとめ+
+h1. +Summery+
 
-プラグインの設定を行うだけであれば、config.yamlに項目を追加しtmplフォルダにテンプレートファイルを配置するだけで済むのが今回のポイントでしょうか？
+Of course, it is possible to config your plugin using environment variable, and bypass the whole configurtion screen stuff. However, once you have users and each have his own special configuration, using configuration screens is better.
 
-環境変数との使い分けですが、先にも書きましたが一度設定してしまえばシステム全体で利用される物を環境変数、システム構築後に設定変更する可能性のある物はプラグイン設定画面を用意するという使い分けがよいでしょう。
+Also, it will make life easier to you, and it is just a few minutes of work to setup these screens. so you really should be a masochist not to use them. Or a BOFH. or something. 
 
-プラグイン設定画面を用意する事で、自分以外のプラグイン利用者に有益な事ですので、積極的に利用してみて下さい。
-
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin08.zip(8.11KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin08.zip]]
 
-h1. +プラグイン開発ガイド インデックス+
+h1. +Navigation+
 
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# プラグインの設定方法
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Plugin Debugging|English-plugin-dev-2-4]] << [[Index|English-developer-guide]] >> [[Next:Callbacks and Hooks|English-plugin-dev-3-2]]
