@@ -165,9 +165,9 @@ The template will output the following HTML code in the plugin configuration scr
 
 Now your configuration screens are functional and ready
 
-h1. +ファンクションタグ プラグイン（&lt;MTHelloWorld2&gt;）の開発（Perl）+
+h1. +Plugin Development (&lt;MTHelloWorld2&gt;, Perl)+
 
-Tags.pm以外はMyPlugin03とあまり変わらないため、Tags.pmの注意する点に集中して解説します。
+This Tags.pm is very similar to MyPlugin03, so we will explain only the difference
 
 <pre>
 package MyPlugin08::Tags;
@@ -192,15 +192,15 @@ sub _hdlr_hello_world_2 {
 1;
 </pre>
 
-* @$ctx->stash('blog_id')@ をつかって、"blog:12"のような文字列 @$blog_id@ を取得します
-* プラグインオブジェクトを @MT->component('MyPlugin08')@ から取得します
-* ブログ設定を @$word_blog@、システム設定を @$word_sys@ として @$plugin->get_config_value(（設定名）, （'system' or $blog_id）)@ を実行し取得します。
-* @$word_default@ として初期値「世界」を設定します
-** テンプレート内などではローカライズとして @<__trans>@ を利用していましたが、プログラム内では @MT->translate()@ を利用します
-* 三項演算子を利用して、ブログ設定がある場合は @$word_blog@ を、ブログ設定が無い場合はシステム設定 @$word_sys@ を、両方無い場合はデフォルトの @$word_default@ を @$word@ に設定します。
-* 「こんにちは、 @$word@ ！」を返します。
+* We take out of the stash the blog_id, as we need to get blog-level configuration. from it, we built a scope string for the blog, i.e. @"blog:12"@
+* For getting plugin configuration, we need plugin object. This is by calling @MT->component('MyPlugin08')@
+* Then we retrieve the configuration, using the plugin's get_config_value function, that receive the config key, (word_setting_blog and word_setting_system in our case) and the scope-string of this config.
+* Setting @$word_default@ to be used as default, is the translation of the word "world"
+** In templates, we use the @<__trans>@ tag, but in Perl code we use the @MT->translate()@ command
+* Using the ternary operator, we check the blog settings, system settings and default in the correct order
+* Outputting "Hello $word!"
 
-h1. +ファンクションタグ プラグイン（&lt;MTHelloWorld2&gt;）の開発（PHP）+
+h1. +Plugin Development (&lt;MTHelloWorld2&gt;, PHP)+
 
 PHP版もPerl版とほとんど変わらない構造ですが、関数名などが違います。また、ローカライズもPerl版の物を利用しないため手順を追加する必要があります。
 
