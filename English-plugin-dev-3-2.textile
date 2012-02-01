@@ -1,31 +1,29 @@
 h1. Callbacks and Hooks
 
-h1. +はじめに+
+h1. +Introduction+
 
-今までの解説では、MTタグの拡張により機能を追加する事を取り上げてきました。
+Until now, we built plugins that introduce additional tag to Movable Type. Now we are going to reach into MT's operation itself, and extend it using the callbacks mechanism
 
-今回はコールバックを利用してMTアプリケーション自体を拡張する方法を解説します。
+h1. +Callbacks and Hooks? are we pirates now?+
 
-h1. +コールバック、フックポイントとは？+
+Throughout MT's code there are a lot of "hook points", to which it is possible to register callbacks, affect and extend the normal operation of Movable type.
 
-コールバックとは、MTのコードの色々な場面に設置されているフックポイントを「フック」してMTを機能拡張します。
+Examples for hook points: on object save, page creation and API operations. 
 
-フックポイントはオブジェクトの編集や保存、ページ構築やAPIの操作といった場所に設置されています。
+In your config.yaml you can define and connect a callback to a hook point
 
-config.yamlでフックポイントと、それを処理するハンドラ関数を指定する事で、コールバックが利用可能になります。
+h1. +A simple example of a Callback+
 
-h1. +単純なコールバックの例+
+The following is an example of using a callback that is called after an entry save
 
-ここでは「ブログ記事の保存後」に設置されているフックポイントを利用してコールバックする例を挙げます。
+h2. Specification
 
-h2. 仕様
+The hook-point that we use is called @cms_post_save.entry@
 
-今回利用するフックポイントは「ブログ記事の保存後」です。実際は @cms_post_save.entry@ という名称で呼ばれるフックポイントです。
-
-# ブログ記事を保存するとフックポイント @cms_post_save.entry@ が呼ばれる
-# 新規作成されたブログ記事の場合、ログに "save entry title (ブログ記事ID): ブログ記事タイトル" と保存される 
-# 既存のブログ記事を保存した場合、ログに "edit entry title (ブログ記事ID): ブログ記事タイトル" と保存される
-# ログは「デバッグ」ログとして保存する
+# After blog entry is saved, the hook point @cms_post_save.entry@ is called
+# If this is a new entry, we want to add to the log "save entry title (blog_id): Entry title"
+# If this is an edit of existing entry, we want to add to the log "edit entry title (blog_id): Entry title"
+# The log level will be set to the 'debug'
 
 h2. config yaml
 
@@ -44,7 +42,7 @@ callbacks:
     MT::App::CMS::cms_post_save.entry: $MyPlugin09::MyPlugin09::Callbacks::post_save_entry
 </pre>
 
-h2. 解説
+h2. Commentary
 
 * MT::App::CMS::cms_post_save.entry
 ** 今回利用するフックポイント
