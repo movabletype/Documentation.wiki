@@ -1,5 +1,7 @@
 h2. About
 
+*Movable Type 5.1 was released on 24th, May 2011. *
+
 * "Introducing Movable Type 5.1 (Slideshare presentation)":http://www.slideshare.net/sakk/introducing-movable-type-51  (January 29, 2011)
 * "Movable Type 5.1 Release Notes (Beta)":http://www.movabletype.org/documentation/appendices/release-notes/movable-type-51-release-notes.html
 
@@ -21,8 +23,8 @@ h2. Schedule
 | m17 (RC1) | 4/11-4/22 | *Code Freeze* | Complete development | Regression test |  | Prepare user guides |  Done  |
 | | April 20 | *Release RC*  |  | | |   |  Done |
 | m18 (RC2) | 4/15-4/29 |  | Prepare developer guide (2) |  |  | |  Done  |
-| m19 (RC3) | -4/5-5/13- 5/18  | Release Preparation | Publish developer guides (2)<br /> | Verify production builds |  | Update user guides |  |
-| m20 (Final) | -5/16-5/20- 5/25 | *Ship it !!!* |  |  |  |  |  |
+| m19 (RC3) | -4/5-5/13- 5/18  | Release Preparation | Publish developer guides (2)<br /> | Verify production builds |  | Update user guides | Done  |
+| m20 (Final) | -5/16-5/20- 5/25 | *Ship it !!!* |  |  |  |  | Done  |
 
 
 
