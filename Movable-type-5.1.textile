@@ -1,6 +1,6 @@
 h2. About
 
-*Movable Type 5.1 was released on 24th, May 2011. *
+*Movable Type 5.1 was released on 24th, May 2011.*
 
 * "Introducing Movable Type 5.1 (Slideshare presentation)":http://www.slideshare.net/sakk/introducing-movable-type-51  (January 29, 2011)
 * "Movable Type 5.1 Release Notes (Beta)":http://www.movabletype.org/documentation/appendices/release-notes/movable-type-51-release-notes.html
