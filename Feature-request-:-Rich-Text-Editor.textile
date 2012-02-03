@@ -4,10 +4,10 @@ Replace the existing Rich Text Editor to support latest browsers and to provide 
 
 h1. Problem Statement
 
-The current rich text editor has follwoing issues:
+The current rich text editor has following issues:
 
 * hard to update for the modern browsers such as Chrome, Safari, IE9
-* lack of basic functionalities such as changing text color
+* lack of basic functionality such as changing text color
 * many MT based solutions use the other OSS rich editors instead
 
 
@@ -19,7 +19,7 @@ h1. Priority
 h2. P1 Must have
 
 * Support current features
-** Increase/Decrese Text Size, Strong, Italic, Undrline, Strike
+** Increase/Decrease Text Size, Strong, Italic, Underline, Strike
 ** Insert link, email link
 ** Insert list ( ul, li ) with indent
 ** Layout elements ( left, center, right, "53334":http://movabletype.fogbugz.com/default.asp?53334 justify )
@@ -40,13 +40,13 @@ h2. P1 Must have
 
 * Display Options
 ** "92825":http://movabletype.fogbugz.com/default.asp?92825 Reset 'Display Options' sort order to the default
-** "100719":http://movabletype.fogbugz.com/default.asp?100719 Body/Extended fields must also be hidable and reorder-able
-** "105749":http://movabletype.fogbugz.com/default.asp?105749 Lock the order of fields on Edit Enrty/Page screen.
+** "100719":http://movabletype.fogbugz.com/default.asp?100719 Hide and change order of Body/Extended fields
+** "105749":http://movabletype.fogbugz.com/default.asp?105749 Lock the order of fields on Edit Entry/Page screen.
 
 
 * Plugin
 ** "80716":http://movabletype.fogbugz.com/default.asp?80716 Make switching to third-party editor in compose more usable
-** "101121":http://movabletype.fogbugz.com/default.asp?101121 Refactor DefaultEntryPrefs for extensibility
+** "101121":http://movabletype.fogbugz.com/default.asp?101121 Re-factor DefaultEntryPrefs for extensibility
 ** "102237":http://movabletype.fogbugz.com/default.asp?102237 Add custom buttons in the Editor
 
 
@@ -55,7 +55,7 @@ h2. P1 Must have
 
 h2. P2 Important
 
-* "102400":https://movabletype.fogbugz.com/?102400 Resizing body field and full screen editing.
+* "102400":https://movabletype.fogbugz.com/?102400 Re-sizing body field and full screen editing.
 * "104066":http://movabletype.fogbugz.com/default.asp?104066 Switching between a simple textarea and Rich text editor
 * Preview with the current blog CSS style when editing in the rich text mode
 
@@ -63,7 +63,7 @@ h2. P2 Important
 * Usability
 ** "102240":http://movabletype.fogbugz.com/default.asp?102240 Collapse list of Assets in the Editor
 ** "104687":http://movabletype.fogbugz.com/default.asp?104687 Category selector usability improvement : wider area
-** "102238":http://movabletype.fogbugz.com/default.asp?102238 Saving a draft without reloading the pag
+** "102238":http://movabletype.fogbugz.com/default.asp?102238 Saving a draft without reloading the page
 ** "107347":https://movabletype.fogbugz.com/default.asp?107347 Allow user to save a new entry as draft even if the required fields are not filled - FogBugz
 * "27834":http://movabletype.fogbugz.com/default.asp?27834 Next / Prev with the selected filter on edit entry screen
 * "53078":https://movabletype.fogbugz.com/default.asp?53078https://movabletype.fogbugz.com/default.asp?53078 Clicking save button should stop timer for auto-saving in entry and template edit
@@ -77,7 +77,7 @@ h2. P3 Nice to have
 ** Each user can choose a text formatting "none"
 
 
-* Extra text formattings
+* Extra text formatting
 ** Insert emoticons
 ** Set font-style, background color, etc
 
