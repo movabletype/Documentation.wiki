@@ -10,6 +10,10 @@ The current rich text editor has follwoing issues:
 * lack of basic functionalities such as changing text color
 * many MT based solutions use the other OSS rich editors instead
 
+
+It should be replaced by either of TinyMCE or CKEditor.
+
+
 h1. Priority
 
 h2. P1 Must have
@@ -25,14 +29,14 @@ h2. P1 Must have
 ** Insert table
 ** "102667":https://movabletype.fogbugz.com/default.asp?102667 : Color picker for Rich Text Editor
 ** Insert heading elements (h1, h2, h3)
-** "100760:":https://movabletype.fogbugz.com/?100760 Enter inserts <br /> and <p> accordingly
+** "100760:":https://movabletype.fogbugz.com/?100760 Enter inserts &lt;br /&gt; and &lt;p&gt; accordingly
 ** "47519":http://movabletype.fogbugz.com/default.asp?47519 Copy and paste embed objects such as pasting YouTube video in the entry.
 
 
 * Assets
 ** Change image alignment, size, class after inserting it. ( relates to "100260":https://movabletype.fogbugz.com/?100260 )
 ** Image and any inserted URL should retain relative path (/assets/example.jpg) even after switching HTML editing mode ( relates to "100260":https://movabletype.fogbugz.com/default.asp?100260 )
-** 
+
 
 * Display Options
 ** "92825":http://movabletype.fogbugz.com/default.asp?92825 Reset 'Display Options' sort order to the default
@@ -89,12 +93,4 @@ h2. Not in 5.2
 
 * "107351":https://movabletype.fogbugz.com/default.asp?107351 Notify users when the other users are editing a same entry/page/template - FogBugz
 * "47379":http://movabletype.fogbugz.com/default.asp?47379 Enh/plugin idea: Fogbugz-like keyboard command generated text scraps
-
-
-
-
-
-
-
-
 
