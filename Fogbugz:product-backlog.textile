@@ -579,6 +579,8 @@ h3. Other
 
           
 h2. Template
+
+* "104245":http://movabletype.fogbugz.com/default.asp?104245 FR: Full Screen mode for the template editor
 * "105046":http://movabletype.fogbugz.com/default.asp?105046 Add View Template screen where users can view template but cannot edit template
 * "106420":http://movabletype.fogbugz.com/default.asp?106420 Easy way for custom # of page columns on some templates
 * "2988":http://movabletype.fogbugz.com/default.asp?2988 Ability to lock/reserve templates during editing
