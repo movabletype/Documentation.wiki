@@ -1,0 +1,94 @@
+
+
+h1. Overview
+
+Replace the existing Rich Text Editor to support latest browsers and to provide more features.
+
+h2. Problem Statement
+
+The current rich text editor has follwoing issues:
+
+* hard to update for the modern browsers such as Chrome, Safari, IE9
+* lack of basic functionalities such as changing text color
+* many MT based solutions use the other OSS rich editors instead
+
+h1. Priority
+
+h2. P1 Must have
+
+* Support current features
+** Increase/Decrese Text Size, Strong, Italic, Undrline, Strike
+** Insert Link, Email Link
+** Insert List ( ul, li ) with indent
+** Layout elements ( left, center, right, "53334":http://movabletype.fogbugz.com/default.asp?53334 justify )
+** Indent and blockquote
+
+* Text formatting
+** "102667":https://movabletype.fogbugz.com/default.asp?102667 : Color picker for Rich Text Editor - FogBugz
+** Insert heading elements (h1, h2, h3)
+
+* HTML editing
+** "47519":http://movabletype.fogbugz.com/default.asp?47519 Copy and paste embed objects such as pasting YouTube video in the entry.
+**
+
+
+* Display Options
+** "92825":http://movabletype.fogbugz.com/default.asp?92825 Reset 'Display Options' sort order to the default
+** "100719":http://movabletype.fogbugz.com/default.asp?100719 Body/Extended fields must also be hidable and reorder-able
+** "105749":http://movabletype.fogbugz.com/default.asp?105749 Blog admin can set and lock the  screen.
+
+
+* Plugin
+** "80716":http://movabletype.fogbugz.com/default.asp?80716 Make switching to third-party editor in compose more usable
+** "101121":http://movabletype.fogbugz.com/default.asp?101121 Refactor DefaultEntryPrefs for extensibility
+** "102237":http://movabletype.fogbugz.com/default.asp?102237 Add custom buttons in the Editor
+
+
+* "93444":http://movabletype.fogbugz.com/default.asp?93444 Replace WYMEditor editor plugin
+
+h2. P2 Important
+
+* "104066":http://movabletype.fogbugz.com/default.asp?104066 Switching between a simple textarea and Rich text editor
+* "80298":http://movabletype.fogbugz.com/default.asp?80298 Have textarea custom fields surface text formatting buttons
+* Full screen editing mode
+
+* Display Options
+** "92825":http://movabletype.fogbugz.com/default.asp?92825 Reset 'Display Options' sort order to the default
+** "100719":http://movabletype.fogbugz.com/default.asp?100719 Body/Extended fields must also be hidable and reorder-able
+** "101121":http://movabletype.fogbugz.com/default.asp?101121 Refactor DefaultEntryPrefs for extensibility
+** "105749":http://movabletype.fogbugz.com/default.asp?105749 Lock the order of fields on Edit Enrty/Page screen.
+
+* Usability
+** "102240":http://movabletype.fogbugz.com/default.asp?102240 Collapse list of Assets in the Editor
+** "104687":http://movabletype.fogbugz.com/default.asp?104687 Category selector usability improvement : wider area
+** "102238":http://movabletype.fogbugz.com/default.asp?102238 Saving a draft without reloading the pag
+** "107347":https://movabletype.fogbugz.com/default.asp?107347 Allow user to save a new entry as draft even if the required fields are not filled - FogBugz
+* "27834":http://movabletype.fogbugz.com/default.asp?27834 Next / Prev with the selected filter on edit entry screen
+
+
+h2. P3 Nice to have
+
+* Settings
+** "106090":http://movabletype.fogbugz.com/default.asp?106090 Disable text formatting options by the administrator
+** "79942":http://movabletype.fogbugz.com/default.asp?79942 Each user can choose a rich text editor he/she likes
+
+* "103010":http://movabletype.fogbugz.com/default.asp?103010 Word count for entry and extended entry fields
+* "104432":http://movabletype.fogbugz.com/default.asp?104432 remove_html filter chokes on MS Word 'creative' tagging
+* "80441":http://movabletype.fogbugz.com/default.asp?80441 Filtering of copy and paste from MS Word
+* "105143":http://movabletype.fogbugz.com/default.asp?105143 Want Batch Edit Entries feature even if you don't have 'Edit All Entries' permission
+* "55595":http://movabletype.fogbugz.com/default.asp?55595 hAtom microformat support to QuickPost
+
+
+h2. Not in 5.2
+
+* "107351":https://movabletype.fogbugz.com/default.asp?107351 Notify users when the other users are editing a same entry/page/template - FogBugz
+* "47379":http://movabletype.fogbugz.com/default.asp?47379 Enh/plugin idea: Fogbugz-like keyboard command generated text scraps
+
+
+
+
+
+
+
+
+
