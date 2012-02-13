@@ -128,15 +128,15 @@ For more information, refer to the following document:
 
 [[MOVABLETYPE.org : Events and Callbacks in Movable Type: Table of Contents|http://www.movabletype.org/documentation/developer/callbacks/]]
 
-h2. オブジェクトの保存、削除、編集
+h2. Object Save, edit and delete
 
-よく利用するフックポイントのうち、オブジェクトの保存、削除、編集について解説します。
+As these are the most frequently used callbacks, we describe them here in details
 
-h3. オブジェクトの保存前、保存後
+h3. Object: before saving, after saving
 
-オブジェクトをデータベースに保存する直前に配置されるフックポイントは、 @MT::App::CMS::cms_pre_save.(OBJECT_NAME)@ となります。
+A hook-point that is placed just before an object is saved, will be called @MT::App::CMS::cms_pre_save.(OBJECT_NAME)@
 
-オブジェクトをデータベースに保存した後に配置されるフックポイントは、 @MT::App::CMS::cms_post_save.(OBJECT_NAME)@ となります。
+A hook-point that is placed just after an object is saved to the database, will be called @MT::App::CMS::cms_post_save.(OBJECT_NAME)@
 
 <pre>
 sub callback_handler {
@@ -146,9 +146,9 @@ sub callback_handler {
 }
 </pre>
 
-引数は ($cb, $app, $obj, $org_obj) =&gt;（コールバック、アプリケーション情報、保存後オブジェクト、保存前オブジェクト）を取ります。
+The arguments are: ($cb, $app, $obj, $org_obj) =&gt; (Callback handler reference, application handle, the object after it was saved, the object before changes)
 
-h3. オブジェクトの削除
+h3. Object Delete
 
 オブジェクトの削除後に配置されるフックポイントは、 @MT::App::CMS::cms_post_delete.(OBJECT_NAME)@ となります。
 
