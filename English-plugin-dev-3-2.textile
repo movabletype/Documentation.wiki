@@ -45,11 +45,11 @@ callbacks:
 h2. Commentary
 
 * MT::App::CMS::cms_post_save.entry
-** 今回利用するフックポイント
-** ブログ記事（entry）の保存（save）後（post）=&gt; @cms_post_save.entry@
+** This is the hook for which we want this callback to be called
+** To be called after (post) a blog post (entry) is saved (save) =&gt; @cms_post_save.entry@
 * $MyPlugin09::MyPlugin09::Callbacks::post_save_entry
-** 今回利用するハンドラ関数
-** （$プラグイン名）::（Perlモジュール）::（ハンドラ関数）
+** The handler function to use
+** ($Plugin name) :: (Perl Module) :: (handler function)
 
 h2. Callbacks.pm
 
@@ -63,12 +63,9 @@ sub post_save_entry {
     my $id = $obj->id;
     my $title = $obj->title;
 
-    eval {
-        if (defined($org_obj->id)) {
-            doLog("edit entry title ($id): $title");
-        }
-    };
-    if ( $@ ) {
+    if (defined($org_obj->id)) {
+        doLog("edit entry title ($id): $title");
+    } else {
         doLog("save entry title ($id): $title");
     }
 }
@@ -88,20 +85,18 @@ sub doLog {
 1;
 </pre>
 
-h2. 解説
+h2. Commentery
 
-* sub post_save_entry {}
-** ($cb, $app, $obj, $org_obj) =&gt; （コールバック、アプリケーション情報、保存後オブジェクト、保存直前オブジェクト）
-** ブログ記事オブジェクトのidとタイトルを取得
-** 保存直前オブジェクトのidを確認（新規作成の場合、保存直前にはまだidが設定されていないため）
-*** idが設定されていた場合、"edit entry title (ブログ記事ID): ブログ記事タイトル"をdoLog関数経由でデバッグログを書き込み
-*** idが設定されていなかった場合エラーになる（新規作成時）ためevalで囲い、if($@)でエラーをキャッチ
-**** エラーをキャッチされた場合、"save entry title (ブログ記事ID): ブログ記事タイトル"をdoLog関数経由でデバッグログを書き込み
-* sub doLog {}
-** [[プラグインのデバッグ|Japanese-plugin-dev-2-4]] で紹介したデバッグログ出力関数
-*** MTのログにログレベル デバッグで情報を保存
-**** 新規作成の場合、"save entry title (1): 始めてのブログ記事"などと書き込み
-**** 既存の場合、"edit entry title (1): 始めてのブログ記事"などと書き込み
+* sub post_save_entry
+** ($cb, $app, $obj, $org_obj) =&gt; (Callback handler reference, application handle, the object after it was saved, the object before changes)
+** Gets the current title and id of the object
+** If id was set before the object was saved (meaning that it is an edit of an existing object)
+*** Print "edit entry title (entry id): entry title" to the log (using the doLog function)
+** If the id was not set (meaning that this is a new object)
+*** Print "save entry title (entry id): entry title" to the log (using the doLog function)
+* sub doLog
+** This logging function was discussed in the [[Plugin Debugging|English-plugin-dev-2-4]] chapter
+*** Saves the message in the MT log, using the 'debug' log level
 
 h2. 処理結果
 
