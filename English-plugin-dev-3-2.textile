@@ -106,25 +106,25 @@ h2. Trying it out
 
 You will probably see the plugin messages on the top of the log. If you happen to do it on a busy site, (playing with your production site again, are we?) you may need to filter the log to show only debug-level messages.
 
-h1. +フックポイント+
+h1. +Hook Point+
 
-前述したように、MTには多くのフックポイントが設定されており、config.yamlに設定をすることで機能拡張が可能になります。
+As seen above, MT have a lot of hook points that a plugin can connect to, and extend MT's behavior
 
-h2. 主なフックポイント
+h2. Main Hook points
 
-フックポイントは大別すると以下のものが存在します。
+Most of the important hook point are among the following categories:
 
-# オブジェクトの保存、削除、編集
+# Object: save, delete and edit
 # オブジェクトを参照、保存、削除できるかの権限チェック（フィルタ）
-# ページの構築後、ファイル保存後
+# After building a page, after saving a file
 # ブログ記事やウェブページ、アーカイブなどを出力するかどうかのチェック（フィルタ）
-# XML-RPC, Atom API 経由での保存、ファイルや画像のアップロード
-# アプリケーションの初期化時、起動開始前、起動終了後
-# バックアップ、リストア
-# コメント、トラックバック（フィルタ）
-# テンプレートセット修正
+# upload files and images using the XML-RPC / Atom API, 
+# Application initialization, before application start, after starting
+# Backup, restore
+# Comments, trackbacks (filter)
+# A template set was modified
 
-詳しくは以下のドキュメントをご参考下さい。（英語）
+For more information, refer to the following document:
 
 [[MOVABLETYPE.org : Events and Callbacks in Movable Type: Table of Contents|http://www.movabletype.org/documentation/developer/callbacks/]]
 
