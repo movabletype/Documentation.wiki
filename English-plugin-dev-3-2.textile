@@ -150,7 +150,7 @@ The arguments are: ($cb, $app, $obj, $org_obj) =&gt; (Callback handler reference
 
 h3. Object Delete
 
-オブジェクトの削除後に配置されるフックポイントは、 @MT::App::CMS::cms_post_delete.(OBJECT_NAME)@ となります。
+This hook point will be called immediately after deleting an object. @MT::App::CMS::cms_post_delete.(OBJECT_NAME)@
 
 <pre>
 sub callback_handler {
@@ -160,11 +160,11 @@ sub callback_handler {
 }
 </pre>
 
-引数は ($cb, $app, $obj) =&gt;（コールバック、アプリケーション情報、削除対象オブジェクト）を取ります。
+Parameters: ($cb, $app, $obj) =&gt; (callback handler, app handler, the deleted object)
 
-h3. オブジェクトの編集
+h3. Object Edit
 
-オブジェクトの編集前に配置されるフックポイントは、 @MT::App::CMS::cms_edit.(OBJECT_NAME)@ となります。
+This hook point will be called before displaying the edit screen to the user. It is given the object to be edited, and most of the template parameter. @MT::App::CMS::cms_edit.(OBJECT_NAME)@
 
 <pre>
 sub callback_handler {
@@ -174,9 +174,9 @@ sub callback_handler {
 }
 </pre>
 
-引数は ($cb, $app, $id, $obj, $param_ref) =&gt;（コールバック、アプリケーション情報、オブジェクトID、編集対象オブジェクト、編集画面に渡されるパラメータのリファレンス）を取ります。
+Parameters: ($cb, $app, $id, $obj, $param_ref) =&gt; (callback handler, app handler, object id, the object to be edited, template parameters)
 
-h3. 対象オブジェクトとOBJECT_NAME
+h3. Object and Object Name
 
 コールバックのOBJECT_NAMEに指定できる主なオブジェクトは以下になります。オブジェクトによってはフックポイントが設置されていない場合もあります。
 
