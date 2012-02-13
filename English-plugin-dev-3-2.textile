@@ -98,25 +98,13 @@ h2. Commentery
 ** This logging function was discussed in the [[Plugin Debugging|English-plugin-dev-2-4]] chapter
 *** Saves the message in the MT log, using the 'debug' log level
 
-h2. 処理結果
+h2. Trying it out
 
-以下の手順で処理結果を確認します。
+# Write a new blog post
+# Update the blog post that your have just wrote
+# Go to System view -> Tools -> Log
 
-# 新規にブログ記事を作成します。
-# 作成したブログ記事を編集し更新します。
-# システムメニューから [ツール] &gt; [ログ] を選択します。
-# ログの [絞り込み] をクリックし、[レベル] が [デバッグ] のログをフィルタします。
-
-[[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/03-02-01.png]]
-
-* 新規作成した際のログ
-** 「save entry title (16): 今日のスカイタワー西東京」
-*** 16はブログ記事のID
-*** 「今日のスカイタワー西東京」はブログ記事のタイトル
-* 修正した際のログ
-** 「edit entry title (16): 今日のスカイタワー西東京」
-*** 16はブログ記事のID
-*** 「今日のスカイタワー西東京」はブログ記事のタイトル
+You will probably see the plugin messages on the top of the log. If you happen to do it on a busy site, (playing with your production site again, are we?) you may need to filter the log to show only debug-level messages.
 
 h1. +フックポイント+
 
