@@ -1,0 +1,21 @@
+h1. save_config_filter コールバック
+
+プラグイン設定を保存する前に呼ばれるコールバックを追加しました。コールバック中で設定値の検証などを行うことが出来ます。コールバックがtrueを返すと、設定値は保存されます。falseを返すと設定値は保存されません。$app->errorに保存失敗の理由をセットします。
+    
+```perl
+sub save_config_filter($cb, $plugin, $data, $scope)
+{
+    if ($data->{combination} ne '777') {
+       $plugin->error(&quot;Sorry pal, wrong combination&quot;);
+       return 0;
+    }
+    return 1;
+}
+```
+
+    <ul>
+      <li><strong>$cb</strong><br />コールバックオブジェクト</li>
+      <li><strong>$plugin</strong> <br />プラグインオブジェクト(ID)</li>
+      <li><strong>$data</strong> <br />入力されたプラグイン設定値のハッシュ文字列。キー：設定値名 / 値：設定値。</li>
+      <li><strong>$scope</strong><br />プラグイン設定のスコープ。system またはblog。</li>
+    </ul>
