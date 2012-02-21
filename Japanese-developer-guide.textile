@@ -36,8 +36,8 @@ h2(#tutorial-plugin). プラグイン開発ガイド
 h2(#mt51). Movable Type 5.1x の新機能
 
 * [[リスティングフレームワーク|Ja-dev-listing-framework-overview]] (5.1)
-* [[ユーザー認証ロックアウト|Ja-dev-lockout]] (5.13)
-* [[save_config_filter コールバック|Ja-dev-callback-save_config]] (5.13)
+* [[ユーザー認証ロックアウト]] (5.13)
+* [[save_config_filter コールバック]] (5.13)
 
 h2(#framework). 開発者向けフレームワーク
 
