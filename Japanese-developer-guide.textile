@@ -33,10 +33,10 @@ h2(#tutorial-plugin). プラグイン開発ガイド
 
 自作プラグインが完成しましたら[[MTQのプラグイン・ディレクトリ|http://communities.movabletype.jp/plugins/]]に登録してみて下さい。
 
-h2(#mt51). Movable Type 5.1 の新機能
+h2(#mt51). Movable Type 5.1x の新機能
 
-# [[リスティングフレームワーク|Ja-dev-listing-framework-overview]]
-
+* [[リスティングフレームワーク|Ja-dev-listing-framework-overview]] (5.1)
+* [[ユーザー認証ロックアウト]] (5.13)
 
 h2(#framework). 開発者向けフレームワーク
 
