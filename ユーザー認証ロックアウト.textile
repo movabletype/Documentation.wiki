@@ -1,0 +1,35 @@
+ロックアウトが発生した場合、MTのシステムログに記録されます。また、不要になったロックアウトのデータは、ユーザーがログインに成功したとき、あるいはスケジュール処理(run-periodic-tasks)で自動的にデータベースから消去されます。スケジュール処理で消去するタイミングは環境変数 LockoutExpireFrequency で指定します。
+
+h2. Callback
+
+開発者向けに、以下のコールバックが追加されています。
+
+h3. PreLockout
+
+ユーザーあるいはIPアドレスによるロックアウト処理の <strong>前に実行</strong> するコールバックです。
+
+```perl
+sub pre_lockout.user {
+    my ($cb, $app, $login, $ip) = @_;
+    #do something
+}
+sub pre_lockout.ip {
+    my ($cb, $app, $login, $ip) = @_;
+    #do something
+}
+```
+
+h4. PostLockout
+        
+ユーザーあるいはIPアドレスによるロックアウト処理の <strong>後に実行</strong> するコールバックです。
+
+```perl
+sub post_lockout.user {
+    my ($cb, $app, $login, $ip) = @_;
+    #do something
+}
+sub post_lockout.ip {
+    my ($cb, $app, $login, $ip) = @_;
+    #do something
+}
+```
