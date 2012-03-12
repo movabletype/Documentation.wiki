@@ -1,10 +1,12 @@
 h1. Adding Scheduled Tasks
 
-h1. +はじめに+
+Inside the MT installation, there is "$MT_DIR/tools/run-periodic-tasks", that, well, run the periodic tasks. These do a lot of useful things, like delete old sessions.
 
-MTは、"$MT_DIR/tools/run-periodic-tasks"の利用などで、スケジュールタスクとして日時指定投稿や期限切れセッションの定期的な消去が行えます。
+But before we show how to add a periodic task to your plugin, we will start with warnings: 
+Do not make your plugin depend on the periodic tasks. A lot of sites does not run them at all. 
+If your plugin have to have these tasks running, please write in clearly in the documentation. (that nobody reads, btw)
 
-今回はこれらのスケジュールタスクにプラグインを用いてタスクの追加を行う方法を解説します。
+Now that we are clear on the subject, lets start.
 
 h1. +スケジュールタスクとは？+
 
