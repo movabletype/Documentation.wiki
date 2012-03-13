@@ -8,33 +8,28 @@ If your plugin have to have these tasks running, please write in clearly in the 
 
 Now that we are clear on the subject, lets start.
 
-h1. +スケジュールタスクとは？+
+h1. +What are periodic tasks?+
 
-スケジュールタスクとは文字通り予定されているタスクを定期的に実行するものです。
+The default periodic tasks are:
+* Publish scheduled entries in the designated time
+* Building templates that are marked "Publish by queue" in the background
+* Delete spam comments and trackbacks
+* Delete temporary files
+* Delete expired sessions
 
-初期状態では以下の動作が行われます。
+For all this to happen, you need to do any of the following:
 
-* 日時指定公開
-* 公開キュー経由によるバックグラウンドでのページ構築
-* スパム コメントおよびトラックバックの削除
-* 一時ファイルの削除
-* 有効期限切のセッション情報の削除
+* Run "$MT_DIR/tools/run-periodic-tasks" manually from the command line on regular basis
+* Set a cron (on Linux) or a task scheduler (on Windows) to run this on regular basis
+* Get the log feed on regular basis
+* Use the XML-RPC API to run them, using mt.runPeriodicTasks
 
-この動作をさせるには、以下の設定や実行を行う必要があります。詳細は割愛します。
+h1. +Example+
 
-* コマンドラインから直接"$MT_DIR/tools/run-periodic-tasks"を定期的に起動する
-* UNIX, Linuxの場合のcronで、Windowsの場合はタスク・スケジューラで"$MT_DIR/tools/run-periodic-tasks"を、定期的に自動起動するよう設定する
-* ログフィードを定期的に取得する
-* XML-RPCのAPI、mt.runPeriodicTasksを定期的に利用する
+h2. Specification
 
-h1. +単純なタスクの例+
-
-ここでは、単純なタスクの追加プラグインを作成し実際に起動させるところを解説します。
-
-h2. 仕様
-
-# 起動間隔は２分
-# 起動時にデバッグログとして"run scheduled tasks"と表示
+# Run every two minutes
+# The task will just add "run scheduled tasks" line to the log
 
 h2. config.yaml
 
@@ -56,19 +51,19 @@ tasks:
         code: $MyPlugin10::MyPlugin10::Tasks::do_task
 </pre>
 
-h3. 解説
+h3. Commentary
 
 * tasks
-** タスクを設定するレジストリのトップ
-* 例）MyCustomTask
-** 追加するタスク名
+** This is the registry top for tasks
+* MyCustomTask
+** The name of the task to add
 * label
-** タスクの説明文
+** Description of the task
 * frequency
-** タスクの起動間隔（秒）
+** Task starting interval (in seconds)
 * code
-** 今回利用するハンドラ関数
-** （$プラグイン名）::（Perlモジュール）::（ハンドラ関数）
+** The function to run, in the standard MT handler format
+** $Plugin-name :: Perl Module :: handler name
 
 h2. Tasks.pm
 
@@ -95,7 +90,7 @@ sub doLog {
 1;
 </pre>
 
-h3. 解説
+h3. Commentary
 
 * 起動すると @do_task@ 関数が呼ばれる
 * @do_task@ 関数の中の処理が行われる
