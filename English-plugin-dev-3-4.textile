@@ -112,24 +112,30 @@ For example, to load all the foo objects whose 'foo' column equal to 'bar', writ
 my @foo = MT->model('foo')->load({ foo => 'bar' });
 </pre>
 
+it is also possible to specify a list of values for a column, the object loaded will be the ones with either values. In the following example, all the objects with foo equal 'bar', and the status is either 1 or 2 will be loaded:
+
+<pre>
+my @foo = MT->model('foo')->load({ foo => 'bar', status => [ 1, 2 ] });
+</pre>
+
 h3. About $args
 
-@$args@ は出力条件を格納したハッシュへのリファレンスでなければなりません。このハッシュには、以下のパラメーターが指定可能です。
+The $args parameter is a hash-ref too, and can contain the following items:
 
 * sort =&gt; "column"
-** 見つかったオブジェクトを、"column"という名前のカラムの内容でソートします。"column"はインデックスつきのカラムでなければなりません。
+** Sorts the resulting objects by the column 'column'
 
 * direction =&gt; "ascend|descend"
-** ソート順の指定で、sortと組み合わせて使います。"ascend"（昇順）か"descend"（降順）のいずれかが指定できます。デフォルトは"ascend"です。
+** The sort mentioned previously can be either done ascending or descending
 
 * limit => "N"
-** limitの指定がない場合には、デフォルトで条件に合うオブジェクトをすべて読み込みますが、limitを指定すると、オブジェクトの個数の上限をN個にして読み込みます。
+** If no limit is specified, loads all the objects that answer the criteria. Limit cause it to load only the first N objects 
 
 * offset => "M"
-** limitと組み合わせて使い、最初のN個を返す（offsetの指定がない場合のデフォルト）かわりに、M番目からN個分のオブジェクトを返します。
+** To be used together with limit. instead of loading the first N, loads from object M to M+N-1
 
 * start_val => "value"
-** limitとsortの両パラメーターと組み合わせて使います。条件に合う最初のN個のオブジェクトを返す代わりに、"column"（ソート基準となるカラム）の値が"value"より大きい最初のN個分のオブジェクトを返します。
+** Used together with sort and possible limit. instead of loading the first N objects, skip all the objects whose the sorted column value is smaller the "value"
 
 * range
 ** 引数 @$terms@ の中で、あるカラム名に対する値として配列リファレンスを指定した場合に、これと組み合わせて使います。指定したカラムの値が、ある値に合致するオブジェクトを検索する代わりに、値が指定した範囲内にあるオブジェクトを返すように指示します。
