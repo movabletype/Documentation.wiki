@@ -61,17 +61,22 @@ Of course, if we don't need $class afterwards, we can shorten it a bit
 my $obj = MT->model($class_name)->new();
 </pre>
 
-h2. オブジェクトを一つ読み込む（id指定してのload）
+The new command creates an empty object in-memory. You can not give it parameters to fill it beforehand. It will not be saved to the DB unless you tell it to.
 
-取得したいと考えているオブジェクトのidを指定して、オブジェクトを取得します。ここで帰って来るのはオブジェクト @$obj@ になります。
+h2. Loading a specific object (loading by ID)
+
+The easiest and fastest way to load an object is by its ID. Assuming that you know the ID, of course.
+The function loads the object from the DB and returns it, or returns undef if not found
 
 <pre>
 my $obj = $class->load($id);
 </pre>
 
-h2. オブジェクトをすべて読み込む（$terms, $argsを指定してのload）
+h2. Searching by conditions (loading by terms & args)
 
-上記の @load($id)@ ではなく、 @load( $terms, $args )@ と記述する事で、一致条件 @$terms@ 、出力条件 @$arg@ に合った形でオブジェクトを取得できます。ここで帰って来るのはオブジェクトの配列 @@obj@ になります。
+Well, not always we know the ID of the object. Sometimes we want to load more then one object, using some search criteria. 
+This is the general form of object loading. Generally the terms are defining which objects we want to load, and the args do operations on them. (such as sorting, limiting and more)
+We will talk later about what can go into the terms and args.
 
 <pre>
 my $terms = { author_id => $author->id, blog_id => $blog->id };
@@ -82,13 +87,12 @@ for my $obj (@obj) {
 }
 </pre>
 
-h2. オブジェクトを一つずつ読み込む（load_iter）
+h2. Reading objects one-by-one (load_iter)
 
-前述の一致条件 @$terms@ と出力条件 @$args@ を用いて @load_iter( $terms, $args )@ を利用すると、イテレータ（データベースのポインタのようなもの）が取得できます。
+Similar to the terms & args load, @load_iter( $terms, $args )@ loads bunch of objects, but deliver them one-by-one.
+So instead of getting a large list of objects, you get an iterator and fetch one object every time.
 
-上述の @load()@ での全件取得では、取得した分のオブジェクトのメモリが必要となりますが、イテレータの場合はそういった余分なメモリを必要としません。
-
-順繰りにイテレータからオブジェクトを取得するには @$obj = $iter->()@ とします。
+To retrieve an object use @$obj = $iter->()@, which will return the next object or undef if no more objects exist
 
 <pre>
 my $iter = $class->load_iter( $terms, $args );
@@ -97,17 +101,18 @@ while (my $obj = $iter->()) {
 }
 </pre>
 
-h2. $termsと$argsとは？
+h2. Terms & args
 
-h3. $termsについて
+h3. About $terms
 
-カラム名をキーとし、そのカラムの内容を値とするハッシュへのリファレンスです。たとえば、fooというカラムの内容が"bar"と一致するようなMT::Fooオブジェクトを読み込むには、loadを次のように呼び出します。
+A hash-ref, of which the keys are the DB columns names and the keys are the desired value. 
+For example, to load all the foo objects whose 'foo' column equal to 'bar', write:
 
 <pre>
-my @foo = MT::Foo->load({ foo => 'bar' });
+my @foo = MT->model('foo')->load({ foo => 'bar' });
 </pre>
 
-h3. $argsについて
+h3. About $args
 
 @$args@ は出力条件を格納したハッシュへのリファレンスでなければなりません。このハッシュには、以下のパラメーターが指定可能です。
 
