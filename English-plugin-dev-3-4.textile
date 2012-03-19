@@ -138,8 +138,8 @@ The $args parameter is a hash-ref too, and can contain the following items:
 ** Used together with sort and possible limit. instead of loading the first N objects, skip all the objects whose the sorted column value is smaller the "value"
 
 * range
-** 引数 @$terms@ の中で、あるカラム名に対する値として配列リファレンスを指定した場合に、これと組み合わせて使います。指定したカラムの値が、ある値に合致するオブジェクトを検索する代わりに、値が指定した範囲内にあるオブジェクトを返すように指示します。
-** rangeの値には、ハッシュ・リファレンスを指定します。このハッシュのキーは、範囲として解釈すべきカラムのカラム名で、値はすべて1です。
+** In the terms explanation we showed that you can supply an array, and any value in it will be searched. specifying range in the args will turn this array from a list of values to a range
+** the range parameter is a hash-ref, with the keys are the columns to be turned to range, and the values are all ones
 
 <pre>
 my $class = MT->model('entry');
