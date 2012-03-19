@@ -1,59 +1,61 @@
 h1. MT Objects and Database
 
-h1. +はじめに+
+Developing an MT plugin, sooner or later you will have to manipulate MT objects.
 
-MTのプラグインを開発するには、MTオブジェクトの利用が必須です。
+So lets learn about MT's object system and ORM
 
-ここではMTオブジェクトの利用方法を解説します。
+h1. +MT Object System+
 
-h1. +MTオブジェクトとは？+
+The MT object system was build around the Data::Object::Driver module, (or more correctly, DOD was written for MT) and the base type of any object that MT uses is MT::Object.
 
-MTオブジェクトとはMT::Objectクラスと、それから派生されたMT::BlogやMT::Entryといったクラスの事を指します。派生されたクラスはMT::Objectクラスに独自の実装を加え、それぞれオブジェクト指向のクラスとして動作します。
+Well, any Database-saved object that is. i.e. MT::Blog and MT::Entry. 
 
-MTを拡張するには、このMTオブジェクトを操作し各クラスのインスタンスの新規作成や保存、修正、削除などを行います。MTオブジェクトの変更はデータベースと直結しており、SQL文を書く事無くこれらの操作が行えます。具体的にはData Object Driverがオブジェクトの操作とデータベースの操作の中継を行っています。
+Don't worry, we won't make you write SQL statements for loading, saving or updating objects. The ORM (which is the layer that hides the fact that we are dealing with a DB, and in our case it is the DOD) handles it. (actually, it is not easy to write and execute raw SQL in MT)
 
-h1. +MTオブジェクトの利用方法(perl)+
+h1. +How to use MT's Objects (perl)+
 
-h2. 従来の記述法とこれからの記述法
+h2. Notation - old and current
 
-従来の記述法はMTのクラス名を直接記載する物（ @MT::Foo@ ）でしたが、新しい記述方法（ @MT->model($class_name)@ ）を使う場面が増えていますので、ここでまとめます。また、今後の解説は新しい記述方法を使います。
+Some time ago MT changed how the object classes were loaded. Both ways exist in the system, so we will show them both.
 
-h3. 従来の記述法
+h3. Old notation
 
-MTクラス名を直に記述し、それに対して操作を行います。
+In a classic Perl notation, simply write the Perl class directly
 
 <pre>
 my $obj = MT::Foo->new();
 </pre>
 
-h3. 新しい記述法
+Of course, it is quite possible that the MT::Foo module was not loaded, and the code will fail.
+So you need to add "require MT::Foo" before it. 
 
-クラス名を指定して @MT->model($class_name)@ でクラス @$class@ を取得し、それに対して操作を行います。
+Also, this code is quite rigid. the "require" command does not plays well with dynamic package names, which will create problems if you want to reuse code between, say, entries and comments.
 
-このようにする事で、例えばコメントクラスとトラックバッククラスに同様の処理を行う際 @$class_name@ の変更だけで、１コードで処理できる場合があり、コードのメンテナンスが容易になります。
+h3. Current Notation
+
+Obtain the Perl package name using @$class = MT->model($model_name)@
 
 <pre>
-my $class_name = 'foo';
-my $class = MT->model($class_name);
+my $class = MT->model('foo');
 my $obj = $class->new();
 </pre>
 
-サブタイプを持ったMT::Assetのようなクラスの場合、 @MT->models('asset')@ とすることで、どのようなサブタイプが含まれるかがわかります。（'asset', 'asset.image', 'asset.video', etc.）
+If a type has sub-types, (i.e. 'asset' have 'asset.image', 'asset.video', etc.）we can load a list of all the sub-types using the @models@ command:
 
 <pre>
 my @types = MT->models('asset');
 </pre>
 
-h2. オブジェクトの新規作成
+h2. Creating a new Object
 
-オブジェクトの新規作成は以下のようにクラスに対して @new()@ を呼ぶ事で実行できます。
+All hail the @new@ command! 
 
 <pre>
 my $class = MT->model($class_name);
 my $obj = $class->new();
 </pre>
 
-また、 @$class@ を明示的に取得せず、１ラインで以下のように記述することもできます。
+Of course, if we don't need $class afterwards, we can shorten it a bit
 
 <pre>
 my $obj = MT->model($class_name)->new();
