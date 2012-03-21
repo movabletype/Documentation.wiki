@@ -150,45 +150,45 @@ my @entries = $class->load(
 </pre>
 
 * join
-** 別のオブジェクトの集合を検索基準あるいはソート基準として、オブジェクトの集合を選択するのに使います。たとえば、最近コメントのついたN個のエントリーを選択する場合などです。この場合、検索基準はMT::Commentオブジェクトですが、返されるオブジェクトはMT::Entryオブジェクトです。このような場合にjoinを使うと、最近のMT::Commentオブジェクトを読み込んでから、それぞれのコメント先であるMT::Entryオブジェクトを個別に読み込むより、処理速度が高速になります。
-** このjoinは、SQL文のJOIN演算子とは異なり、返されるオブジェクトが常に1つの型のオブジェクトだけであることに注意してください。上の例では、返されるオブジェクトはMT::Entryオブジェクトだけです。MT::Commentオブジェクトのカラムを含めることはできません。
-** joinの一般的な指定方法は以下のとおりです。
-<pre>join => [ CLASS, JOIN_COLUMN, $terms, $args ]</pre>
-** @CLASS@ は結合に使うクラスです。 @JOIN_COLUMN@ は2つのオブジェクトのテーブルを結合するカラム名です。 @$terms@ と @$args@ の指定方法は、外側の @load@ または @load_iter@ メソッドの引数と同様で、結合に利用するオブジェクトの選択方法を指定します。
-** たとえば、次のようにloadメソッドを使うと、最近コメントがついた10件のエントリーを選択することができます。このコードでは、 unique を指定することにより、返されるMT::Entryオブジェクトに重複がないことが保証されています。このフラグの指定をしない場合、同一のエントリーに2つのコメントがついていると、同じMT::Entryが2つ返されることになります。
+** Select objects based on other object types. For example, if you want to select the latest N entries that were commented upon, you can join the comment table as a search criteria for fetching the entries. It is much faster then reading the comments table, checking which entries the last comments are on, and then load the entries
+** Note that this join is not equal to SQL's join. The result here will be entries, and you can not select columns from the comments table, even if it was used in the query
+** The syntax of the join is:
+<pre>join => CLASS->join_on( JOIN_COLUMN, $terms, $args )</pre>
+** @CLASS@ is the class for the other object type, and @JOIN_COLUMN@ is the name of the column that should be equal between the tables. After that we have @$terms@ and @$args@, filtering that table.
+** For example, we fetch the ten entries with the latest comments. Note the unique flag, otherwise we may get the same entry twice
 
-<pre>my $class = MT->model('entry');
-my @entries = $class->load(undef, {
-    'join' => [ 'MT::Comment', 'entry_id',
+<pre>
+my @entries = MT->model('entry')->load(undef, {
+    'join' => MT->model('comment')->join_on('entry_id',
         { blog_id => $blog_id },
         { 'sort' => 'created_on',
         direction => 'descend',
         unique => 1,
-        limit => 10 } ]
-});</pre>
+        limit => 10 } )
+});
+</pre>
 
 * unique
-** 返されるオブジェクトが一意であることを保証します。
-** この指定が意味を持つのは、joinを使うときだけです。というのは、単一のオブジェクトのデータベースからデータを読み込む場合には、返されるオブジェクトは常に一意だからです。
+** Ensures that the objects return are unique
+** This is only useful for joins, as in simple loads the object loaded are always unique
 
+h2. Setting object values
 
-h2. 値の設定
-
-オブジェクトの値を設定するのは簡単です。オブジェクトの @bar@ 要素に文字列 @foobar@ を設定する場合、以下の様に記述します。
+We said that you can't set initial values in the new command. so this is how you set the value @foobar@ to property @bar@:
 
 <pre>
 $obj->bar('foobar');
 </pre>
 
-h2. 値の取得
+h2. Getting object values
 
-値の取得も設定と同じく簡単です。オブジェクトの @bar@ 要素を以下の様に取得します。上記のように文字列を設定していた場合、 @$value@ には @foobar@ が設定されます。
+Similarly, to get a property value just call the same function, without parameters. the code below will return @foobar@, if the code above was run first
 
 <pre>
 my $value = $obj->bar();
 </pre>
 
-h2. 保存
+h2. Save
 
 オブジェクトを新規作成したり、値を設定した後、保存をしないと結果がデータベースに格納されません。以下の様に保存 @save()@ します。
 
