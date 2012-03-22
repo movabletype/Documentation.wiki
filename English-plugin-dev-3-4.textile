@@ -254,9 +254,9 @@ if ($foo->exists()) {
 }
 </pre>
 
-h2. オブジェクトの確認方法
+h2. Checking the type of an object
 
-あるオブジェクト @$obj@ が @MT::Foo@ のインスタンスかどうかを確認するには @isa()@ を利用します。
+First of all, we can ask the Perl way, is this object is of type:
 
 <pre>
 if ( $obj->isa('MT::Foo') ) {
@@ -264,22 +264,24 @@ if ( $obj->isa('MT::Foo') ) {
 }
 </pre>
 
-h2. その他のMTオブジェクトの操作方法
+alternatively, we can ask @$obj->datasource eq 'entry'@, to check the base object class of this object. If you want to check for subclasses, use @$obj->class@
 
-各クラスの具体的な操作方法は、以下のドキュメントを参考にしてください。
+h2. Specific object methods
 
-[[Movable Type オブジェクト・リファレンス（日本語）|http://www.sixapart.jp/movabletype/manual/object_reference/]]
-[[Movable Type Perl Documentation（英語）|http://www.movabletype.org/documentation/man/]]
+Of course, each object type has a bunch of other methods that are useful only for them. see the documentation for details
 
-h1. +MTオブジェクトの利用方法(PHP)+
+[[Movable Type Perl Documentation（English）|http://www.movabletype.org/documentation/man/]]
+[[Movable Type オブジェクト・リファレンス（Japanese）|http://www.sixapart.jp/movabletype/manual/object_reference/]]
 
-PHPでMTオブジェクトを利用するのはダイナミックパブリッシングの際のWebページの作成になりますので、MTオブジェクトの利用は読み込みがメインとなります。
+h1. +Using MT's Objects (PHP)+
 
-h2. オブジェクトを読み込む
+We talked a lot about Perl's object system, loading, deleting and manipulating. Now we can use this footnote to explain about PHP's object system.
 
-MT::Fooオブジェクトを読み込むには以下のように記述します。このようにPHP版のオブジェクト読み込みには専用の関数が用意されており、その関数を利用してオブジェクトを読み込むようになっています。
+Well, it is a lot simpler then the Perl one. As the PHP is used mainly for viewing the pages and not manipulating it, that is the focus of our data access functions
 
-また、Perl版では公開しているかステータスを明示する必要がありましたが、PHP版では公開しているオブジェクトしか取得できません。
+h2. Object loading
+
+Note that while in the Perl side, you needed to specify if you wanted only the published / public objects, in the PHP version only the public objects are loaded, always
 
 <pre>
 $mt = $ctx->mt;
@@ -295,54 +297,27 @@ $mt = $ctx->mt;
 $obj = $mt->db()->fetch_foos($args);
 </pre>
 
-以下、主な関数です。
+Below are the main functions listed by the object that they load:
 
-|クラス|関数|
+|Class|Function|
 |MT::Website|fetch_website( $website_id )|
-|MT::Website（複数）|fetch_websites( $args )|
+|MT::Website (multiple)|fetch_websites( $args )|
 |MT::Blog|fetch_blog( $blog_id )|
-|MT::Blog（複数）|fetch_blogs( $args )|
-|MT::Template（複数）|fetch_templates( $args )|
+|MT::Blog (multiple)|fetch_blogs( $args )|
+|MT::Template (multiple)|fetch_templates( $args )|
 |MT::Page|fetch_page( $page_id )|
-|MT::Page（複数）|fetch_pages( $args )|
+|MT::Page (multiple)|fetch_pages( $args )|
 |MT::Entry|fetch_entry( $entry_id )|
-|MT::Entry（複数）|fetch_entries( $args, &$total_count )|
+|MT::Entry (multiple)|fetch_entries( $args, &$total_count )|
 |MT::Category|fetch_category( $cat_id )|
-|MT::Category（複数）|fetch_categories( $args )|
+|MT::Category (multiple)|fetch_categories( $args )|
 |MT::Folder|fetch_folder( $folder_id )|
-|MT::Folder（複数）|fetch_folders( $args )|
+|MT::Folder (multiple)|fetch_folders( $args )|
 |MT::Author|fetch_author( $author_id )|
-|MT::Author（複数）|fetch_authors( $args )|
+|MT::Author (multiple)|fetch_authors( $args )|
 |MT::Comment|fetch_comment( $comment_id )|
-|MT::Comment（複数）|fetch_comments( $args )|
+|MT::Comment (multiple)|fetch_comments( $args )|
 
-h1. +まとめ+
+h1. +Navigation+
 
-今回の解説で、MTのプログラミングではSQL文を書かずにオブジェクトがデータベースに出し入れされる事と、オブジェクトの利用が平易である事がわかっていただけたと思います。
-
-この解説や [[Movable Type オブジェクト・リファレンス（日本語）|http://www.sixapart.jp/movabletype/manual/object_reference/]] 、 [[Movable Type Perl Documentation（英語）|http://www.movabletype.org/documentation/man/]] を参考にプラグイン開発を楽しんで下さい。
-
-h1. +プラグイン開発ガイド インデックス+
-
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# MTオブジェクトの利用方法
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Adding Scheduled Tasks|English-plugin-dev-3-3]] << [[Index|English-developer-guide]] >> [[Next:Creating Your Own Objects|English-plugin-dev-4-1]]
