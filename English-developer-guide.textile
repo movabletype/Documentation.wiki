@@ -16,6 +16,7 @@ Plug-ins are small pieces of code that adds functionality to your own Movable Ty
 # [[Callbacks and Hooks|English-plugin-dev-3-2]]
 # [[Adding Scheduled Tasks|English-plugin-dev-3-3]]
 # [[MT Objects and Database|English-plugin-dev-3-4]]
+# [[Creating Your Own Objects|English-plugin-dev-4-1]]
 
 h2. Movable Type 5.1
 
