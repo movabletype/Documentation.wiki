@@ -190,42 +190,39 @@ my $value = $obj->bar();
 
 h2. Save
 
-オブジェクトを新規作成したり、値を設定した後、保存をしないと結果がデータベースに格納されません。以下の様に保存 @save()@ します。
+When you create an object using new or set a property for an existing object, the changes are not saved to the database. Calling @$obj->save()@ will do it.
 
-保存出来なかった場合（ @$obj->save()@ が失敗した場合）は異常系のエラーなので、エラーメッセージを出して @die@ します。
+The save operation return true on success or false on error
 
 <pre>
 $obj->save()
     or die $obj->errstr;
 </pre>
 
-h2. 削除
+h2. Delete
 
-オブジェクトをデータベースから削除するには以下の様に @remove()@ を呼びます。
-
-削除出来なかった場合（ @$obj->remove()@ が失敗した場合）は異常系のエラーなので、エラーメッセージを出して @die@ します。
+For removing a loaded object from the database. The object is left in the memory until you get rid of it
 
 <pre>
 $obj->remove()
     or die $obj->errstr;
 </pre>
 
-h2. 一括削除
+h2. Bulk remove
 
-オブジェクトをデータベースから一括削除するには以下の様に @remove_all()@ を呼びます。
-
-削除出来なかった場合（ @$obj->remove_all()@ が失敗した場合）は異常系のエラーなので、エラーメッセージを出して @die@ します。
+removes all the objects from the table, without loading them
 
 <pre>
 $class->remove_all()
     or die $class->errstr;
 </pre>
 
-h2. 子オブジェクトの削除
+h2. Remove child objects
 
-オブジェクトをデータベースから子オブジェクトと一緒に削除するには @remove@ を上書きをし、以下の様に @remove_children()@ を呼びます。
+Some classes have registered children-classes. For example, the entry class have comments as children.
+This command removes the children of the current object from the DB. 
 
-その上で @SUPER::remove@ を呼ぶ事で親オブジェクトが削除されます。
+Usually it is done but the parent class automatically, overriding the remove function, and you don't need to care about it. 
 
 <pre>
 sub remove {
@@ -235,17 +232,21 @@ sub remove {
 }
 </pre>
 
-h2. オブジェクトのカウント
+h2. Counting Objects
 
-データベース内にいくつのデータが保存されているかを確認します。 @$count@ にはデータ数が返ります。
+Sometimes we don't want to load the objects themselves, but just to know how many there are.
+
+The syntax is similar to the load command, just that it does not loads anything, but return the number
 
 <pre>
 $count = $class->count( $terms, $args );
 </pre>
 
-h2. オブジェクトが存在するかの確認
+h2. Checking for DB existence
 
-データベース内にデータが保存されているかを確認します。存在する場合は1を、存在しない場合は0を返します。
+Does this object already exists on the DB?
+
+Of course, if a table does not have a primary key, the answer is always no. 
 
 <pre>
 if ($foo->exists()) {
