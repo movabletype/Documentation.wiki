@@ -1,42 +1,38 @@
 h1. Creating Your Own Objects
 
-h1. +はじめに+
+h1. +Introduction+
 
-前章でMTオブジェクトの利用方法について解説しましたが、既存の物だけではなく自分でもMTオブジェクトを作成する事ができます。
+In the previous chapter we saw how to play with existing MT objects. But sometimes you need your own object type, to save plugin-related data. 
 
-今回は、こういった独自オブジェクトの作成について解説します。
+h1. +My very own objects?+
 
-h1. +独自オブジェクトとは？+
+So here are the rules: the object need to subclass MT::Object, or an existing MT object. (i.e. MT::Entry)
 
-MT::Objectから派生させた、独自のMTオブジェクトの事をさします。MT::Entryなどの派生オブジェクトを作成し拡張する事も可能です。
+And you need to register it in the plugin config.yaml
 
-プラグインでMTオブジェクトを追加する場合は、config.yamlでのオブジェクト情報の記載と、MTオブジェクトのPerlモジュールが必要となります。
+h1. +So... how do I do that?+
 
-h1. +独自オブジェクトの作成+
+Lets say that you want to create MT::Foo
 
-独自オブジェクト（MT::Foo）を例として作成法を解説します。
+h2. MT::Foo Specification
 
-h2. MT::Fooの仕様
-
-* MT::Objectを継承したクラス
-* モジュール名はMT::Foo
-* タイプ名はfoo
-* 指定カラム
-** id : オブジェクトID
-** blog_id : ブログID
-** title : タイトル（最大２５５文字）
-** bar : テキスト情報
-* インデックス
+* Inherit from MT::Object
+* Perl Class MT::Foo
+* Type name foo
+* Columns
+** id : Object ID
+** blog_id : Blog ID (the blog that this object is belong to)
+** title : title, up to 255 characters
+** bar : Text information
+* Indexes on:
 ** blog_id
 ** created_on
 ** modified_on
-* データソース : mt_foo
-* プライマリキー : id
-* 作成日時、修正日時を自動記録
+* Data source : mt_foo (the table name in the DB)
+* Primary key : id
+* Audit data: automatically add creating and modification timestamp
 
 h2. config.yaml
-
-config.yamlに記載する情報は少ないです。
 
 <pre>
 id: MyPlugin11
@@ -54,16 +50,16 @@ object_types:
     foo: MT::Foo
 </pre>
 
-h3. 解説
+h3. Commentary
 
 * schema_version: 0.01
-** プラグインのスキーマのバージョンを記載します。
-** プラグインのインストール時と、スキーマバージョンのアップデート時にスキーマのアップデートが行われます。
+** The version of the database schema
+** Increasing this number will cause MT to re-install the plugin
 * object_types
-** オブジェクトのタイプとクラス名を指定します。
+** Declaring new object types in the system
 * foo: MT::Foo
-** タイプ名 : foo
-** クラス名 : MT::Foo
+** Type name : foo
+** Perl Class : MT::Foo
 
 h2. MT/Foo.pm
 
