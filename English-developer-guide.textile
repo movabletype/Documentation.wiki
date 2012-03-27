@@ -17,6 +17,13 @@ Plug-ins are small pieces of code that adds functionality to your own Movable Ty
 # [[Adding Scheduled Tasks|English-plugin-dev-3-3]]
 # [[MT Objects and Database|English-plugin-dev-3-4]]
 # [[Creating Your Own Objects|English-plugin-dev-4-1]]
+# [[Creating a new application|English-plugin-dev-4-2]]
+# [[Developing a transformer plug-in|English-plugin-dev-4-3]]
+# [[Modifying the management screen menu|English-plugin-dev-4-4]]
+# [[Add an action list|English-plugin-dev-5-1]]
+# [[Add and display a modal window|English-plugin-dev-5-2]]
+# [[Cooperation with external Web API|English-plugin-dev-5-3]]
+# [[Permissions and Roles|English-plugin-dev-5-4]]
 
 h2. Movable Type 5.1
 
