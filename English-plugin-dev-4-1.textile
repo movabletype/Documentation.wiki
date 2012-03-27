@@ -63,8 +63,6 @@ h3. Commentary
 
 h2. MT/Foo.pm
 
-簡単な例としてMT::Fooを作成します。ここにデータベーステーブルの情報や組み込み関数などを記載します。
-
 <pre>
 package MT::Foo;
 use strict;
@@ -93,57 +91,57 @@ __PACKAGE__->install_properties ({
 1;
 </pre>
 
-h3. 解説
+h3. Commentary
 
 * @package MT::Foo;@
-** パッケージ名をMT::Fooに指定しています。
+** Perl package name: MT::Foo
 * @use base qw( MT::Object );@
-** MT::Objectクラスを継承している事を明記します。
+** Inheriting from MT::Object
 * @__PACKAGE__->install_properties ({});@
-** オブジェクトの色々な情報を指定し、MTアプリケーションに設定を知らせます。
+** This is where the object information goes
 * @column_defs => {},@
-** 以下の４つのカラムを指定します。
+** Specify each column
 *** 'id' => 'integer not null auto_increment',
 *** 'blog_id' => 'integer not null',
 *** 'title' => 'string(255) not null',
 *** 'bar' => 'text',
 * @indexes => {},@
-** 以下の３つのカラムをデータベーステーブルのインデックスとして指定します。
+** Three indexes are defined for the database table
 *** blog_id => 1,
 *** created_on => 1,
 *** modified_on => 1,
 * @audit => 1,@
-** オブジェクトの作成日時と変更日時を自動的に登録するようにします。
-** created_on, created_by, modified_on, modified_byの４つのカラムが自動的に追加されます。
+** Automatically add creation and modification timestamps
+** created_on, created_by, modified_on, modified_by columns。
 * @datasource  => 'foo',@
-** データベーステーブル名をmt_fooにします。
+** The name of the database table will be mt_foo
 * @primary_key => 'id',@
-** データベーステーブルのプライマリーキーをidにします。
+** The primary key will be 'id'
 * @class_type  => 'foo',@
-** MT::Fooクラスのタイプ名をfooにします。
+** And the type-name (as in MT->model('xxx')) of this object will be foo
 
-h2. カラムの型とオプション
+h2. Column types and options
 
-h3. カラムの型
+h3. Column types
 
-|string|文字列。サイズを指定します（例：string(255)）|
-|text|テキスト|
-|boolean|真偽値|
-|smallint|16bitの整数|
-|integer|32bitの整数|
-|float|浮動小数点|
-|blob|バイナリデータ|
-|datetime|日時|
-|timestamp|日時。保存時に自動的にアップデートされます。|
+|string|String. please specify the string size, i.e. string(255)|
+|text||
+|boolean||
+|smallint|16bit integer|
+|integer|32bit integer|
+|float||
+|blob|Binary data|
+|datetime||
+|timestamp|Same as datetime, but will update automatically when you save the object|
 
-h3. カラムのオプション
+h3. Column options
 
-|not null|必須項目です。空は許されません。|
-|auto_increment|新規オブジェクト作成時に自動的に整数値がカウントアップされます。|
+|not null|Do no allow NULL values. (recommanded)|
+|auto_increment|Integer that is assigned automatically to new objects|
 
-h2. 作成されたテーブル
+h2. The resulted table
 
-プラグインのインストール時に作成されたテーブルを確認してみます。
+Lets check that the table was created as expected
 
 <pre>
 mysql> show create table mt_foo \G
@@ -168,7 +166,7 @@ Create Table: CREATE TABLE `mt_foo` (
 1 row in set (0.00 sec)
 </pre>
 
-h2. ファイルの配置
+h2. Directory Structure
 
 <pre>
 $MT_DIR/
@@ -185,9 +183,9 @@ $MT_DIR/
             |__ Foo.pm
 </pre>
 
-h1. +MT::Fooの利用方法+
+h1. +How to use MT::Foo+
 
-作成されたMT::Fooクラスは前章で上げた利用方法と同じです。ここでは復習として簡単にMT::Fooの利用方法を解説します。
+OK, we defined and coded this object type. Using it is identical to MT's integral objects
 
 <pre>
 my $class_name = 'foo';
@@ -202,11 +200,11 @@ $foo->save()
 my $title = $foo->title();
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin11.zip(2.38KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin11.zip]]
 
-h1. +まとめ+
+h1. +Summery+
 
 今回は最低限の実装しかしていませんが、ここから多くの機能を搭載したクラスを作成することが可能です。
 
