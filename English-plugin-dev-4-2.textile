@@ -1,22 +1,17 @@
 h1. Creating a new application
 
-h1. +はじめに+
+Application, in MT, is a xxxx.cgi file, that the web server execute independantly. MT uses different application for different purposes.
 
-今まで１５回に渡ってMTのプラグインの解説をしてきましたが、今回は必ずしもプラグインにする必要はありません。後々の事を考えプラグインとしてパッケージングします。
+For example, mt.cgi is the main CMS application. mt-comments.cgi is the application handling comments and commenters. 
+The rule-of-thumb is the if there is a need of a different authentication schema, use a different application. Otherwise, you can just add methods to an existing application, as we seen in previous chapters.
 
-管理画面の機能を増やす方法はいくつかありますが、そのうちの１つ（新規アプリケーションの作成）を見ていきます。
+For this chapter, we will create an application for viewing / editing MT::Foo objects that we introduced later chapter.
 
-h1. +アプリケーションとは？+
+h1. +Creating a new Application+
 
-MTで言う所のアプリケーションとは、mt.cgiやmt-comments.cgiに代表されるようなWebブラウザからアクセスされる機能の事を指します。（○○.cgi）
+We will use MyPlugin11 (where we added MT::Foo) as the basis of this chapter
 
-今回は前章で作成したMT::Fooオブジェクトのリスト表示、新規作成、修正ができるようなアプリケーション作成を解説します。
-
-h1. +新規アプリケーションの作成+
-
-MyPlugin11（MT::Fooクラスを追加）が既にインストール済みとして話を進めます。
-
-h2. 仕様
+h2. Specification
 
 * view画面、edit画面、new画面の３つを持ち、それぞれでMT::Fooの一覧表示、編集画面、新規作成画面とする。
 * 編集、新規作成されたものはsaveされデータベースに保存される。
