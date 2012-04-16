@@ -14,8 +14,8 @@ We will use MyPlugin11 (where we added MT::Foo) as the basis of this chapter
 h2. Specification
 
 * Should have three screens: view, edit and new, for creating, editing and listing MT::Foo objects
-* 編集、新規作成されたものはsaveされデータベースに保存される。
-* 画面出力される値のうち、HTMLが混入しているものはグローバルモディファイア @encode_html=1@ をつけスクリプト等の混入を伏せぐ。
+* Able to create and save new objects, as well as edit existing ones
+* Encodes correctly while displaying the text parts of the MT::Foo objects, using @encode_html=1@ (we don't want XSS attacks...)
 * For accessing the plugin we will use the URL @http://www.example.com/cgi-bin/mt504/plugins/MyPlugin12/newapp.cgi?blog_id=2@ (blog_id is required)
 
 h2. config.yaml
@@ -431,31 +431,10 @@ h1. +Plugin Download+
 
 h1. +Summary+
 
-今回あつかった管理アプリケーションは極々簡単な物です。本来は入力されたデータの空白チェックであるとか、エラーのハンドリングなど必要ですが最小限の物しか使っていません。また、編集対象のクラスをMT::Fooとしましたが別のプラグインに分けずに一つにすることもできますし、対象となるクラスを既存の物にする事も可能です。
+The independent application option gives us a very interesting ability to work outside of the regular MT framework, and you get to decide how far from the regular you want to be, by overriding selected functions of the MT::App class.
 
-日頃「こんな機能があればいいのに」と思っている方は、アプリケーションを自作してMTを拡張してみてはいかがでしょうか？
+Of course, there are very few cases that I saw where it was used, and of them it was unnecessary in some, but still, better to have it in our toolbox... 
 
-h1. +プラグイン開発ガイド インデックス+
+h1. +Navigation+
 
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-3-4]]
-# 新規アプリケーションの作成
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Creating Your Own Objects|English-plugin-dev-4-1]] << [[Index|English-developer-guide]] >> [[Next:Developing a transformer plug-in|English-plugin-dev-4-3]]
