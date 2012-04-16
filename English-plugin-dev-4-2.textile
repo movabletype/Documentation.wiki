@@ -190,7 +190,7 @@ sub init_request {
 * Call parent class's @init_request()@ for application-independent initializing
 * @$app->add_methods()@ is used to tell MT which modes this application supports, and which function to call for each mode
 ** Ties main and view to the view function (@\&view@)
-** Ties new to @\&new@, edit to @\&edit@ and save to @\&save@
+** Ties new to @\&foo_new@, edit to @\&edit@ and save to @\&save@
 * @$app->{ default_mode }   = 'main';@ if mode is not specified, use main
 * @$app->{ requires_login } = 1;@ Specify if a user need to be logged in to use this application
 ** @1@ : Log-in is required. If the user is not logged in, he will be redirected to the login screen
@@ -249,15 +249,15 @@ sub edit {
 }
 </pre>
 
-* この関数はMT::Fooを編集する関数です。
-* @$app@ を取得します。
-* @$q@ にパラメータを取得します。
-* パラメータから @$blog_id@ を取得します。
-* @$blog_id@ から、 @blog@ オブジェクトを取得します。
-* @$id@ に @MT::Foo@ のIDを取得します。
-* @foo@ クラスを準備します。
-* @$id@ を使って、 @$foo@ を取得します。
-* @$param@ にパラメータをセットし、 @$app->build_page( 'edit_foo.tmpl', $param );@ でページを出力します。テンプレートは @edit_foo.tmpl@ を利用します。
+* This function will output the edit screen for a MT::Foo object
+* Gets @$app@ - the application handle
+* @$q@ will hold the collection of the request parameters
+* Get @$blog_id@ from the parameters 
+* From @$blog_id@ load the blog object
+* Get @$id@ from the parameters - the id of the MT::Foo object to edit
+* Prepare the class of the @foo@ object type
+* Use @$id@ to load the relevant MT::Foo object to @$foo@
+* Push all the relevant data into @$param@, and use it to build the page using @$app->build_page( 'edit_foo.tmpl', $param );@. the template file that will be used is @edit_foo.tmpl@
 
 <pre>
 sub save {
@@ -285,16 +285,16 @@ sub save {
 }
 </pre>
 
-* この関数はMT::Fooを保存する関数です。
-* @$app@ を取得します。
-* @$q@ にパラメータを取得します。
-* パラメータから @$blog_id@ を取得します。
-* @$blog_id@ から、 @blog@ オブジェクトを取得します。
-* @$id@ がある場合は修正なので、 @id@ を使って @$foo@ をロードします。
-* @$id@ が無い場合は新規作成なので、クラスを @new()@ した上で、 @$foo->blog_id($blog_id)@ で @blog_id@ をセットします。
-* @title@ と @bar@ をセットします。
-* @$foo@ をセーブし、エラーが起きればdieします。
-* セーブが終了したら @CGI@ の URLにジャンプします。
+* This function handles saving an edited / new foo object
+* Gets @$app@ - the application handle
+* @$q@ will hold the collection of the request parameters
+* Get @$blog_id@ from the parameters 
+* From @$blog_id@ load the blog object
+* If @id@ parameter is supplied, then this is an edit of existing object. Load the edited object
+* If there is not @id@ parameter, this is a new object. create a new object, and set its @blog_id@ using @$foo->blog_id($blog_id)@
+* Set the @title@ and @bar@ properties
+* Save @$foo@, print an error on failure
+* After saving, redirect the user to the next page
 
 <pre>
 sub foo_new {
@@ -311,16 +311,16 @@ sub foo_new {
 }
 </pre>
 
-* この関数はMT::Fooを新規作成する関数です。
-* @$app@ を取得します。
-* @$q@ にパラメータを取得します。
-* パラメータから @$blog_id@ を取得します。
-* @$blog_id@ から、 @blog@ オブジェクトを取得します。
-* @$param@ にパラメータをセットし、 @$app->build_page( 'new_foo.tmpl', $param );@ でページを出力します。テンプレートは @new_foo.tmpl@ を利用します。
+* This function will output the screen for creating new foo objects
+* Gets @$app@ - the application handle
+* @$q@ will hold the collection of the request parameters
+* Get @$blog_id@ from the parameters 
+* From @$blog_id@ load the blog object
+* Push all the relevant data into @$param@, and use it to build the page using @$app->build_page( 'new_foo.tmpl', $param );@. the template file that will be used is @new_foo.tmpl@
 
 h2. tmpl/view_foo.tmpl
 
-MT::Fooオブジェクトの一覧画面用テンプレート。
+The template of the MT::Foo object listing screen
 
 <pre>
 <html>
@@ -344,7 +344,7 @@ MT::Fooオブジェクトの一覧画面用テンプレート。
 
 h2. tmpl/edit_foo.tmpl
 
-既存のMT::Fooオブジェクトを修正する画面用テンプレート。
+The screen to edit an existing foo object
 
 <pre>
 <html>
@@ -376,7 +376,7 @@ h2. tmpl/edit_foo.tmpl
 
 h2. tmpl/new_foo.tmpl
 
-新規のMT::Fooオブジェクトを作成する画面用テンプレート。
+The screen for entering a new foo object
 
 <pre>
 <html>
@@ -404,7 +404,7 @@ h2. tmpl/new_foo.tmpl
 </html>
 </pre>
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -425,11 +425,11 @@ $MT_DIR/
          |＿ view_foo.tmpl
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin12.zip(4.34KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin12.zip]]
 
-h1. +まとめ+
+h1. +Summary+
 
 今回あつかった管理アプリケーションは極々簡単な物です。本来は入力されたデータの空白チェックであるとか、エラーのハンドリングなど必要ですが最小限の物しか使っていません。また、編集対象のクラスをMT::Fooとしましたが別のプラグインに分けずに一つにすることもできますし、対象となるクラスを既存の物にする事も可能です。
 
