@@ -167,8 +167,8 @@ use strict;
 use base qw( MT::App );
 </pre>
 
-* モジュールのパッケージ名 @MyPlugin12::NewApp@ を指定しています。
-* @MT::App@ クラスを継承します。
+* Declares the @MyPlugin12::NewApp@ Perl module
+* This module will inherit from @MT::App@
 
 <pre>
 sub init_request {
@@ -185,18 +185,16 @@ sub init_request {
 }
 </pre>
 
-* この関数はアプリケーションの初期化をする関数です。
-* @$app@ を取得します。
-* 親クラスの @init_request()@ を呼び初期化します。
-* @$app->add_meshods();@ このアプリケーションのモードと関数の紐づけを記載します。
-** @main => \&view@ , @view => \&view@ modeのmainとviewを関数viewに紐づけます。
-** @new => \&new@ modeのnewを関数newに紐づけます。
-** @new => \&edit@ modeのeditを関数editに紐づけます。
-** @new => \&save@ modeのsaveを関数saveに紐づけます。
-* @$app->{ default_mode }   = 'main';@ mode指定が無かった場合、modeをmainにします。
-* @$app->{ requires_login } = 1;@ ログインが必須かどうか指定します。
-** @1@ : ログイン中に処理ができます。ログインしていない場合、ログイン画面にジャンプします。
-** @0@ : ログインの有無に関係なく処理できます。
+* This function is for initializing the application  
+* Get @$app@
+* Call parent class's @init_request()@ for application-independent initializing
+* @$app->add_methods()@ is used to tell MT which modes this application supports, and which function to call for each mode
+** Ties main and view to the view function (@\&view@)
+** Ties new to @\&new@, edit to @\&edit@ and save to @\&save@
+* @$app->{ default_mode }   = 'main';@ if mode is not specified, use main
+* @$app->{ requires_login } = 1;@ Specify if a user need to be logged in to use this application
+** @1@ : Log-in is required. If the user is not logged in, he will be redirected to the login screen
+** @0@ : The user can be either logged in or not, he still can use the application
 
 <pre>
 sub view {
@@ -221,14 +219,14 @@ sub view {
 }
 </pre>
 
-* この関数はMT::Fooの一覧を表示する関数です。
-* @$app@ を取得します。
-* @$q@ にパラメータを取得します。
-* パラメータから @$blog_id@ を取得します。
-* @$blog_id@ から、 @blog@ オブジェクトを取得します。
-* @foo@ クラスを準備します。
-* @terms@ , @args@ を準備し、 @@foos@ を取得します。
-* @$param@ にパラメータをセットし、 @$app->build_page( 'view_foo.tmpl', $param );@ でページを出力します。テンプレートは @view_foo.tmpl@ を利用します。
+* This function display the listing of MT::Foo objects
+* Gets @$app@ - the application handle
+* @$q@ will hold the collection of the request parameters
+* Get @$blog_id@ from the parameters 
+* From @$blog_id@ load the blog object
+* Prepare the class of the @foo@ object type
+* Prepare the @terms@ and @args@ for loading the list of @foo@ objects
+* Put all the needed data into @$param@, and use it to build the output page with @$app->build_page( 'view_foo.tmpl', $param );@ The template that will be used here is @view_foo.tmpl@ (we will write it later)
 
 <pre>
 sub edit {
