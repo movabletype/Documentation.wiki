@@ -13,14 +13,14 @@ We will use MyPlugin11 (where we added MT::Foo) as the basis of this chapter
 
 h2. Specification
 
-* view画面、edit画面、new画面の３つを持ち、それぞれでMT::Fooの一覧表示、編集画面、新規作成画面とする。
+* Should have three screens: view, edit and new, for creating, editing and listing MT::Foo objects
 * 編集、新規作成されたものはsaveされデータベースに保存される。
 * 画面出力される値のうち、HTMLが混入しているものはグローバルモディファイア @encode_html=1@ をつけスクリプト等の混入を伏せぐ。
-* @http://www.example.com/cgi-bin/mt504/plugins/MyPlugin12/newapp.cgi?blog_id=2@ といったURLにアクセスする。（blog_id必須）
+* For accessing the plugin we will use the URL @http://www.example.com/cgi-bin/mt504/plugins/MyPlugin12/newapp.cgi?blog_id=2@ (blog_id is required)
 
 h2. config.yaml
 
-単純なアプリケーションの追加に通常はconfig.yamlは必要ありませんが、機能が追加されているよう可視化するためにconfig.yamlをプラグインに置きます。
+A config.yaml is not really necessary for adding an application, but adding one will make it appear in the plugin listing in the CMS, so nobody will forget that it is in place
 
 <pre>
 id: MyPlugin12
@@ -36,7 +36,7 @@ l10n_class: MyPlugin12::L10N
 
 h2. newapp.cgi
 
-このCGIファイルはアクセスされると、他 @mt-○○.cgi@ 等とおなじく @MT::Bootstrap@ に @App => 'MyPlugin12::NewApp'@ という風に記載しMyPlugin12::NewAppというアプリケーションが起動します。
+This is the CGI file that the server will run. As done in the @mt-xxx.cgi@ files, we use @MT::Bootstrap@ to start our application, that will be stored in the MyPlugin12::NewApp Perl module
 
 <pre>
 #!/usr/bin/perl -w
@@ -48,7 +48,7 @@ use lib '../../extlib';
 use MT::Bootstrap App => 'MyPlugin12::NewApp';
 </pre>
 
-<p>LinuxやUNIXなどの場合、Zipファイルを展開した後、実行権限を与える必要がある場合があります。</p>
+<p>If you are using Linux / OSX, be sure to make the file runnable</p>
 
 <pre>
 $ cd $MT_DIR/plugins/MyPlugin12/
@@ -57,7 +57,7 @@ $ sudo chmod +x newapp.cgi
 
 h2. MtPlugin12/NewApp.pm
 
-このアプリケーションの本体です。init_request{}でアプリケーションを初期化し、view, new, edit, save 関数でそれぞれの処理をします。
+The main body of the application. the @init_request@ function is used for initize the application. The view, new, edit and save function provide the necessary functionality 
 
 <pre>
 package MyPlugin12::NewApp;
@@ -158,7 +158,7 @@ sub foo_new {
 1;
 </pre>
 
-h3. 解説
+h3. Commentary
 
 <pre>
 package MyPlugin12::NewApp;
