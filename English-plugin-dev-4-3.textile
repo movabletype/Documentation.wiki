@@ -14,7 +14,7 @@ h1. +Creating a Transformer Plugin+
 
 h2. Specification
 
-* ブログ記事、ウェブページともエディット画面で「続き」ボタンを消す
+* Hide the 'Extended' tab in the entry-edit screen
 ** 「お客様から自分が必要無いな機能を外してほしい」と言われたと仮定
 * DOM @ID=keywords@ の次にURLを記入できる欄を追加する
 ** URL欄が空白の場合は"http://www.example.com/"を入力する
@@ -113,7 +113,7 @@ package MyPlugin13::Transformer;
 use strict;
 </pre>
 
-* パッケージモジュール名を指定し @use strict@ します。
+* The name of the package, and don't forget to use @use strict@
 
 <pre>
 sub hdlr_template_source_edit_entry {
@@ -133,13 +133,16 @@ EOF
 </pre>
 
 * @sub hdlr_template_source_edit_entry{}@
-** @$cb@ コールバック、 @$app@ アプリケーション情報、 @$tmp_ref@ テンプレートのリファレンスです。
-** @$old@ に修正したい文字列を代入します。今回は削除したい箇所（続きタブ）になります。
-** 後で利用する置換の文字列に'(', ')'が入っているため、 @quotemeta()@ に通します。
-** MT5.0とMT5.1両方に対応するため、空白文字を @\s+@ に入れ替えます。
-** 今回削除なので置換する文字列（ @$new@ ）は空文字です。
-** テンプレートのリファレンスからテンプレートを引出し（ @$$tmpl_ref@ ）、置換を行います。
-** これを行うことで「本文」タブの横の「続き」タブが消えます。
+** Parameters: 
+*** @$cb@ - reference to the callback itself. 
+*** @$app@ - MT application handle. 
+*** @$tmpl_ref@ - a reference to the raw source text of the template
+** @$old@ contains the part of the part of the template that we want to modify
+** We are using @quotemeta()@ to make it regex-safe
+** In a desperate attempt to make it cross-version, we generalize the whitespaces to @\s+@
+** here, @$new@ is just an empty string - we are deleting this section
+** then we substitute the new for old in the text ref - @$$tmpl_ref@
+** The "Extended" tab in the text editor will disappear
 
 <pre>
 sub hdlr_template_output_edit_entry {
@@ -150,8 +153,12 @@ sub hdlr_template_output_edit_entry {
 </pre>
 
 * @sub hdlr_template_output_edit_entry {}@
-** この関数も @template_source@ と同じくテンプレートの修正をしますが、 @template_source@ が手を入れる前のテンプレートに大して行うのと違い、テンプレートの構築処理が終わった後の出力（ @$tmpl_str_ref@ ）に対して修正を行います。
-** それ以外の説明は @template_source@ と同じなので省略します。
+** This callback is similar to @template_source@, but it gets the output of the template, after it was processed. 
+** Parameters: (skipping @$cb@ and @$app@ as they are similar in the function above)
+*** @$tmpl_str_ref@ - ref to the output string
+*** @$param@ - the parameters that were used to render the template
+*** @$tmpl@ - the template object
+** We don't really need this callback for our plugin, so it does nothing
 
 <pre>
 sub hdlr_template_param_edit_entry {
