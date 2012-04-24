@@ -1,20 +1,18 @@
 h1. Developing a transformer plug-in
 
-h1. +はじめに+
+h1. +What is a Transformer plugin?+
 
-MT利用していると「管理画面のここを変更したい」「管理画面の使わない箇所を削除してしまいたい」などの欲求が出てくると思います。
+Transformer plugin is a bad idea. It is an API failure. And it is useful, sometimes.
 
-そこで今回はTransformerプラグインによる管理画面の表示内容変更について解説します。
+Transformer plugin is changing a management screen, adding elements that are unique to this plugin. It is done in a callback (usually "template_param.&lt;template_name&gt;", as it gets the soon-to-be rendered template as parameter, and also the template parameters) and using the template API to add / remove / change elements in the template.
 
-h1. +Transformerプラグインとは？+
+It is a bad idea because: 1. you are changing a template in a plugin on the fly, (making debugging difficult) and 2. you are relying on current template structure, which can change in the next version. or other plugin might change it before you, on the fly.
 
-Transformerプラグインは名前のとおり「実際の管理画面をトランスフォーム（変身）させることで表示を変更する」ものです。
+But still, it is very useful, and for example Six Apart own Custom Fields addon uses this a lot, for injecting the custom fields editing inputs in the various edit screens.
 
-Transformer用のフックポイントがあるので、コールバックを使って管理画面を変身（修正、追加、削除）させます。
+h1. +Creating a Transformer Plugin+
 
-h1. +Transformerプラグインの開発+
-
-h2. 仕様
+h2. Specification
 
 * ブログ記事、ウェブページともエディット画面で「続き」ボタンを消す
 ** 「お客様から自分が必要無いな機能を外してほしい」と言われたと仮定
@@ -41,21 +39,21 @@ callbacks:
     MT::App::CMS::template_param.edit_entry: $MyPlugin13::MyPlugin13::Transformer::hdlr_template_param_edit_entry
 </pre>
 
-h3. 解説
+h3. Commentary
 
-config.yamlで注目するのはcallbacks以下の３行です。
+Note the three callbacks registered in config.yaml
 
-* MT::App::CMS::template_source.（テンプレート名）: $（プラグイン名）::（Perlモジュール名）::（ハンドラ関数）
-** @template_source@ は処理前のテンプレートを変更するためフックポイントです。
-** テンプレートは @$MT_DIR/tmpl/cms@ の中にあり、設定系は @conf_xxx.tmpl@ 、 一覧系は @list_xxx.tmpl@ 、新規・修正系は @edit_xxx.tmpl@ のようになっています。今回はブログ記事（entry）の修正なので @edit_entry.tmpl@ となりますが、拡張子を取った物（ @edit_entry@ ）がテンプレート名になります。
+* MT::App::CMS::template_source.(template_name): $(Handler)::(Perl Module)::(Perl Function)
+** @template_source@ is a hook-point to change the raw template text before processing
+** This can be applied to all the templates in @$MT_DIR/tmpl/cms@. System setting templates are @conf_xxx.tmpl@, listing templates are @list_xxx.tmpl@, and new / modifying screens are @edit_xxx.tmpl@. In this example, we are modifiying the edit screen, that is using the @edit_entry.tmpl@ file. Note that in the callback the name of the file is used without the extension.
 
-* MT::App::CMS::template_output.（テンプレート名）: $（プラグイン名）::（Perlモジュール名）::（ハンドラ関数）
-** @template_output@ は処理後のテンプレートを変更するためフックポイントです。
-** テンプレート名は 。上記と同じ理由で @edit_entry@ となります。
+* MT::App::CMS::template_output.(template_name): $(Handler)::(Perl Module)::(Perl Function)
+** @template_output@ is the hook point for changing the resulted page. (after the rendering)
+** Here too we are modifying the entry edit screen, @edit_entry@
 
-* MT::App::CMS::template_param.（テンプレート名）: $（プラグイン名）::（Perlモジュール名）::（ハンドラ関数）
-** @template_param@ は値を代入したり、DOMベースでの文字列の挿入などを行うフックポイントです。
-** テンプレート名は 。上記と同じ理由で @edit_entry@ となります。
+* MT::App::CMS::template_param.(template_name): $(Handler)::(Perl Module)::(Perl Function)
+** @template_param@ is the place to modify the parameters given to the template, and have DOM-like access to the different elements (tags) in the template
+** Here too we are modifying the entry edit screen, @edit_entry@
 
 h2. MyPlugin13/Transformer.pm
 
@@ -108,7 +106,7 @@ sub hdlr_template_param_edit_entry {
 1;
 </pre>
 
-h3. 解説
+h3. Commentary
 
 <pre>
 package MyPlugin13::Transformer;
