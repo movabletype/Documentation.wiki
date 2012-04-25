@@ -184,34 +184,31 @@ sub hdlr_template_param_edit_entry {
 </pre>
 
 * @sub hdlr_template_param_edit_entry {}@
-** @$cb@ コールバック、 @$app@ アプリケーション情報、 @$param@ テンプレートの構築時に渡されるパラメータ、 @$tmpl@ テンプレートオブジェクトです。
-** @getElementById@ を使ってDOMの'keywords'のノードを検索します。
-** @$innerHTML@ に、挿入したい文字列をセットします。
-** @createElement@ を使って新規のノードをセットします。
-** 新規ノードに @$innerHTML@ をセットします。
-** @insertAfter($block_node, $host_node)@ を使って @$host_node@ の後に @$block_node@を挿入します。
-** 最後の @$param@ はDOMの説明とは関係ありませんが @template_param@ の本来の使い方で、構築時のパラメータとして任意のものを渡す事ができます。
-*** 例えば今回の場合、新規に追加した行に @<mt:var name="url_field">@ がありますので、そちらに値（http://www.example.com/）が設定されます。
-*** 条件としては @$param->{url_field}@ に値がセットされてい無い場合に値（http://www.example.com/）がセットされるように実装されています。
-*** このURLはブログ記事を保存してもデータベースに値が保存されません。ブログ記事クラスの拡張や、URLクラスを作成してブログ記事の @post_save@ で保存するなど実装方法が色々と考えられますが、今回は省略します。
+** Use @getElementById@ to find the 'keywords' element in the DOM
+** @createElement@ creates a new template node to be inserted into the DOM
+** @innerHTML@ is a getter / setter to the node content (in the create command only the attributes were given
+** @insertAfter($block_node, $host_node)@ does, as the name suggest, inserts @$block_node@ after @$host_node@
+** @$param@ is the parameters that are passed to the template, to be used in the building
+*** In the template code that we add to the screen, we use the variable @url_field@ : @<mt:var name="url_field">@ and in this function we set it to (http://www.example.com/) unless already set
+*** This value is not saved to the database in this code. it is just being displayed, and when the entry is saved the value will be sent to the server. For capturing and saving this value, we would have used other callbacks, i.e. @post_save@. but this is out of the scope for this chapter
 
-h3. DOM関連の関数
+h3. DOM manipulating functions
 
-DOM関連の関数は @MT::Template@ に実装されています。
+These functions are defined in @MT::Template@
 
-|sub getElementsByTagName {}|タグ名でDOMエレメントを検索する|
-|sub getElementsByClassName {}|クラス名でDOMエレメントを検索する|
-|sub getElementsByName {}|nameでDOMエレメントを検索する|
-|sub getElementById {}|idでDOMエレメントを検索する|
-|sub createElement {}|新規ノードを作成する|
-|sub createTextNode {}|新規テキストノードを作成する|
-|sub insertAfter {}|指定されたDOMエレメントの後にエレメントを挿入する|
-|sub insertBefore {}|指定されたDOMエレメントの前にエレメントを挿入する|
-|sub childNodes {}|指定された物の子ノードを取得する|
-|sub hasChildNodes {}|子ノードの有無を確認する|
-|sub appendChild {}|指定されたノードに子ノードを追加する|
+|sub getElementsByTagName {}|Find element by the tag name|
+|sub getElementsByClassName {}|Find element by class name|
+|sub getElementsByName {}|Find element by the name attribute|
+|sub getElementById {}|Find element by id|
+|sub createElement {}|Create new element|
+|sub createTextNode {}|Create element that contain just text (and not other template tags)|
+|sub insertAfter {}|Insert a new element after selected element|
+|sub insertBefore {}|Insert a new element before selected element|
+|sub childNodes {}|Get a list of top-level elements|
+|sub hasChildNodes {}|does this template have elements at all?|
+|sub appendChild {}|Add an element after the last child of a selected element|
 
-取得したノードの操作のために、 @MT::Template::Node@ に関数が用意されています。
+The node/element manipulation functions are defined in @MT::Template::Node@
 
 |sub nodeValue {}|与えられたノードの値を取得する|
 |sub childNodes {}|与えられたノードの子ノードを取得する|
