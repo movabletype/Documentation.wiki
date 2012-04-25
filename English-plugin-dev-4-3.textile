@@ -255,4 +255,7 @@ h1. +Summary+
 
 While powerful and can give nice results, please always remember that the template structure of the management screens may change from version to version, and you need to carefully re-test your plugin with every minor release
 
+h1. +Navigation+
+
+[[Prev:Creating a new application|English-plugin-dev-4-2]] << [[Index|English-developer-guide]] >> [[Next:Modifying the management screen menu|English-plugin-dev-4-4]]
 
