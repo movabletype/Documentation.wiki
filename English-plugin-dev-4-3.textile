@@ -210,27 +210,28 @@ These functions are defined in @MT::Template@
 
 The node/element manipulation functions are defined in @MT::Template::Node@
 
-|sub nodeValue {}|与えられたノードの値を取得する|
-|sub childNodes {}|与えられたノードの子ノードを取得する|
-|sub attributes {}|ノードの属性を取得する|
-|sub attribute_list {}|ノードの属性リストを取得する|
-|sub tag {}|ノード名の設定と取得を行う|
-|sub setAttribute {}|ノードの属性を設定する|
-|sub getAttribute {}|ノードの属性を取得する|
-|sub firstChild {}|最初の子ノードを取得する|
-|sub lastChild {}|最期の子ノードを取得する|
-|sub nextSibling {}|次のノードを取得する|
-|sub previousSibling {}|前のノードを取得する|
-|sub ownerDocument {}|ノードのテンプレートオブジェクトを取得する|
-|sub hasChildNodes {}|子ノードの有無を確認する|
-|sub nodeType {}|ノードのタイプ名を取得する|
-|sub nodeName {}|ノード名を取得する|
-|sub innerHTML {}|HTML（もしくはXTML）を挿入する|
-|sub appendChild {}|子ノードを追加する|
-|sub removeChild {}|子ノードを削除する|
-|sub upgrade {}|ノードをUTF8にエンコードする|
+|sub nodeValue {}|return the un-compiled node content|
+|sub childNodes {}|well, child nodes|
+|sub attributes {}|attributes as a hash ref|
+|sub attribute_list {}|attributes as an array ref|
+|sub tag {}|tag name, un-normalized|
+|sub setAttribute {}||
+|sub getAttribute {}||
+|sub firstChild {}||
+|sub lastChild {}||
+|sub nextSibling {}||
+|sub previousSibling {}||
+|sub ownerDocument {}|The node's template object|
+|sub hasChildNodes {}||
+|sub nodeType {}|if it a text node, function or block tag|
+|sub nodeName {}|tag name, normalized|
+|sub innerHTML {}|Getter - similar to nodeValue. 
+setter - compiles the new template code and insert under this node|
+|sub appendChild {}|Add a child node after the last|
+|sub removeChild {}|remove a selected child node|
+|sub upgrade {}|Mark this node as UTF8|
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -246,37 +247,12 @@ $MT_DIR/
             |__ Transformer.pm
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin14.zip(2.63KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin13.zip]]
 
-h1. +まとめ+
+h1. +Summary+
 
-とっかかりは難しそうですが、管理画面で困っている場合は今回解説した管理画面の修正をしてみてはいかがでしょうか？
+While powerful and can give nice results, please always remember that the template structure of the management screens may change from version to version, and you need to carefully re-test your plugin with every minor release
 
-ただしTransformerプラグインは、MTのバージョンにより置換文字列などを修正する必要など出てくる場合がありますのでご注意ください。
 
-h1. +プラグイン開発ガイド インデックス+
-
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# Transformerプラグインの開発
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
