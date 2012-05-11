@@ -1,25 +1,24 @@
 h1. Modifying the management screen menu
 
-h1. +はじめに+
+In the previous chapter we explain how to mass up^H^H modify a management screen
 
-前章ではTransformerプラグインを使って管理画面の修正を行う方法を解説しました。
+Now we will show how to add a shiny new management screen to the CMS
 
-今回はレジストリを利用して管理画面のメニューの修正を行う方法を解説します。
+h1. +I can modify the menus? nice!+
 
-h1. +管理画面のメニューとは？修正とは？+
+On the left of the CMS screen, there are the main menus. Their context can very depends on where you are and can be either system-level, website-level and blog-level. You can choose which of the levels should include your screen.
 
-管理画面には「システムレベル」「サイトレベル」「ブログレベル」のそれぞれの左側にメニューがあり、右上に新規作成メニューがあります。
+In addition, there is a small drop-down menu on the upper-right corner. It is mainly used to create new things (such as a blog or an entry) and there too you can add your command.
 
-これらはPerlやテンプレートで制御されているのではなく、レジストリで管理されています。
+All these, rather then be changed by a transformer plugins, are controlled through the registry, and menu entries can be add simply by specifing them in your plugins' config.yaml
 
-メニューの修正はレジストリの修正で対応できるため、config.yamlの修正で実現できます。今回はメニューの修正を行います。
+h1. +Plugin Development+
 
-h1. +管理画面のメニュー修正プラグインの開発+
+h2. Specification
 
-h2. 仕様
+* Hide the "Tools" menu for non-administrators
+** Let's suppose to a minute that these non-admins have no need for the search & replace option...
 
-* 管理者以外は「ツール」メニューを見せなくする
-** 検索置換も管理者以外に使って欲しくない場合を想定
 * ウェブサイトメニューからブログ記事メニューを見せなくする
 ** ウェブサイトに直接ブログ記事を表示させたくない場合を想定
 * 親メニュー「新規メニュー」を作成し、そこに「ダッシュボード」メニューを作成する
