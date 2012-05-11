@@ -10,7 +10,7 @@ On the left of the CMS screen, there are the main menus. Their context can very 
 
 In addition, there is a small drop-down menu on the upper-right corner. It is mainly used to create new things (such as a blog or an entry) and there too you can add your command.
 
-All these, rather then be changed by a transformer plugins, are controlled through the registry, and menu entries can be add simply by specifing them in your plugins' config.yaml
+All these, rather then be changed by a transformer plugins, are controlled through the registry, and menu entries can be add simply by specifying them in your plugins' config.yaml
 
 h1. +Plugin Development+
 
@@ -18,12 +18,11 @@ h2. Specification
 
 * Hide the "Tools" menu for non-administrators
 ** Let's suppose to a minute that these non-admins have no need for the search & replace option...
-
 * ウェブサイトメニューからブログ記事メニューを見せなくする
 ** ウェブサイトに直接ブログ記事を表示させたくない場合を想定
-* 親メニュー「新規メニュー」を作成し、そこに「ダッシュボード」メニューを作成する
-** メニューは「システム」「ウェブサイト」「ブログ」「ユーザーダッシュボード」のそれぞれに表示する
-** 「ダッシュボード」メニューをクリックすると、システムはシステムなどそのダッシュボードが表示される
+* Create a top-level menu called "New Menu", and inside a menu item "dashboard"
+** Should be available in all contexts: system, website, blog, user
+** When a user click on the dashboard menu, he should be forwarded to the dashboard
 
 h2. config.yaml
 
@@ -61,7 +60,7 @@ applications:
                 condition: sub { return 1 }
 </pre>
 
-h3. 解説
+h3. Commentary
 
 <pre>
 id: MyPlugin14
@@ -75,7 +74,7 @@ doc_link: http://www.example.com/docs/
 l10n_class: MyPlugin14::L10N
 </pre>
 
-* 通常のプラグイン設定
+* this section defines the plugin's... um, you probably know this section by now. let's go on.
 
 <pre>
 applications:
