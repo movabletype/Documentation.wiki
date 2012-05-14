@@ -151,10 +151,9 @@ You can also specify:
                 dialog: 1
 </pre>
 
-* @mode@ 指定し、 @dialog: 1@ 指定をした場合モーダルウィンドウ型のダイアログが表示されます
-** モーダルウィンドウの説明について、ここでは省略します。
+* Instruct MT to open the URL in a modal window, instead of forwarding to whole screen
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -170,37 +169,10 @@ $MT_DIR/
 
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Download Plugin+
 
 [[MyPlugin14.zip(1.99KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin14.zip]]
 
-h1. +まとめ+
+h1. +Navigation+
 
-メニューの編集方法を見ていただきましたが、いかがでしたでしょうか？比較的簡単にメニューを変更することが出来るのが解っていただけたと思います。
-
-また、 @condition@ を使ってのメニューの動的変更や、権限による表示、非表示なども有効ですので活用してみてください。
-
-h1. +プラグイン開発ガイド インデックス+
-
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# 管理画面のメニュー修正
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Developing a transformer plug-in|English-plugin-dev-4-3]] << [[Index|English-developer-guide]] >> [[Next:Add an action list|English-plugin-dev-5-1]]
