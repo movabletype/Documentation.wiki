@@ -1,4 +1,4 @@
-h1. +Modifying the management screen menu+
+h1. Modifying the management screen menu
 
 In the previous chapter we explain how to mass up^H^H modify a management screen
 
@@ -128,24 +128,24 @@ applications:
                 condition: sub { return 1 }
 </pre>
 
-* 「新規メニュー」の中に「ダッシュボード」メニューを追加します
-* @view@ を複数指定する場合は配列型にします
-** @system@ : システムメニュー、 @website@ : サイトメニュー、 @blog@ : ブログメニュー、 @user@ : ユーザーダッシュボード
-* クリックされると、 @mode@ で指定したモード（今回は @dashboard@ ）に遷移します
-* @condition@ は関数の実行によって表示のオンオフを決める事ができます
-** ここでは必ず正が返るので、このメニューは必ず表示されます
-** 返ってきた値が負の場合、このメニューは表示されません
-** perlコードを別に移すのであれば @condition: $MyPlugin14::MyPlugin14::Menues::hndr_get_condition@ などとハンドラを呼ぶことも出来ます
+* Add a "Dashboard" menu-item under the "New Menu" menu
+* If this screen should appear in more then one context, @view@ should be an array of all the allowed contexts
+** @system@ for system-overview, @website@ and @blog@ for when looking on a website or a blog, and @user@ for the user dashboard
+* When this menu item will be clicked, the user will be forwarded to the specified mode, in this case @dashboard@
+* @condition@ allow you to make arbitrary assertions on when this menu item will appear. 
+** returning 1 is equal to saying "always", and also equal to not specifying condition at all
+** return false to tell MT not to display it
+** You can also put a handler in the form of @condition: $MyPlugin14::MyPlugin14::Menues::hndr_get_condition@
 
-以下のように指定する事も可能です。
+You can also specify:
 
 <pre>
                 args:
                     _type: foo
 </pre>
 
-* @args@ に値をセットする事でモードの値に追加して遷移先の画面に変数を渡す事ができます。
-** 今回の例 @http://www.example.com/cgi-bin/mt.cgi?__mode=dashboard&_type=foo&blog_id=1@
+* Giving additional arguments to the mode
+** The resulted URL will be: @http://www.example.com/cgi-bin/mt.cgi?__mode=dashboard&_type=foo&blog_id=1@
 
 <pre>
                 dialog: 1
