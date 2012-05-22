@@ -50,6 +50,7 @@ settings:
 # This will be run before the app started
 init_app: $ActionStreams::ActionStreams::Init::init_app
 # under applications we put application-specific keys
+# Also look at MT::PSGI for information about defining new applications
 applications:
   cms:
     methods:
@@ -67,15 +68,15 @@ applications:
         app_mode: JSON
         # disable a method in certain conditions. kind of silly.
         condition: sub { my $app = shift; return $app->param('dialog'); }
-
+    callbacks:
+      # callbacks here will be called only by the CMS app. 
+      # this is generally equal to adding MT::App::CMS before the name of the callback
+      cms_pre_save.entry: $MoreData::MoreData::Plugin::cms_post_save_entry
+      template_param.edit_entry:
+        handler: $MoreData::MoreData::Plugin::edit_entry_param
+        priority: 10
 ```
 
 
-# Listing Framework
+For the Listing Framework please see the [documentation pages](En-dev-listing-framework-overview)
 
-
-# Applications
-
-* init_app: $ActionStreams::ActionStreams::Init::init_app
-* applications: - under this key an application-specific data. under it, there should be the name of the application, and under that the application data categories.
-** cms:
