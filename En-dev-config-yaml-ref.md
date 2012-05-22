@@ -33,7 +33,11 @@ tags:
     SetTemplateCallback: $TemplateCallback::TemplateCallback::Tags::set_template_callback
   modifier:
     mymod: $TemplateCallback::TemplateCallback::Tags::modifier
+```
 
+[Function tags](English-plugin-dev-2-1) [Block Tags](English-plugin-dev-2-2) [Conditional Tags](English-plugin-dev-2-3) [Modifiers](English-plugin-dev-1-6)
+
+```yaml
 # Plugin Configuration
 # these templates will be displayed in the plugin screen, in blog and system context
 blog_config_template: blog_config_template.tmpl
@@ -45,6 +49,13 @@ settings:
   do_auto_expire_events:
     Default: 0
     Scope: system
+
+# Global callbacks
+callbacks:
+  MT::Entry::post_save: $MoreData::MoreData::Plugin::cms_post_save_entry
+  MT::Page::post_save: 
+    handler: $MoreData::MoreData::Plugin::cms_post_save_page
+    priority: 10
 
 # Applications
 # This will be run before the app started
@@ -72,11 +83,16 @@ applications:
       # callbacks here will be called only by the CMS app. 
       # this is generally equal to adding MT::App::CMS before the name of the callback
       cms_pre_save.entry: $MoreData::MoreData::Plugin::cms_post_save_entry
-      template_param.edit_entry:
-        handler: $MoreData::MoreData::Plugin::edit_entry_param
-        priority: 10
+
+# Periodic tasks
+tasks:
+  UpdateEvents:
+    frequency: 1800
+    label: Poll for new events
+    code: $ActionStreams::ActionStreams::Plugin::update_events
 ```
 
 
 For the Listing Framework please see the [documentation pages](En-dev-listing-framework-overview)
 
+If value looks like a YAML file name (something.yaml) it is assumed that it points to such a file, that is a "sub-file" of the config.yaml 
