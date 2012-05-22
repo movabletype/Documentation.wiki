@@ -23,7 +23,11 @@ object_types:
   # adding meta-data to the entry object:
   entry:
     moredata_entry: text meta
+```
 
+[Creating your own Objects](English-plugin-dev-4-1)
+
+```yaml
 # Tags
 # This category add tags to the static publishing only. The PHP side have a different system
 tags:
@@ -35,7 +39,7 @@ tags:
     mymod: $TemplateCallback::TemplateCallback::Tags::modifier
 ```
 
-[Function tags](English-plugin-dev-2-1) [Block Tags](English-plugin-dev-2-2) [Conditional Tags](English-plugin-dev-2-3) [Modifiers](English-plugin-dev-1-6)
+[Function tags](English-plugin-dev-2-1), [Block Tags](English-plugin-dev-2-2), [Conditional Tags](English-plugin-dev-2-3), [Modifiers](English-plugin-dev-1-6)
 
 ```yaml
 # Plugin Configuration
@@ -49,14 +53,22 @@ settings:
   do_auto_expire_events:
     Default: 0
     Scope: system
+```
 
+[Plugin Configuration](English-plugin-dev-3-1)
+
+```yaml
 # Global callbacks
 callbacks:
   MT::Entry::post_save: $MoreData::MoreData::Plugin::cms_post_save_entry
   MT::Page::post_save: 
     handler: $MoreData::MoreData::Plugin::cms_post_save_page
     priority: 10
+```
 
+[Callbacks and hooks](English-plugin-dev-3-2)
+
+```yaml
 # Applications
 # This will be run before the app started
 init_app: $ActionStreams::ActionStreams::Init::init_app
