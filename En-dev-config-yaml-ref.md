@@ -12,7 +12,22 @@ version: 2.33
 plugin_link: http://www.movabletype.org/
 l10n_class: ActionStreams::L10N
 doc_link: http://www.movabletype.org/plugin/docs
+```
 
+[Plugin Localization](English-plugin-dev-1-4)
+
+```yaml
+# configuration directive - installation-depended variables. 
+# such as: file paths, IP addresses, file names and so one
+config_settings:
+  MyLogPath:
+    default: /var/log/mt/errors.log
+    path: 1
+```
+
+[Configuration Directives](English-plugin-dev-1-3)
+
+```yaml
 # Database
 # increase schema_version every time you change the DB - it will trigger install.
 schema_version: 17
@@ -95,7 +110,16 @@ applications:
       # callbacks here will be called only by the CMS app. 
       # this is generally equal to adding MT::App::CMS before the name of the callback
       cms_pre_save.entry: $MoreData::MoreData::Plugin::cms_post_save_entry
+    menus:
+      # adding new menus to the CMS. you can also add sub-menus
+      new_menu:
+        label: New Menu
+        order: 1000
+```
 
+[Creating a new Application](English-plugin-dev-4-2), [Add a menu to the CMS](English-plugin-dev-4-4)
+
+```yaml
 # Periodic tasks
 tasks:
   UpdateEvents:
@@ -103,7 +127,7 @@ tasks:
     label: Poll for new events
     code: $ActionStreams::ActionStreams::Plugin::update_events
 ```
-
+[Adding Scheduled Tasks](English-plugin-dev-3-3)
 
 For the Listing Framework please see the [documentation pages](En-dev-listing-framework-overview)
 
