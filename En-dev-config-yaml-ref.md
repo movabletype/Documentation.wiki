@@ -11,6 +11,7 @@
 * version: 2.33
 * plugin_link: http://www.movabletype.org/
 * l10n_class: ActionStreams::L10N
+* doc_link: http://www.movabletype.org/plugin/docs
 
 
 # Tags
