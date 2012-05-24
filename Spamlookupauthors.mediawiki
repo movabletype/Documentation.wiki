@@ -1,0 +1,9 @@
+= SpamLookup Authors =
+
+* [http://bradchoate.com/ Brad Choate]
+* [http://kahunaburger.com/ Tobias Hoellrich]
+
+== Also, Thanks to ==
+
+* [http://kalsey.com/ Adam Kalsey]
+* [http://askbjoernhansen.com/ Ask Bjørn Hansen]
