@@ -32,7 +32,7 @@ This package should only be installed with Movable Type 3.1x.
 
 == Installation ==
 
-See SpamLookupInstallation.
+See [[SpamLookupInstallation]].
 
 == Support ==
 
