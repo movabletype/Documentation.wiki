@@ -1,0 +1,7 @@
+= SpamLookup Compatible =
+
+A list of third party software that is compatible with SpamLookup.
+
+== MT-Moderate ==
+
+SpamLookup is already compatible with another MT plugin, [http://jayseae.cxliv.org/moderate/ MT-Moderate] by Chad Everett.  This plugin adds a moderation capability for TrackBack ping records.  If MT-Moderate is also installed on a system with SpamLookup, SpamLookup will recognize this and will add additional options to let the users choose ping moderation where applicable.
