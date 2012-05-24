@@ -4,7 +4,7 @@ Attention: This documentation is migrated from [[http://www.spamlookup.com/wiki]
 
 SpamLookup is a new [http://www.sixapart.com/movabletype/ Movable Type] plugin for identifying and eliminating weblog spam.  Weblog spam has been becoming more and more of a problem.
 
-SpamLookup uses several techniques to identify spam (SpamIdentification) and then uses user-supplied choices to either moderate or block it outright.  SpamLookup also supplies a management console that allows the user to manage all of the comments and TrackBack pings in their database, regardless of the number of weblogs they have installed.  There is also a DeSpam feature to uncover spam that may exist in the database already.
+SpamLookup uses several techniques to identify spam (SpamIdentification) and then uses user-supplied choices to either moderate or block it outright.  SpamLookup also supplies a management console that allows the user to manage all of the comments and TrackBack pings in their database, regardless of the number of weblogs they have installed.  There is also a [[DeSpam]] feature to uncover spam that may exist in the database already.
 
 If you're interested in what the plugin looks like, see ScreenShots.
 
