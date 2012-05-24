@@ -1,0 +1,29 @@
+'''Movable Type 3.2 has [http://www.sixapart.com/movabletype/ been released] and SpamLookup is now a bundled MT plugin. If you're using MT 3.2, you already have the final release edition of SpamLookup, so you won't need to download it here.'''
+
+'''The plugin available here is now only supported for MT 3.1x.  Please do not bother installing this plugin for MT 3.2 or later since it doesn't utilize the new junk-folder framework available with MT 3.2.'''
+
+= Installing SpamLookup =
+
+There are several files to install for SpamLookup.  The following is a list of each and the directory location where they belong.  You may need to create directories if they do not already exist ("mt/" is a reference to your MT home directory):
+
+ * Directory: mt/plugins/spamlookup/
+   * spamlookup.pl
+   * mt-spamlookup.cgi
+   * sltool
+ * Directory: mt/plugins/spamlookup/tmpl/
+   * comments.tmpl
+   * config.tmpl
+   * despam.tmpl
+   * logs.tmpl
+   * pings.tmpl
+   * slfooter.tmpl
+   * slheader.tmpl
+   * view_cache.tmpl
+ * Directory: mt/images/spamlookup/
+   * nav-viewlog.gif
+
+Of these files, mt-spamlookup.cgi and sltool should have "execute" permission (permission mode of 755).  The other files must simply be readable (permission mode of 644).
+
+Upon installing the plugin, login to Movable Type.  You should see a new "SpamLookup" plugin listed on the Main Menu of Movable Type. Click the "SpamLookup" link to start using the plugin.  You should review the configuration settings after installing the plugin (if you're an administrator, you will see an option to configure the plugin).
+
+To uninstall SpamLookup, just remove the files you installed.
