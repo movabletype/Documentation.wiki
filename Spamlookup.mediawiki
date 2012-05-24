@@ -36,7 +36,7 @@ See [[SpamLookupInstallation]].
 
 == Support ==
 
-See SpamLookupSupport.
+See [[SpamLookupSupport]].
 
 == See Also ==
 
