@@ -38,7 +38,7 @@ See [[SpamLookupInstallation]].
 
  * [[SpamLookupSetup]]
  * [[ScreenShots]]
- * [SpamLookupFAQ]
+ * [[SpamLookupFAQ]]
  * [[SpamLookupAuthors]]
  * [[SpamLookupLicense]]
  * [[SpamLookupCompatible]]
