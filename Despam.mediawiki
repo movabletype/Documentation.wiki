@@ -1,0 +1,5 @@
+= De-spamming Your Weblog =
+
+SpamLookup has a despam function!  Run the plugin (linked from the Main Menu of Movable Type) and view either your comments or TrackBack pings. Click on the "despam" link in the introductory text on either of those pages.
+
+Despam will investigate all of your comments, filtering them using the active configuration.  You will be presented with the option to delete any records that are positive matches.
