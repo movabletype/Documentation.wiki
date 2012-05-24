@@ -34,15 +34,11 @@ This package should only be installed with Movable Type 3.1x.
 
 See [[SpamLookupInstallation]].
 
-== Support ==
-
-See [[SpamLookupSupport]].
-
 == See Also ==
 
- * SpamLookupSetup
- * ScreenShots
+ * [[SpamLookupSetup]]
+ * [[ScreenShots]]
  * [wiki:SpamLookupFAQ SpamLookupFAQ]
- * SpamLookupAuthors
- * SpamLookupLicense
- * SpamLookupCompatible
+ * [[SpamLookupAuthors]]
+ * [[SpamLookupLicense]]
+ * [[SpamLookupCompatible]]
