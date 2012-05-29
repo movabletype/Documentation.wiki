@@ -169,7 +169,7 @@ package MyPlugin15::Actions;
 use strict;
 </pre>
 
-* パッケージ名の宣言と @use strict;@ しています。
+* Package name and the usual @use strict;@
 
 <pre>
 sub hndl_author_language_ja {
@@ -178,10 +178,10 @@ sub hndl_author_language_ja {
 }
 </pre>
 
-* @sub hndl_author_language_ja {}@ 日本語用のハンドラ関数です。
-** 内部関数 @_set_author_language();@ に @$app@ と @'ja'@ を渡しています。
+* @sub hndl_author_language_ja {}@ - the handler for Japanese
+** We call the internal function @_set_author_language();@ with @$app@ and @'ja'@ to do the real work
 
-以下、多言語用のハンドラ関数のため省略します。
+We won't go over each language's handler, as they are the same
 
 <pre>
 sub _set_author_language {
@@ -197,15 +197,16 @@ sub _set_author_language {
 }
 </pre>
 
-* @sub _set_author_language {}@ 内部関数
-** @$app@ と @$language@ を受け取ります。
-** @$app->param('id')@ に選択したユーザーのIDが配列で渡されるので@author_idsに格納します。
-** 配列を回し @$author_id@ をキーに処理を行います。
-** @$author@ をロードし、言語（ @preferred_language@ ）を設定します。
-** @$author@ をセーブします。
-** すべてのユーザーを処理した後、元の画面に戻ります。
+* @sub _set_author_language {}@ - internal function
+* Required parameters: @$app@ and @$language@
+* @$app->param('id')@ contains the list of the author to do the operation on. we store it in @$author_ids
+* for each @$author_id@ in the list of authors:
+** Load @$author@
+** Set the preferred language
+** Save @$author@
+** After processing all the authors, return to previous screen
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -221,39 +222,10 @@ $MT_DIR/
                |＿ ja.pm
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin15.zip(2.57KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin15.zip]]
 
-h1. +まとめ+
+h1. +Navigation+
 
-簡単にリストアクションが追加できる事を分かっていただけたでしょうか？
-
-従来一つずつ設定を行っていた物を、リストアクションの追加で選択して処理を一度に行う事が出きるようになります。
-
-ご自分の要求に合ったリストアクションを追加して、業務の省力化を試してみて下さい。
-
-h1. +プラグイン開発ガイド インデックス+
-
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# リストアクションの追加
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Modifying the management screen menu|English-plugin-dev-4-4]] << [[Index|English-developer-guide]] >> [[Next:Add and display a modal window|English-plugin-dev-5-2]]
