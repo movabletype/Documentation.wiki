@@ -13,14 +13,13 @@ This feature is part of the [[listing framework|En-dev-listing-framework-overvie
 
 In this example, we will add operations to the list users screen
 
-h1. +リストアクションの追加プラグインの開発+
+h1. +Plugin Development+
 
-h2. 仕様
+h2. Specification
 
-* 「システムメニュー」＞「ユーザー一覧（ユーザーの管理）」ページのリストアクションに「プラグインアクション」を追加する
-* 選択したユーザーの使用言語を変更できる
-* 対応言語はMTが対応している物
-** 日本語、英語、ドイツ語、スペイン語、フランス語、オランダ語
+* Add to the screen at [System Overview] > [Users]
+* Add the ability to change the user's language
+* Support the languages that are supported by MT: English, Japanese, German, Spanish, French, Dutch
 
 h2. config.yaml
 
@@ -71,7 +70,7 @@ applications:
                     handler: $MyPlugin15::MyPlugin15::Actions::hndl_author_language_nl
 </pre>
 
-h3. 解説
+h3. Commentary
 
 <pre>
 id: MyPlugin15
@@ -85,7 +84,7 @@ doc_link: http://www.example.com/docs/
 l10n_class: MyPlugin15::L10N
 </pre>
 
-* 通常のプラグイン設定
+* If you don't know these already by heart, I have some bad news for you...
 
 <pre>
 applications:
@@ -94,7 +93,7 @@ applications:
             author:
 </pre>
 
-* ユーザー一覧のリストアクションのレジストリトップ
+* Specifying that the following should be added to the user listing screen
 
 <pre>
                 author_language_ja:
@@ -104,13 +103,13 @@ applications:
                     handler: $MyPlugin15::MyPlugin15::Actions::hndl_author_language_ja
 </pre>
 
-* @author_language_ja@ ：リストアクション
-** @label: Language Japanese@ ：リストのラベル
-** @order: 100@ ：リストのオーダー（並び順）
-** @permit_action: administers@ ：管理者のみ表示
-** @handler: $MyPlugin15::MyPlugin15::Actions::hndl_author_language_ja@ ：ハンドラの設定
+* @author_language_ja@ ：list action
+** @label: Language Japanese@ ：The label to be shown to the user
+** @order: 100@ ：the actions are sorted, the action with the smallest order first
+** @permit_action: administers@ ：Show this only to administrators
+** @handler: $MyPlugin15::MyPlugin15::Actions::hndl_author_language_ja@ ：Set the handler
 
-これ以降、言語（英語、ドイツ語、スペイン語、フランス語、オランダ語）別の実装のため省略します。
+And the same is done for the rest of the languages
 
 h2. MyPlugin15/Action.pm
 
@@ -163,7 +162,7 @@ sub _set_author_language {
 1;
 </pre>
 
-h3. 解説
+h3. Commentary
 
 <pre>
 package MyPlugin15::Actions;
