@@ -1,29 +1,17 @@
-h1. リストアクションの追加
+h1. Adding an action list
 
-h1. +はじめに+
+Up until now, for modifying the management screens, we saw the transformer API for modifying a screen, or adding a new screen and a new menu item.
 
-これまでのドキュメントで、管理画面の修正方法をいくつか紹介してきました。
+Now we will see an example of adding operations inside an existing screen, without having to mess with the template using the transformer API, but using the MT registry.
 
-今回は「リストアクション」について解説します。
+h1. +What is the action list?+
 
-h1. +リストアクションとは？+
+When you look on a listing of things, (for example, blogs, websites, entries, comments, users and so on) there are two action bars - one on the top and one on the bottom. In these bars there can be buttons and a drop-down menu with additional operations that can be applied to these items.
 
-リストアクションとはオブジェクトの一覧ページで「アクション...」と書かれているプルダウンメニューに追加される「プラグインアクション」を指します。
+We will explore how to add to these actions. 
+This feature is part of the [[listing framework|En-dev-listing-framework-overview]], and there is more technical-complete (with all the available options) in [[List Action Documentation|En-dev-registry-list-actions]]
 
-利用できる一覧ページは以下の管理画面になります。
-
-* ブログ記事一覧
-* ウェブページ一覧
-* アイテム一覧
-* トラックバック一覧
-* コメント一覧
-* コメントユーザー一覧
-* ユーザー一覧
-* ブログ一覧
-* サイト一覧
-* テンプレート一覧
-
-今回は「ユーザー一覧」に新しいリストアクションを追加します。
+In this example, we will add operations to the list users screen
 
 h1. +リストアクションの追加プラグインの開発+
 
