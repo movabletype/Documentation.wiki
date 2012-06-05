@@ -100,30 +100,15 @@ sub hndl_modal_window {
 1;
 </pre>
 
-* @$app@ を取得します
-* @$blog_id@ を取得し、そこから @$blog@ を取得します。
-* @%param@ に、ブログのID： @$blog_id@ とブログ名： @$blog->name()@ 、公開済みブログ記事： @MT::Entry->count()@ をセットします。
-* テンプレート（modal_window.tmpl）と @%param@ からページを生成します。
+* We get @$app@ as a parameter to the function
+* Take @$blog_id@ from the URL parameters, and load @$blog@
+* We insert to the template parameters @%param@ the following things:
+** Blog ID: @$blog_id@
+** Blog Name: @$blog->name()@
+** Count of published entries: @MT::Entry->count()@
+* Now generate the page from a template (modal_window.tmpl) and @%param@
 
-h3. tmpl/modal_window.tmpl（１）
-
-<pre>
-<mt:include name="dialog/header.tmpl" page_title="<__trans phrase="Modal Window">">
-
-blog_id : <mt:var name="blog_id" encode_html="1"><br />
-blog_name : <mt:var name="blog_name" encode_html="1"><br />
-entry_count : <mt:var name="entry_count" encode_html="1"><br />
-
-<mt:include name="dialog/footer.tmpl">
-</pre>
-
-* モーダルウィンドウのテンプレートファイルです。
-* ヘッダーとフッターのテンプレートを @<mt:include name="dialog/xxx.tmpl">@ でインクルードしています。
-* blog_id, blog_name, entry_count を @%param@ で渡されたものをセットします。
-
-これでモーダルウィンドウにブログの情報が表示されるようになりましたが、まだ「閉じる」ボタンがありません。
-
-「閉じる」ボタンは以下の様に追加します。
+h3. tmpl/modal_window.tmpl
 
 <pre>
 <mt:include name="dialog/header.tmpl" page_title="<__trans phrase="Modal Window">">
@@ -147,9 +132,13 @@ entry_count : <mt:var name="entry_count" encode_html="1"><br />
 <mt:include name="dialog/footer.tmpl">
 </pre>
 
-これで仕様通りに「モーダルウィンドウ」メニューをクリックすると、モーダルウィンドウにブログ情報が表示され、「閉じる」ボタンをクリックするとモーダルウィンドウが閉じて元の画面に戻るという実装が完了しました。
+* This is the template of the modal window
+* The header and footer parts are included from the dialog directory:  @<mt:include name="dialog/xxx.tmpl">@
+* blog_id, blog_name, entry_count that were stored in @%param@ are used in the template
+* And of course, clicking on the close button will close the dialog and get back to the original window
+** No fireworks. 
 
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -167,11 +156,11 @@ $MT_DIR/
          |＿ modal_window.tmpl
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin16.zip(2.95KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin16.zip]]
 
-h1. +まとめ+
+h1. +Summary+
 
 今回は動作モードをモーダルウィンドウで表示する事を前提に実装しましたが、 @dialog: 1@ をセットせずに通常のウィンドウを表示させることも可能です。その場合、それぞれ合った外部テンプレートをインクルードしてページを作りましょう。 @$MT_HOME/tmpl/cms/@ 内にテンプレートがありますのでチェックしてください。
 
