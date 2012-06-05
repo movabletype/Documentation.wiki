@@ -1,12 +1,12 @@
-h1. 動作モードの追加とモーダルウィンドウの表示
+h1. Add and display a modal window
 
-h1. +はじめに+
+h1. +Introduction+
 
-管理画面をカスタマイズしてくると、別途アプリケーション（*.cgi）を用意するまでもない機能追加、もしくは別途アプリケーションに遷移できない機能追加を行いたいと考える事が出てきます。
+Let's say that you have a new feature, that doesn't map well into MT's admin screen. You thought about making a separate application, (*.cgi) but decided against that. 
 
-また、画面遷移せずにダイアログ（モーダルウィンドウ）で処理を済ませたい事もあります。
+Or maybe your feature is a process, that you want to lead the user from one screen to another.
 
-今回はこの２つをプラグインとして実装します。
+These two options are addressed by opening a dialog window, (modal window) instead of a regular CMS screen.
 
 h1. +動作モードとは？+
 
@@ -24,13 +24,19 @@ h1. +モーダルウィンドウとは？+
 
 今回は、 @modal_window_test@ モードに対応したモーダルウィンドウを作成します。
 
-h1. +仕様+
+h1. +Turning any link to dialog+
 
-* ブログメニュー＞ツール に「モーダルウィンドウ」メニューを追加
-** 管理者のみ閲覧、操作可能
-** 「モーダルウィンドウ」メニューをクリックすると @__mode=modal_window_test@ の状態でモーダルウィンドウが表示
-* モーダルウィンドウには、ブログID、ブログ名、公開済みブログ記事の一覧と「閉じる」ボタンを表示
-** 「閉じる」ボタンをクリックするとモーダルウィンドウが閉じ、元の画面に戻る。
+For any link that you put in the CMS screen, all you need to do is add @mt-open-dialog@ to the link classes, and MT will automatically open this screen as a dialog. 
+
+In the explanation below, we will see how to make other things, like menu items, into dialog-opening buttons. (hint: it usually boils down to adding "dialog: 1" to the options)
+
+h1. +Specification+
+
+* Add a dialog window to the Tools menu in Blog context
+** Only an administrator should be able to see this option
+** Will open the CMS app with parameters: @__mode=modal_window_test@
+* This window should display: Blog ID, blog name, list of published entries and a "close" button
+** When the user click the close button, either there will be a fireworks display, or the window will close. it depends.
 
 h1. +実装方法+
 
