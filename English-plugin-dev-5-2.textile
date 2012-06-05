@@ -35,14 +35,12 @@ h1. +Specification+
 * Add a dialog window to the Tools menu in Blog context
 ** Only an administrator should be able to see this option
 ** Will open the CMS app with parameters: @__mode=modal_window_test@
-* This window should display: Blog ID, blog name, list of published entries and a "close" button
+* This window should display: Blog ID, blog name, count of the published entries and a "close" button
 ** When the user click the close button, either there will be a fireworks display, or the window will close. it depends.
 
-h1. +実装方法+
+h1. +Implementation+
 
-h2. メニューの追加とモーダルウィンドウの表示
-
-以下のようにレジストリを書き換える事でブログメニューに「モーダルウィンドウ」メニューが表示されます。
+h2. Adding menu item for dialog window
 
 <pre>
 id: MyPlugin16
@@ -65,57 +63,19 @@ applications:
                 permission: administer
                 mode: modal_window_test
                 dialog: 1
-</pre>
-
-以前紹介したメニュー追加と同じです。ここでは @mode@ に @modal_window_test@ を指定し、 @dialog: 1@ としているためクリックするとモーダルウィンドウが表示されます。
-
-この状態では、モード（modal_window_test）を追加していないので、メニューをクリックするとモーダルウィンドウ内でエラー（不明なアクション: modal_window_test ）が発生します。
-
-そこで、モードを追加します。
-
-<pre>
-（前略）
-
-applications:
-    cms:
-        menus:
-            tools:modal_window:
-                label: Modal Window
-                order: 1000
-                view: blog
-                permission: administer
-                mode: modal_window_test
-                dialog: 1
         methods:
             modal_window_test: $MyPlugin16::MyPlugin16::ModalWindow::hndl_modal_window
 </pre>
 
-上記のように、 @methods:@ に @modal_window_test@ を新規モードとして追加します。
+This is identical to a normal menu item, but one option was added: @dialog: 1@
 
-この状態でクリックしても @$MyPlugin16::ModalWindow::hndl_modal_window@ の実装が終わっていないため、やはりエラーになります。
+Now to write the dialog method itself:
 
+h2. +Displaying the window's content+
 
-h2. +モーダルウィンドウ内の表示+
+Lets write the handler: @$MyPlugin16::ModalWindow::hndl_modal_window@
 
-@$MyPlugin16::ModalWindow::hndl_modal_window@ の実装を始めます。
-
-h3. MyPlugin/ModalWindow.pm（１）
-
-<pre>
-package MyPlugin16::ModalWindow;
-use strict;
-
-sub hndl_modal_window {
-    return 1;
-}
-1;
-</pre>
-
-この例はモーダルウィンドウに「1」と表示させるだけの例です。
-
-テンプレートを用意して、それにブログID、ブログ名、公開済みブログ記事の一覧を表示させます。
-
-h3. MyPlugin/ModalWindow.pm（２）
+h3. MyPlugin/ModalWindow.pm
 
 <pre>
 package MyPlugin16::ModalWindow;
