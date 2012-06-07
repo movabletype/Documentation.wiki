@@ -16,14 +16,14 @@ h1. +Developing Plugin connecting MT and Web API+
 
 h2. Specification
 
-* プラグイン設定からYahoo! Japan アプリケーションID（api_id）を設定できる
-* エントリーの保存時にコールバックをフック（POST SAVE）
-** api_idが設定されていない場合、なにもせず処理を抜ける
-** 「タイトル」、「本文」、「続き」をまとめ、api_idと一緒にYahoo! Japan キーフレーズ抽出 API にアクセスする
-** XMLで応答が返るのでパースしキーワードとスコアを取得する
-** スコアが50以上のものを、そのエントリーのタグとして自動的に追加する
+* Can setup Yahoo! Japan Application ID from the configuration screen
+* When an entry is saved (POST SAVE) the following should happen:
+** If api_id is not set, abort this callback
+** Summarize the Title, body and "more text" fields of the entry, and submit them (with the api_id) to Yahoo! Japan's text scoring API
+** Extract keywords and scores from the returned XML
+** If the score is above 50, add a tag to the entry
 
-h2. Yahoo! Japan キーフレーズ抽出 API
+h2. Yahoo! Japan key-phase extraction API
 
 Yahoo Japan の Web API を利用するにはアプリケーションIDを取得する必要があります。アプリケーションIDの取得にはYahoo! Japan IDが必要で取得していない場合は取得してください。アプリケーションIDは [[Yahoo! Japan デベロッパーネットワーク|http://developer.yahoo.co.jp/]] から取得できます。
 
