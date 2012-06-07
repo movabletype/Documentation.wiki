@@ -1,22 +1,20 @@
 h1. Cooperation with external Web API
 
-h1. +はじめに+
+h1. +Introduction+
 
-これまでMT内部での機能拡張、外観変更などを題材にしてきました。
+Until now everything that we talked about was about MT and modifying MT itself.
 
-今回は外部Web APIを使ってMTを拡張する方法を解説します。
+But the real fun is when you connect things together. We will see who to connect MT and external Web APIs
 
-h1. +外部Web APIとは？+
+h1. +What are Web APIs?+
 
-まずWeb APIですが、あるURLに決められた方法でアクセスすると、決められた動作を行い、仕様に沿った応答を返す仕組みです。MTで言えば、トラックバックや、XML-RPC、Atom API などが挙げられます。
+Basically, A Web API is a pre-defined URL, to which a program can access and a certain operation will happen. For example, MT itself have a few Web APIs: Trackback, XML-RPC and Atom.
 
-こういったWeb APIはインターネット上に数多く存在し、クローズドのものからオープンなものまであり、利用が可能です。
+And there are APIs all over the internet. A lot of sites expose API, which you can use for fun and profit.
 
-こういったMT以外のWeb APIを外部Web APIとここでは呼ぶこととします。
+h1. +Developing Plugin connecting MT and Web API+
 
-h1. +外部Web APIと連携するプラグインの開発+
-
-h2. 仕様
+h2. Specification
 
 * プラグイン設定からYahoo! Japan アプリケーションID（api_id）を設定できる
 * エントリーの保存時にコールバックをフック（POST SAVE）
