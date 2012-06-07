@@ -23,7 +23,7 @@ h2. Specification
 ** Extract keywords and scores from the returned XML
 ** If the score is above 50, add a tag to the entry
 
-h2. Yahoo! Japan key-phase extraction API
+h2. Yahoo! Japan key-phrase extraction API
 
 Yahoo Japan の Web API を利用するにはアプリケーションIDを取得する必要があります。アプリケーションIDの取得にはYahoo! Japan IDが必要で取得していない場合は取得してください。アプリケーションIDは [[Yahoo! Japan デベロッパーネットワーク|http://developer.yahoo.co.jp/]] から取得できます。
 
