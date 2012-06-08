@@ -21,17 +21,15 @@ h2. Specification
 ** If api_id is not set, abort this callback
 ** Summarize the Title, body and "more text" fields of the entry, and submit them (with the api_id) to Yahoo! Japan's text scoring API
 ** Extract keywords and scores from the returned XML
-** If the score is above 50, add a tag to the entry
+** If the score for any keyword is above 50, add this keyword as a tag to the entry
 
 h2. Yahoo! Japan key-phrase extraction API
 
-Yahoo Japan の Web API を利用するにはアプリケーションIDを取得する必要があります。アプリケーションIDの取得にはYahoo! Japan IDが必要で取得していない場合は取得してください。アプリケーションIDは [[Yahoo! Japan デベロッパーネットワーク|http://developer.yahoo.co.jp/]] から取得できます。
+For using Yahoo! Japan Web APIs, we need an application ID. This can be obtained from their [[Developer Network Website|http://developer.yahoo.co.jp/]]
 
-Yahoo! Japan デベロッパーネットワークのページには多くの Web API が紹介されていますが、今回は [[キーフレーズ抽出API|http://developer.yahoo.co.jp/webapi/jlp/keyphrase/v1/extract.html]] を利用します。
+Yahoo! have many web APIs open to the public, and will will use their [[keyword-phrase extraction API|http://developer.yahoo.co.jp/webapi/jlp/keyphrase/v1/extract.html]]
 
-詳細は省きますが、この Web API に対象となるテキストを投稿すると日本語文を解析し、特徴的な表現（Keyphrase）と重要度を示す目安の値（Score）をXMLかJSON、PHP Serialize形式で値を返します。
-
-今回はXML（デフォルト）の応答を使い、XMLパーサーで応答を解析し利用します。
+The API analize text, returns the most important keywords and phrases in the text, and also score each keyword or phrase to how important it is. The returned output can be (configurable in the request) either XML, JSON or PHP Serialize. We will use the default, XML.
 
 h2. config.yaml
 
