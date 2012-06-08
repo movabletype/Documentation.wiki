@@ -54,15 +54,15 @@ callbacks:
     MT::App::CMS::cms_post_save.entry: $MyPlugin17::MyPlugin17::Callbacks::post_save_entry
 </pre>
 
-h3. 解説
+h3. Commentary
 
-* プラグイン設定（システム）のテンプレートは @yahoo_japan_api_id_setting.tmpl@
-* プラグイン設定 @settings@
-** 設定名： @yahoo_japan_api_id@
-*** デフォルト値：（空）
-*** 表示：システム
-* コールバックのフックポイントは @MT::App::CMS::cms_post_save.entry@ ブログ記事の保存後
-** ハンドラは @$MyPlugin17::MyPlugin17::Callbacks::post_save_entry@
+* The plugin system-level setting template: @yahoo_japan_api_id_setting.tmpl@
+* The settings themselves under @settings@
+** Setting key: @yahoo_japan_api_id@
+*** Default value: empty
+*** Scope: System
+* Callback to be called right after an entry is saved in the CMS: @MT::App::CMS::cms_post_save.entry@
+** Callback handler: @$MyPlugin17::MyPlugin17::Callbacks::post_save_entry@
 
 h2. Callbacks.pm
 
@@ -111,14 +111,14 @@ sub post_save_entry {
 1;
 </pre>
 
-h3. 解説
+h3. Commentary
 
 <pre>
 package MyPlugin17::Callbacks;
 use strict;
 </pre>
 
-* パッケージ宣言と @use strict;@
+* package declaration and @use strict;@
 
 <pre>
 use constant YAHOO_API_URI => 'http://jlp.yahooapis.jp/KeyphraseService/V1/extract';
