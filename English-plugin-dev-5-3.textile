@@ -16,7 +16,7 @@ h1. +Developing Plugin connecting MT and Web API+
 
 h2. Specification
 
-* Can setup Yahoo! Japan Application ID from the configuration screen
+* Can setup an Yahoo! Japan Application ID in the configuration screen
 * When an entry is saved (POST SAVE) the following should happen:
 ** If api_id is not set, abort this callback
 ** Summarize the Title, body and "more text" fields of the entry, and submit them (with the api_id) to Yahoo! Japan's text scoring API
@@ -226,33 +226,13 @@ h1. +Plugin Download+
 
 h1. +Summary+
 
-今回の作例はいかがでしたでしょうか？外部Web APIと連携させる事でMTの機能がさらに強化できる事を分かって頂けたと思います。
+This is quite a simple example, yet the principle is the same when connecting to any other Web API.
 
-作例にはYahoo! JapanのAPIから応答が無かった場合や、XMLのパースに問題があった場合などの処理が入っていません。また、一度設定されたタグは編集によって本文などから削除されても自動的にタグ一覧からは削除されない、などの問題も残っています。外部Web APIとの連携は、そういった「エラー」が発生する事を前提にプログラムを行わないとブログ記事が保存できない、予期しないエラーが発生する、などの問題にもなります。今回は例という事でそこまで実装していませんが、プラグイン開発を行う際はそういった面もフォローして実装する事が必要になります。
+But please don't forget to check for errors. The API can one day stop responding. or return the answer in different format. Or return error. You should alway check that you are getting the right thing, and if not alert the user.
+Also, there are problem that are inherent in the plugin: once a tag was added, we don't remove it, even if the user changed the article and it no longer appear it in. When developing a plugin, you should consider this too.
 
-世界にはもっと多くのWeb APIが存在しています。そういったWeb APIを探して気に入ったら、プラグイン化してMTの機能拡張をしてみてはいかがでしょうか？
+But still, Web API give you the power of the internet. use it wisely!
 
-h1. +プラグイン開発ガイド インデックス+
+h1. +Navigation+
 
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# 外部Web APIとの連携
-# [[権限とロール|Japanese-plugin-dev-5-4]]
+[[Prev:Add and display a modal window|English-plugin-dev-5-2]] << [[Index|English-developer-guide]] >> [[Next:Permissions and Roles|English-plugin-dev-5-4]]
