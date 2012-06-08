@@ -159,21 +159,21 @@ sub post_save_entry {
     my $res = $ua->request($req);
 </pre>
 
-* @LWP::UserAgent@ と @HTTP::Request::Common@ の利用宣言
-* 「タイトル」「本文」「続き」を結合し、 @$text@ に代入
-* @%data@ に @$api_id@ と @$text@ を設定
-* POSTリクエストを @HTTP::Request::Common::POST@ で作成し、 @$req@ に代入
-* @LWP::UserAgent@ オブジェクトを @$ua@ として作成
-* リクエストを行い、結果を @$res@ に代入
+* We need the @LWP::UserAgent@ and @HTTP::Request::Common@ Perl modules for communicating with Yahoo!'s API
+* Combine the title, text and text-more fields to one variable @$text@
+* Preparing the data for sending: combining @$api_id@ and @$text@ into @%data@
+* Preparing the POST request: using @HTTP::Request::Common::POST@
+* And the use @LWP::UserAgent@ to send the request and receive the response @$res@
 
 <pre>
     require XML::Simple;
     my $results = XML::Simple::XMLin($res->content)->{'Result'};
 </pre>
 
-* @XML::Simple@ の利用宣言
-* リクエスト結果のコンテント（ @$res->content@ ）を @XML::Simple::XMLin()@ でパースし、 @Result@ 要素を取得
-** @$results@ に設定されるのは @Score@ と @Keyphrase@ を要素に持つハッシュの配列のリファレンス
+* We will use @XML::Simple@ to parse the response (not the best XML module out there, but it is sufficient for us here)
+* @XML::Simple@ supply a parsing function @XMLin@
+* The XML itself is in the response in the content function. (there are other things in the response, such as error code that we should really check that is OK, but we didn't. my bad.)
+* After the XML was parsed and XMLin returns a hashef, we are interested in the 'Result' sub-structure
 
 <pre>
     my @tags = ();
@@ -186,12 +186,12 @@ sub post_save_entry {
     return 1 unless @tags;
 </pre>
 
-* @@tags@ を追加するタグを設定する配列として準備
-* @foreach@ 文で @$results@ をループ処理
-* 処理対象の @$result@ を取得
-* @$score@ と @$keyphrase@ を @$result@ から取得
-* @$score@ が @TAG_SCORE (50)@ 以上であれば @@tags@ に @$keyphrase@ をpush
-* @@tags@ が空だったら処理を抜ける
+* @@tags@ - an array for the tag that we need to add
+* @foreach@ will loop over the @$results@
+* take individual @$result@ from the array
+* Extract @$score@ and @$keyphrase@ from the @$result@
+* if @$score@ is more then @TAG_SCORE (50)@ add the @$keyphrase@ to @@tags@
+* If @@tags@ is empty, exit from this callback. there are no phrases important enough
 
 <pre>
     $obj->add_tags(@tags);
@@ -199,13 +199,10 @@ sub post_save_entry {
         or die $obj->errstr;
 </pre>
 
-* ブログ記事オブジェクト（ @$obj@ ）の @add_tags@ 関数に @@tags@ を渡す
-** @add_tags@ 関数は渡されたタグの配列のうち、ブログ記事に設定されていないタグを設定
-* タグを改変したブログ記事オブジェクトを保存
+* Use the Entry object function, add_tags, to add these tags to @$obj@
+* Then, as we changed the entry object, we will save it
 
-このような処理により、タグを自動生成します。
-
-h1. +ファイルの配置+
+h1. +Directory Structure+
 
 <pre>
 $MT_DIR/
@@ -223,11 +220,11 @@ $MT_DIR/
          |＿ yahoo_japan_api_id_setting.tmpl
 </pre>
 
-h1. +プラグインダウンロード+
+h1. +Plugin Download+
 
 [[MyPlugin17.zip(3.21KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/MyPlugin17.zip]]
 
-h1. +まとめ+
+h1. +Summary+
 
 今回の作例はいかがでしたでしょうか？外部Web APIと連携させる事でMTの機能がさらに強化できる事を分かって頂けたと思います。
 
