@@ -125,8 +125,8 @@ use constant YAHOO_API_URI => 'http://jlp.yahooapis.jp/KeyphraseService/V1/extra
 use constant TAG_SCORE => 50;
 </pre>
 
-* YAHOO_API_URI : キーフレーズ抽出 API のエンドポイントのURIの定数宣言
-* TAG_SCORE : タグとして追加するスコアの下限の定数宣言
+* YAHOO_API_URI: Key phrase extraction API URL
+* TAG_SCORE: phrase with score about/equal to this, should be added as tag
 
 <pre>
 sub post_save_entry {
@@ -134,17 +134,17 @@ sub post_save_entry {
     my $plugin = MT->component('MyPlugin17');
 </pre>
 
-* ハンドラ関数の関数宣言
-* 引数（コールバック、アプリケーション情報、保存オブジェクト、保存前オブジェクト）
-* プラグインオブジェクトの取得（プラグイン：MyPlugin17）
+* Callback handler function declaration
+* Parameters: callback, MT app, the saved object, the original object (before the changes of this save were applied)
+* Getting the plugin object (we need it for the plugin configuration)
 
 <pre>
     my $api_id = $plugin->get_config_value('yahoo_japan_api_id', 'system');
     return 1 unless $api_id;
 </pre>
 
-* システムプラグイン設定から @yahoo_japan_api_id@ を @$api_id@ として取得
-* @yahoo_japan_api_id@ が設定されていない場合、処理を抜ける
+* get the @yahoo_japan_api_id@ config into @$api_id@
+* If @yahoo_japan_api_id@ is not set, stop the callback
 
 <pre>
     require LWP::UserAgent;
