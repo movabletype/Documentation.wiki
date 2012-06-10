@@ -55,4 +55,5 @@ h3(#theme). テーマ
 
 h2(#deployment). 環境構築
 
+* "mt.psgiの利用":http://www.movabletype.jp/documentation/developer/server/mtpsgi.html
 * "FastCGIのインストールと設定":http://www.movabletype.jp/documentation/developer/server/fastcgi.html
