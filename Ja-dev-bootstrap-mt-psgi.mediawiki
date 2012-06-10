@@ -1,7 +1,7 @@
 = 必要要件 =
 mt.psgiを動作させるためには、Plack/PSGI関連の多くのモジュールが必要となります。Task::Plack(関連モジュールを一括インストールするためのCPANモジュール)などを利用して、Plackの動作環境を整えてください。
 
-    # cpanm Task::Plack
+ # cpanm Task::Plack
 
 また、XMLRPCサーバー(mt-xmlrpc.cgi)の動作にはXMLRPC::Transport::HTTP::Plackモジュールが必要になります。
 
