@@ -1,78 +1,71 @@
 h1. Permissions and Roles
 
-h1. +はじめに+
+Movable Type have a robust permission and roles system, making it possible for big companies to give each employee the exact permission that he needs.
 
-Movable Typeの運用や開発を行っていると権限とロールについて考える場面が出てきます。
+A permission if a specific thing that you are allowed to do: publish entry, for example. a role is a predefined title for a bunch of permissions - such as author. 
 
-今回はこの権限とロールについて解説します。
+h1. +Examples+
 
-h1. +権限とロールとは？+
+Lets look on some of the permissions and roles that Movable Type comes with by default
 
-権限とロールを考えるには、いくつかパターンがあります。
+* System Permissions
+** For granting a user system permission, go to "System Overview" - "Users" - "Manage" -> click on the user name, and in the bottom of the page you will see "System Permissions"
+** There are six system permissions there:
+*** System Administrator
+*** Create Websites
+*** Create Blogs
+*** Manage Templates
+*** Manage Plugins
+*** View System Activity Log
+** Typically, these permissions are not given to an ordinary user, but only for site managers
+** There is a reference document, (mt_5_privileges.xls) where the exact affect of each permission is listed
 
-* システム権限
-** 各ユーザに割り振られたシステム権限で、「システムメニュー」＞「ユーザー」＞「一覧」＞「（ユーザー名）」＞「システム権限」
-** これらは管理画面、特にシステムに関係する権限で、以下の６つがあります
-*** システム管理者
-*** ウェブサイトの作成
-*** ブログの作成
-*** テンプレートの管理
-*** プラグインの管理
-*** システムログの閲覧
-** これらは通常、普通のユーザーに割り当てられず、管理者やサイトのマネージメントをするユーザーを対象に割り振る権限です
-** 参考資料（mt_5_privileges.xls）の「system.privileges」シートに詳細が書かれています
-
-* ブログ権限
-** 各ロールに割り振られた権限で対応表は参考資料（mt_5_privileges.xls）の「ロールと権限」シートに書かれています
-** ブログ権限は大項目５項目、小項目２３項目に分かれています
-*** 管理
-**** ウェブサイトと所属ブログの管理
-**** ウェブサイトの管理
-**** ブログの管理
-**** 設定の変更
-**** カテゴリの管理
+* Blog Permissions
+** Here too, you can consult mt_5_privileges.xls for the exact meaning of each permission
+** There are 23 permissions, divided to 5 categories
+*** Management
+**** Web site and associated blogs management 
+**** Web site management
+**** Blog management
+**** Configuration changes
+**** Manage Categories
 **** アドレス帳の管理
-**** タグの管理
-**** ユーザーの管理
-**** 公開パスの設定
-**** ログの閲覧
-*** 作成と公開
-**** 記事の作成
-**** 記事の公開
-**** 通知の送信
-**** すべてのブログ記事の編集
-**** ウェブページの管理
-**** サイトを再構築
-*** デザインする
-**** テンプレートの管理
-**** テーマの管理
-*** アイテム
-**** ファイルアップロード
-**** 画像に関する既定値の設定
-**** アイテムの管理
-*** コメント投稿
-**** コメントの投稿
-**** コメント/トラックバックの管理
-** 参考資料（mt_5_privileges.xls）の「blog.privileges」シートに詳細が書かれています
+**** Managing the tags
+**** Managing Users
+**** Set up the public URL path
+**** View the log
+*** Creating and Publishing
+**** Creating an Entry
+**** Publish Entries
+**** Sending Notifications / sharing
+**** Edit all blog posts
+**** Web pages Management
+**** Site rebuild
+*** Design
+**** Manage Templates
+**** Manage Themes
+*** Assets
+**** File upload
+**** Inline image's default setting
+**** Manage Assets
+*** Comments
+**** Posting a comment
+**** Manage comments and backtracks
 
-* ロール
-** ブログ権限の組み合わせでロールは構成されています
-** 設定されたロールにより、ユーザーのアクセスに制限がかかります
-** 初期状態でロールに割り振られる権限の対応表は参考資料（mt_5_privileges.xls）の「ロールと権限」シートに書かれています
-** 初期状態のロールは以下の９個があります
-*** ウェブサイト管理者
-*** ウェブマスター
-*** コメント投稿者
-*** デザイナ
-*** ブログ管理者
-*** モデレータ
-*** ユーザー
-*** ライター
-*** 編集者
-** 「システムメニュー」＞「設定」＞「権限」＞「権限を付与」から、各ユーザーにサイト、ブログのロールを設定できます
-** 「システムメニュー」＞「設定」＞「ロール」＞「新しいロールを作成」から、ブログ権限を組み合わせて新しいロールを作成できます
-
-これらのシステム権限、ブログ権限、ロールをユーザーに割り当てる事によりユーザーの挙動を制御します。
+* Roles
+** Rules are a combination of blog permissions, given to a user so he will be able to perform his designated tasks
+** By default, the following roles exists in Movable Type:
+*** Website administrator
+*** Webmaster
+*** Commenter
+*** Designer
+*** Blog administrator
+*** Moderator
+*** Contributor 
+*** Author
+*** Editor
+** You can create new roles: "System Overview" - "Settings" - "Roles" - "Create Role"
+** Assigning a role to a user: "System Overview" - "Settings" - "Permissions" - "Grant Permission"
 
 h1. +権限の詳細+
 
