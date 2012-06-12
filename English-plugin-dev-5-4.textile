@@ -67,21 +67,20 @@ Lets look on some of the permissions and roles that Movable Type comes with by d
 ** You can create new roles: "System Overview" - "Settings" - "Roles" - "Create Role"
 ** Assigning a role to a user: "System Overview" - "Settings" - "Permissions" - "Grant Permission"
 
-h1. +権限の詳細+
+h1. +Permission Details+
 
-上で説明した権限には、さらに詳細に権限が分かれています。
+Lets dive into the permission handing and handling
 
-h2. 詳細権限のマトリックス
+h2. The Permission Matrix
 
-参考資料の「system.privileges」「blog.privileges」に権限と詳細権限のマトリックスが記載されています。
+There is a matrix of permission, where one permission imply other permissions.
+For example, if we look on "blog.manage_member_blogs" permission, the system automatically enable for this user the "access_to_asset_list" permission, because otherwise he won't be able to do his work correctly.
 
-例えば「ウェブサイトと所属ブログの管理（blog.manage_member_blogs）」には「access_to_asset_list」という詳細権限が付与されていますが、これはアイテムのリスト画面を表示するのに必要な権限です。
+These permission-relations are listed inside the Perl module @MT::Core@
 
-こういった内容が、MT::Coreモジュールの中に記載されています。
+h2. Opening the MT::Core module
 
-h2. MT::Coreモジュールを紐解く
-
-MT::Coreモジュール（$MT_DIR/lib/MT/Core.pm）の @load_core_permissions@ 関数に権限と詳細権限についての記述があります。
+Inside MT::Core ($MT_DIR/lib/MT/Core.pm) in the @load_core_permissions@ function, there is the definition of the permissions
 
 <pre>
 sub load_core_permissions {
@@ -100,17 +99,17 @@ sub load_core_permissions {
                 'remove_user_assoc'             => 1,
             },
         },
-（後略）
+... snip ...
 </pre>
 
-ここから以下の事が分かります。
+In this snippet, you can see the following:
 
-* 権限名： @blog.administer_website@
-** グループ： @blog_admin@ （管理）
-** 親権限： @blog.administer_blog@
-** 表示名： @Manage Website@ （ウェブサイトの管理）
-** 表示順： @200@
-** 詳細権限（追加）
+* Permission name: @blog.administer_website@
+** Permission Category (gourp): @blog_admin@ (management)
+** Parent Permission: @blog.administer_blog@ (user with this permission can do anything that blog administrator can do)
+** Display name: @Manage Website@
+** Sort order: @200@ (when displaying listing of permissions)
+** User with this permission can also do:
 *** @save_all_settings_for_website@
 *** @access_to_website_list@
 *** @administer_website@
