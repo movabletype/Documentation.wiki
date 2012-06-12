@@ -117,41 +117,16 @@ In this snippet, you can see the following:
 *** @delete_website@
 *** @remove_user_assoc@
 
-これらを表にしたのが、参考資料の「system.privileges」と「blog.privileges」です。
+Each operation in MT is associated with one of these permissions. For example for how to embed it into a plugin, see [[Modifying the management screen menu|English-plugin-dev-4-4]], where the tools menu changed to require @administer@ permission
 
-こういった詳細権限に基づいてMTは動作します。例を挙げると「 [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]] 」で「ツール」メニューを @administer@ 権限を持った人間にのみ開放するといった場合に利用します。
-
-h1. +参考資料ダウンロード+
+h1. +Download Reference material+
 
 [[mt_5_privileges.xls(78.00KB)|https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/files/mt_5_privileges.xls]]
 
-h1. +まとめ+
+h1. +Summary+
 
-権限はコードに記載されているため可視性は悪いですが、考え方と読み方さえ解れば簡単に理解できます。
+For your plugin operation, please choose carefully the required permission. Also, choose carefully which permission you are giving to which user. Thanks.
 
-参考資料も見ながら理解を深めて下さい。
+h1. +Navigation+
 
-h1. +プラグイン開発ガイド インデックス+
-
-# [[プラグイン開発のためのファーストステップ|Japanese-plugin-dev-1-1]]
-# [[レジストリ、YAMLについて|Japanese-plugin-dev-1-2]]
-# [[環境変数について|Japanese-plugin-dev-1-3]]
-# [[プラグインのローカライゼーションについて|Japanese-plugin-dev-1-4]]
-# [[テストドリブンでのプラグインの開発について|Japanese-plugin-dev-1-5]]
-# [[グローバル・モディファイアプラグインの開発について|Japanese-plugin-dev-1-6]]
-# [[ファンクションタグ プラグインの開発について|Japanese-plugin-dev-2-1]]
-# [[ブロックタグ プラグインの開発について|Japanese-plugin-dev-2-2]]
-# [[コンディショナルタグ プラグインの開発について|Japanese-plugin-dev-2-3]]
-# [[プラグインのデバッグ|Japanese-plugin-dev-2-4]]
-# [[プラグインの設定方法|Japanese-plugin-dev-3-1]]
-# [[コールバックとフックポイント|Japanese-plugin-dev-3-2]]
-# [[スケジュールタスクの開発|Japanese-plugin-dev-3-3]]
-# [[MTオブジェクトの利用方法|Japanese-plugin-dev-3-4]]
-# [[独自オブジェクトの作成|Japanese-plugin-dev-4-1]]
-# [[新規アプリケーションの作成|Japanese-plugin-dev-4-2]]
-# [[Transformerプラグインの開発|Japanese-plugin-dev-4-3]]
-# [[管理画面のメニュー修正|Japanese-plugin-dev-4-4]]
-# [[リストアクションの追加|Japanese-plugin-dev-5-1]]
-# [[動作モードの追加とモーダルウィンドウの表示|Japanese-plugin-dev-5-2]]
-# [[外部Web APIとの連携|Japanese-plugin-dev-5-3]]
-# 権限とロール
+[[Prev:Cooperation with external Web API|English-plugin-dev-5-3]] << [[Index|English-developer-guide]]
