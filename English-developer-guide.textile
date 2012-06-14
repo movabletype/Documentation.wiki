@@ -45,3 +45,7 @@ h2. Miscellaneous Tips
 * [[Developers Recipe]]
 * [[How to report your issue and feedback]]
 * [[SpamLookup]]
+
+h2. Deployment
+
+* [[Using mt.psgi|En-dev-bootstrap-mt-psgi]]
