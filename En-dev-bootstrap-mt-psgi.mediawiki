@@ -1,14 +1,18 @@
-= 必要要件 =
-mt.psgiを動作させるためには、Plack/PSGI関連の多くのモジュールが必要となります。Task::Plack(関連モジュールを一括インストールするためのCPANモジュール)などを利用して、Plackの動作環境を整えてください。
+= Requirements =
+To get MT up-and-running over PSGI using @mt.psgi@, we need a couple of related Plack / PSGI Perl modules. 
+Luckily, someone already did the hard work for us, and collected them all under Task::Plack, and all you need is to install it on the machine. Use your CPAN shell, or if you have cpanm installed: 
 
  # cpanm Task::Plack
 
-また、XMLRPCサーバー(mt-xmlrpc.cgi)の動作にはXMLRPC::Transport::HTTP::Plackモジュールが必要になります。
+Also, for XMLRPC (mt-xmlrpc.cgi) we need the @XMLRPC::Transport::HTTP::Plack@ Perl module. Please install it too.
 
-== 推奨PSGIサーバ ==
-mt.psgiは、<a href="http://search.cpan.org/~miyagawa/Starman/">Starman</a>をリファレンス環境として開発がすすめられています。Starman(もしくは同等のprefork型PSGIサーバ)で安定した動作が期待できる一方、plackupのような一部のPSGIサーバでは、未修正の既知の問題が存在します。
+== Recommended PSGI Servers ==
+mt.psgi is developed on <a href="http://search.cpan.org/~miyagawa/Starman/">Starman</a> as it is easy to make changes and see their effect immediately, so Starman is our reference environment. 
+For production environment, we recommend either Starman (using prefork server type) or plackup are expected to give production level of service.
 
-=== 内部HTTPリクエストでのデッドロック ===
+=== Internal Deadlock on HTTP Request ===
+The @plackup@ server is fast, light and easy to use, but it have one problematic feature: it handles requests sequentially, and not in parallel.
+
 plackupはリクエストを順次処理するシンプルなwebサーバ実装であるため、例えば内部のブログ記事に対するトラックバックを送信した場合などに、以下のようにデッドロックが発生します。
 * 送信側のプログラムコードでは、トラックバックのリクエストに対するレスポンスが帰ってくるまで処理がブロッキングされる
 * (同一スレッドで処理待ちとなる）トラックバック受信側は、送信側の処理が完了するまで、リクエストの処理が開始されない
