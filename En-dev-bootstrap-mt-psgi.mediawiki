@@ -1,22 +1,25 @@
 = Requirements =
-To get MT up-and-running over PSGI using @mt.psgi@, we need a couple of related Plack / PSGI Perl modules. 
+To get MT up-and-running over PSGI using mt.psgi, we need a couple of related Plack / PSGI Perl modules. 
+
 Luckily, someone already did the hard work for us, and collected them all under Task::Plack, and all you need is to install it on the machine. Use your CPAN shell, or if you have cpanm installed: 
 
  # cpanm Task::Plack
 
-Also, for XMLRPC (mt-xmlrpc.cgi) we need the @XMLRPC::Transport::HTTP::Plack@ Perl module. Please install it too.
+Also, for XMLRPC (mt-xmlrpc.cgi) we need the XMLRPC::Transport::HTTP::Plack Perl module. Please install it too.
 
 == Recommended PSGI Servers ==
 mt.psgi is developed on <a href="http://search.cpan.org/~miyagawa/Starman/">Starman</a> as it is easy to make changes and see their effect immediately, so Starman is our reference environment. 
+
 For production environment, we recommend either Starman (using prefork server type) or plackup are expected to give production level of service.
 
 === Internal Deadlock on HTTP Request ===
-The @plackup@ server is fast, light and easy to use, but it have one problematic feature: it handles requests sequentially, and not in parallel.
+The plackup server is fast, light and easy to use, but it have one problematic feature: it handles requests sequentially, and not in parallel.
 
-plackupはリクエストを順次処理するシンプルなwebサーバ実装であるため、例えば内部のブログ記事に対するトラックバックを送信した場合などに、以下のようにデッドロックが発生します。
-* 送信側のプログラムコードでは、トラックバックのリクエストに対するレスポンスが帰ってくるまで処理がブロッキングされる
-* (同一スレッドで処理待ちとなる）トラックバック受信側は、送信側の処理が完了するまで、リクエストの処理が開始されない
-現在のところ、この問題に対処する予定はありません。また、トラックバック以外の機能でも同様の問題が発生する可能性は考えられます。本番環境では、prefork型など、並列処理が可能なサーバの利用を推奨します。
+While this is generally OK, there is one case, with Trackbacks, it can cause deadlocks. for example:
+* If you can making a Trackback between two blogs that are hosted on the same installation
+* The TB making operation is trying to access the second blog's response
+* But the second blog can not response, because the server is busy with *making* the request
+Currently there is no workaround for this, and no resolution is planned. We advise that for systems where trackbacks are enabled, use a parallel or preforking server for production
 
 = 必要な設定 =
 
