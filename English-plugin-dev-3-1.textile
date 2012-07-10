@@ -332,6 +332,28 @@ Settings combination map:
 
 Notice that blog settings are overriding the system-level settings. Of course, it is also possible to make the plugin prefer the system-level settings, but this is very rare and special notice in this case is in order.
 
+h1. +Developing Dynamic Setting tab+
+
+The method that was presented above is pretty simple: Plain template, with MT populates the values and saving changes.
+But what if you need to dynamically change it? populate dynamic values?
+
+We don't have to use a plain file for the setting - we can have a callback. in the config.yaml put:
+
+<pre>
+blog_config_template: 
+    code: $Plugin::module::handler
+</pre>
+
+And that callback will be called with the following parameters:
+
+<pre>
+my ($plugin, $params, $scope) = @_;
+</pre>
+
+The return value of the function will be used as a template for the settings tab, and the @$params@ hashref will be used as variables for the template. You can either return the template text, or a MT::Template object.
+
+For loading a template from the plugin tmpl directory, use: @return $plugin->load_tmpl("filename.tmpl");@
+
 h1. +Summery+
 
 Of course, it is possible to config your plugin using environment variable, and bypass the whole configurtion screen stuff. However, once you have users and each have his own special configuration, using configuration screens is better.
