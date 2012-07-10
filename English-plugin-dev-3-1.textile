@@ -354,6 +354,21 @@ The return value of the function will be used as a template for the settings tab
 
 For loading a template from the plugin tmpl directory, use: @return $plugin->load_tmpl("filename.tmpl");@
 
+After the settings are saved, the following callback is called: (starting MT 5.12)
+
+<pre>
+callbacks:
+    save_config_filter.PluginID: $Plugin::Module::handler
+</pre>
+
+With parameters:
+
+<pre>
+    my ( $cb, $plugin, $data ) = @_;
+</pre>
+
+This is a filter callback - meaning that you need to either return 1 to accept the settings, or @$plugin->error('...')@ to reject them.
+
 h1. +Summery+
 
 Of course, it is possible to config your plugin using environment variable, and bypass the whole configurtion screen stuff. However, once you have users and each have his own special configuration, using configuration screens is better.
