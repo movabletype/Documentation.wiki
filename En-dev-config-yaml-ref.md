@@ -60,6 +60,9 @@ tags:
 # Plugin Configuration
 # these templates will be displayed in the plugin screen, in blog and system context
 blog_config_template: blog_config_template.tmpl
+# other option
+blog_config_template: 
+   code: $Plugin::Module::Handler
 system_config_template: sys_config_template.tmpl
 settings:
   rebuild_for_action_stream_events:
