@@ -1,0 +1,231 @@
+h1. The expansion of Movable Type’s Rich Text Editor
+
+One of the updates to Movable Type 5.2 is the adoption of [[TinyMCE|http://www.tinymce.com/]] as the backbone for the newly refurbished Rich Text Editor. Coinciding with this change, the Rich Text Editor’s API has also been refurbished and among other things now has the capability of handling plug-ins.
+
+One of the plug-ins supported by TinyMCE is [[TableFeatureForTinyMCE|https://github.com/movabletype/mt-plugin-table-feature-for-tinymce]], which allows the user to add custom buttons to a table. Let’s examine this plug-in as an introduction to some of the new capabilities of the Rich Text Editor.
+
+
+h2. The new Rich Text Editor’s API
+
+Before diving into the world of plug-in creation, we need to back up a little and cover some basics of the Rich Text Editor itself.
+
+
+h3. Rich Text Editor basics
+
+TinyMCE exists as both the default rich text editor for Movable Type as well as a plug-in. Thus the related files are located in <code>plugins/TinyMCE</code> and <code>mt-static/plugins/TinyMCE</code>.
+
+Below are the contents for <code>plugins/TinyMCE/config.yaml</code>:
+
+
+<pre>
+id: TinyMCE
+name: TinyMCE
+version: 1
+author_link: http://www.movabletype.org/
+author_name: Six Apart, Ltd.
+description: <MT_TRANS phrase="Default WYSIWYG editor.">
+
+editors:
+    tinymce:
+        label: TinyMCE
+        template: editor.tmpl
+</pre>
+
+
+Up until Movable Type 5.1, the “<code>richtext_editors</code>” key specified the rich text editor within the API.
+From version 5.2, however, this key has been changed to “<code>editors</code>”.
+
+If you write <code>template: editor.tmpl</code>, like the example above, 
+<code>plugins/TinyMCE/tmpl/editor.tmpl</code> will be used in the editing screen. Although we will not go into the specifics of the template at this time, for now just understand that this is how we call TinyMCE.
+
+
+h3. Expanding the Rich Text Editor
+
+When expanding the Rich Text Editor, add  the <code>extension:</code> key after <code>editors: tinymce:</code> and specify the template’s name.
+
+Concerning TableFeatureForTinyMCE, make sure this file <code>plugins/TableFeatureForTinyMCE/config.yaml</code> contains the specifics listed below:
+
+
+<pre>
+id: TableFeatureForTinyMCE
+name: TableFeatureForTinyMCE
+version: 1.01
+author_link: http://www.movabletype.org/
+author_name: Six Apart, Ltd.
+description: <MT_TRANS phrase="Add table feature for TinyMCE.">
+
+editors:
+    tinymce:
+        extension: extension.tmpl
+</pre>
+
+
+If the instructions are written correctly, <code>plugins/TableFeatureForTinyMCE/tmpl/extension.tmpl</code> will be called. In this case, <code>extension.tmpl</code> will always be called before TinyMCE’s <code>editor.tmpl</code>, so you don’t need to worry about whether or not <code>editor.tmpl</code> will be used before <code>extension.tmpl</code>.
+
+Below is the content of <code>extension.tmpl</code>: 
+
+
+<pre>
+<mt:setvarblock name="js_include" append="1">
+<script type="text/javascript" src="<mt:var name="static_uri">plugins/TableFeatureForTinyMCE/extension.js"></script>
+</mt:setvarblock>
+<mt:setvarblock name="html_head" append="1">
+<link rel="stylesheet" href="<mt:var name="static_uri">plugins/TableFeatureForTinyMCE/skin/ui.css" type="text/css" />
+</mt:setvarblock>
+</pre>
+
+
+In many cases, JavaScript and CSS files will be inserted as their own template. With TabelFeatureForTinyMCE,  the template uses files installed under the <code>mt-static/plugins/TableFeatureForTinyMCE</code> directory. However, in the case of a very simple plug-in, JavaScript and CSS can be written directly into the template itself.
+
+
+h2. Expanding TinyMCE
+
+We can now move onto expanding TinyMCE.
+
+
+h3. Expanding through TableFeatureForTinyMCE
+
+When <code>plugins/TinyMCE/tmpl/editor.tmpl</code> is called, TinyMCE is not applied to the text area. This then gives you the ability to change various options via the  <code>plugins/TableFeatureForTinyMCE/tmpl/extension.tmpl</code> file.
+
+Listed below are four options that can be changed via TableFeatureForTinyMCE:
+
+
+* add table plug-in (table plugin is included in TinyMCE package)
+* add CSS for the editing screen (includes table element styles)
+* add table related buttons
+* specify the size of table related dialogue
+
+
+In MT’s TinyMCE, optional configurations are written in <code>MT.editor.TinyMCE.config</code>. In this case, the TableFetureForTinyMCE expansion writes its configuration in <code>mt-static/plugins/TableFeatureForTinyMCE/extension.js</code>:
+
+
+<pre>
+(function($) {
+
+var config   = MT.Editor.TinyMCE.config;
+var base_url = StaticURI + 'plugins/TableFeatureForTinyMCE/';
+var buttons  =
+    (config.plugin_mt_wysiwyg_buttons3 || '') + ',tablecontrols,|,visualaid';
+
+$.extend(config, {
+    plugins: config.plugins + ',table',
+    content_css: config.content_css + ',' + base_url + 'skin/content.css',
+    plugin_mt_wysiwyg_buttons3: buttons
+});
+
+$.extend(config.plugin_mt_inlinepopups_window_sizes, {
+    'table/table.htm': {
+        width: 600,
+        height: 300
+    },
+    'table/row.htm': {
+        width: 450,
+        height: 300
+    },
+    'table/cell.htm': {
+        width: 450,
+        height: 300
+    },
+    'table/merge_cells.htm': {
+        width: 250,
+        height: 140
+    }
+});
+
+})(jQuery);
+</pre>
+
+
+Additional plug-ins, CSS and buttons are located within lines 8 ~ 12.
+
+
+<pre>
+$.extend(config, {
+    plugins: config.plugins + ',table',
+    content_css: config.content_css + ',' + base_url + 'skin/content.css',
+    plugin_mt_wysiwyg_buttons3: buttons
+});
+</pre>
+
+
+Optional settings for the dialogue window size are located between lines 14 ~ 31. Note that this is an expanded feature by the <code>mt_inlinepopups</code> plugin, not a default feature of TinyMCE. Because we will not go into detail on <code>mt_inlinepopups</code> at this time, please view the code as an example of how expansions can work.
+
+
+<pre>
+$.extend(config.plugin_mt_inlinepopups_window_sizes, {
+    ....
+});
+</pre>
+
+
+h3. Additional setting changes for TinyMCE
+
+In TableFeatureForTinyMCE, the configuration code looks a bit longer because of dialogue window settings. However, it is possible to shorten the code without losing any of the effects.
+
+Within the TinyMCE set-up manual, you will notice that there are many adjustable settings. An example of one such setting is listed below:
+
+
+<pre>
+tinyMCE.init({
+    accessibility_warnings : true
+});
+</pre>
+
+
+The code written above produces exactly the same effect as the code written below:
+
+
+<pre>
+(function($) {
+
+var config = MT.Editor.TinyMCE.config;
+$.extend(config, {
+    accessibility_warnings : true
+});
+
+})(jQuery);
+</pre>
+
+
+h3. Customizing the TinyMCE UI
+
+In TableFeatureForTinyMCE, <code>mt-static/plugins/TableFeatureForTinyMCE/skin/ui.css</code> is loaded in <code>extension.tmpl</code> and is used to indicate button images for use within a table. Below is the content of <code>ui.css</code>:
+
+
+<pre>
+.mtSkin span.mce_table,
+.mtSkin span.mce_row_props,
+.mtSkin span.mce_cell_props,
+.mtSkin span.mce_row_before,
+.mtSkin span.mce_row_after,
+.mtSkin span.mce_delete_row,
+.mtSkin span.mce_col_before,
+.mtSkin span.mce_col_after,
+.mtSkin span.mce_delete_col,
+.mtSkin span.mce_split_cells,
+.mtSkin span.mce_merge_cells,
+.mtSkin span.mce_visualaid {
+    background: transparent url(./img/icons.png) no-repeat top left;
+}
+
+.mtSkin span.mce_table { background-position: 0 0; }
+.mtSkin span.mce_row_props { background-position: -50px 0; }
+.mtSkin span.mce_cell_props { background-position: -100px 0; }
+.mtSkin span.mce_row_before { background-position: -150px 0; }
+.mtSkin span.mce_row_after { background-position: -200px 0; }
+.mtSkin span.mce_delete_row { background-position: -250px 0; }
+.mtSkin span.mce_col_before { background-position: -300px 0; }
+.mtSkin span.mce_col_after { background-position: -350px 0; }
+.mtSkin span.mce_delete_col { background-position: -400px 0; }
+.mtSkin span.mce_split_cells { background-position: -450px 0; }
+.mtSkin span.mce_merge_cells { background-position: -500px 0; }
+.mtSkin span.mce_visualaid { background-position: -550px 0; }
+</pre>
+
+
+By using TinyMCE via Movable Type, a customized skin named “<code>mt</code>” can be loaded. The “<code>mtSkin</code>” class is then applied as a parent element of the editor. The CSS of this customized skin can be found at <code>mt-static/plugins/TinyMCE/tiny_mce/themes/advanced/skins/mt/ui.css</code>.
+Please reference this CSS file if you wish to customize the editor’s UI.
+
+The sample plug-in referenced in this article can be downloaded from the link below. 
+
+* [[TableFeatureForTinyMCE (Git)|https://github.com/movabletype/mt-plugin-table-feature-for-tinymce]]
