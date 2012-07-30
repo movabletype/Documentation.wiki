@@ -9,7 +9,7 @@ Movable Type 5.2 ではデフォルトのリッチテキストエディタとし
 
 
 === リッチテキストエディタの本体 ===
-デフォルトのエディタである TinyMCE は MT 本体の一部であると同時に独立したプラグインでもあるので、ファイルは <cide>plugins/TinyMCE</code> と <code>mt-static/plugins/TinyMCE</code> の中に入っています。
+デフォルトのエディタである TinyMCE は MT 本体の一部であると同時に独立したプラグインでもあるので、ファイルは <code>plugins/TinyMCE</code> と <code>mt-static/plugins/TinyMCE</code> の中に入っています。
 
 プラグインの設定ファイルである <code>plugins/TinyMCE/config.yaml</code> の内容は以下の通りです。
 
@@ -17,10 +17,10 @@ Movable Type 5.2 ではデフォルトのリッチテキストエディタとし
  id: TinyMCE
  name: TinyMCE
  version: 1
- author_link: <nowiki>http://www.movabletype.org/</nowiki>
+ author_link: http://www.movabletype.org/
  author_name: Six Apart, Ltd.
- description: &#60;MT_TRANS phrase=&#34;Default WYSIWYG editor.&#34;&#62;
-
+ description: <MT_TRANS phrase="Default WYSIWYG editor.">
+ 
  editors:
      tinymce:
          label: TinyMCE
@@ -41,13 +41,13 @@ TableFeatureForTinyMCE では <code>plugins/TableFeatureForTinyMCE/config.yaml</
  id: TableFeatureForTinyMCE
  name: TableFeatureForTinyMCE
  version: 1.01
- author_link: <nowiki>http://www.movabletype.org/</nowiki>
+ author_link: http://www.movabletype.org/
  author_name: Six Apart, Ltd.
- description: &#60;MT_TRANS phrase=&#34;Add table feature for TinyMCE.&#34;&#62;
+ description: <MT_TRANS phrase="Add table feature for TinyMCE.">
  l10n_lexicon:
      ja:
-         Add table feature for TinyMCE.: &#34;TinyMCEのテーブル機能拡張&#34;
-
+         Add table feature for TinyMCE.: "TinyMCEのテーブル機能拡張"
+ 
  editors:
      tinymce:
          extension: extension.tmpl
@@ -74,7 +74,7 @@ TableFeatureForTinyMCE では <code>plugins/TableFeatureForTinyMCE/config.yaml</
 
 
 === TableFeatureForTinyMCE で行われている拡張 ===
-<code>plugins/TinyMCE/tmpl/editor.tmpl<code> が読み込まれた段階では、まだ TinyMCE はテキストエリアに適用されていないので、後から読み込まれる <code>plugins/TableFeatureForTinyMCE/tmpl/extension.tmpl</code> で適用時のオプションの変更などが可能です。
+<code>plugins/TinyMCE/tmpl/editor.tmpl</code> が読み込まれた段階では、まだ TinyMCE はテキストエリアに適用されていないので、後から読み込まれる <code>plugins/TableFeatureForTinyMCE/tmpl/extension.tmpl</code> で適用時のオプションの変更などが可能です。
 
 TableFeatureForTinyMCE で変更しているオプションは以下の4点です。
 
@@ -119,6 +119,8 @@ MT 上の TinyMCE ではオプションを <code>MT.Editor.TinyMCE.config</code>
          height: 140
      }
  });
+ 
+ })(jQuery);
 
 
 プラグイン、CSS、ボタンの追加は8〜12行目で、既存の設定内容に追加しています。
