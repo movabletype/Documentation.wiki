@@ -1,5 +1,3 @@
-h1. Movable Type 5.2 のリッチテキストエディタを拡張する
-
 Movable Type 5.2 ではデフォルトのリッチテキストエディタとして [[TinyMCE|http://www.tinymce.com/]] が採用されています。また 5.2 ではリッチテキストエディタに関するAPIの仕様も新しくなっており、プラグインで拡張するための仕組みも導入されています。
 
 本記事では、デフォルトのエディタである TinyMCE を拡張してテーブル関連のボタンを追加するプラグイン、[[TableFeatureForTinyMCE|https://github.com/movabletype/mt-plugin-table-feature-for-tinymce]] を例にして、基本的な拡張の手順をご紹介します。
