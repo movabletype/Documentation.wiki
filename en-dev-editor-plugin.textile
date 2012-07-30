@@ -229,3 +229,5 @@ Please reference this CSS file if you wish to customize the editor’s UI.
 The sample plug-in referenced in this article can be downloaded from the link below. 
 
 * [[TableFeatureForTinyMCE (Git)|https://github.com/movabletype/mt-plugin-table-feature-for-tinymce]]
+* [[TableFeatureForTinyMCE-1.02.tar.gz|https://github.com/movabletype/Documentation/raw/master/assets/editor-plugin-dev/file/TableFeatureForTinyMCE-1.02.tar.gz]]
+* [[TableFeatureForTinyMCE-1.02.zip|https://github.com/movabletype/Documentation/raw/master/assets/editor-plugin-dev/file/TableFeatureForTinyMCE-1.02.zip]]
