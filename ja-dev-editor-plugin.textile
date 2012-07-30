@@ -219,4 +219,6 @@ MT 上の TinyMCE では <code>mt</code> というカスタマイズしたスキ
 
 このドキュメントで作成したサンプルプラグインは以下のリンクよりダウンロードできます。
 
-* [[Table Feature For TinyMCE (Git)|https://github.com/movabletype/mt-plugin-table-feature-for-tinymce]]
+* [[TableFeatureForTinyMCE (Git)|https://github.com/movabletype/mt-plugin-table-feature-for-tinymce]]
+* [[TableFeatureForTinyMCE-1.02.tar.gz|https://github.com/movabletype/Documentation/raw/master/assets/editor-plugin-dev/file/TableFeatureForTinyMCE-1.02.tar.gz]]
+* [[TableFeatureForTinyMCE-1.02.zip|https://github.com/movabletype/Documentation/raw/master/assets/editor-plugin-dev/file/TableFeatureForTinyMCE-1.02.zip]]
