@@ -21,7 +21,7 @@ name: TinyMCE
 version: 1
 author_link: <nowiki>http://www.movabletype.org/</nowiki>
 author_name: Six Apart, Ltd.
-description: &#60;MT_TRANS phrase=&#34;Default WYSIWYG editor.&#34;&#62;
+description: <MT_TRANS phrase="Default WYSIWYG editor.">
 
 editors:
     tinymce:
@@ -46,12 +46,12 @@ TableFeatureForTinyMCE では <code>plugins/TableFeatureForTinyMCE/config.yaml</
 id: TableFeatureForTinyMCE
 name: TableFeatureForTinyMCE
 version: 1.01
-author_link: <nowiki>http://www.movabletype.org/</nowiki>
+author_link: http://www.movabletype.org/
 author_name: Six Apart, Ltd.
-description: &#60;MT_TRANS phrase=&#34;Add table feature for TinyMCE.&#34;&#62;
+description: <MT_TRANS phrase="Add table feature for TinyMCE.">
 l10n_lexicon:
     ja:
-        Add table feature for TinyMCE.: &#34;TinyMCEのテーブル機能拡張&#34;
+        Add table feature for TinyMCE.: "TinyMCEのテーブル機能拡張"
 
 editors:
     tinymce:
