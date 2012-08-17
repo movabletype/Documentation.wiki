@@ -15,6 +15,12 @@ mt.psgi is developed on <a href="http://search.cpan.org/~miyagawa/Starman/">Star
 
 For production environment, we recommend either Starman (using prefork server type) or plackup are expected to give production level of service.
 
+=== Setting MT_HOME Environment Variable ===
+
+Whenever running MT, MT always assumes that either the current directory is the root directory of the MT installation, or failing that, MT_HOME is pointing to MT's installation
+
+Apache usually 'cd' to the script directory before running the scripts. The PSGI servers do not. so either set MT_HOME or manually 'cd' to the correct directory before running plackup / starman 
+
 === Internal Deadlock on HTTP Request ===
 The plackup server is fast, light and easy to use, but it have one problematic feature: it handles requests sequentially, and not in parallel.
 
