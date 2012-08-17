@@ -4,8 +4,11 @@ To get MT up-and-running over PSGI using mt.psgi, we need a couple of related Pl
 Luckily, someone already did the hard work for us, and collected them all under Task::Plack, and all you need is to install it on the machine. Use your CPAN shell, or if you have cpanm installed: 
 
  # cpanm Task::Plack
+ # cpanm XMLRPC::Transport::HTTP::Plack
+ # cpanm Starman
 
-Also, for XMLRPC (mt-xmlrpc.cgi) we need the XMLRPC::Transport::HTTP::Plack Perl module. Please install it too.
+The second line of the three above, installing XMLRPC::Transport::HTTP::Plack, as we need it for XMLRPC (mt-xmlrpc.cgi).
+The last line is for installing Starman, our preferred PSGI server. So if you plan to use it, this will do all the work of actually installing it.
 
 == Recommended PSGI Servers ==
 mt.psgi is developed on <a href="http://search.cpan.org/~miyagawa/Starman/">Starman</a> as it is easy to make changes and see their effect immediately, so Starman is our reference environment. 
