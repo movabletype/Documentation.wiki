@@ -28,7 +28,7 @@ While this is generally OK, there is one case, with Trackbacks, it can cause dea
 * If you can making a Trackback between two blogs that are hosted on the same installation
 * The TB making operation is trying to access the second blog's response
 * But the second blog can not response, because the server is busy with *making* the request
-Currently there is no workaround for this, and no resolution is planned. We advise that for systems where trackbacks are enabled, use a parallel or preforking server for production
+Currently there is no workaround for this, and no resolution is planned. We advise that for systems where trackbacks are enabled, use a parallel or preforking server for production (i.e. Starman or mod_psgi on Apache)
 
 = Server Settings =
 
