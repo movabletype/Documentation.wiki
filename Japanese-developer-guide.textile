@@ -36,7 +36,7 @@ h2(#tutorial-plugin). プラグイン開発ガイド
 h2(#editor-plugin). リッチテキストエディタ
 
 * [[Movable Type 5.2 のリッチテキストエディタを拡張する]] (5.2)
-
+* [[Movable Type 5.2 のリッチテキストエディタを config.yaml で拡張する]] (5.2)
 
 h2(#mt51). Movable Type 5.1x の新機能
 
