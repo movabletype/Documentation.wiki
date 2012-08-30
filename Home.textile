@@ -3,7 +3,7 @@ We are currently migrating the existing wiki from [[wiki.movabletype.org|Main-Pa
 
 h2. Releases
 
-* Movable Type 5.2 ... in the requirement phase
+* Movable Type 5.2 ... in the beta test phase
 * [[Movable Type 5.13, 5.07, 4.38 Security Updates|http://www.movabletype.org/2012/02/movable_type_513_507_and_438_security_updates.html]]
 * [[Movable Type 5.12, 5.06, and 4.37 Security Updates|http://www.movabletype.org/2011/06/movable_type_512_506_and_437_security_updates.html]]
 * [[Movable Type 5.11 and 5.051, 4.361|http://www.movabletype.org/2011/06/movable_type_511_and_5051_4361_security_updates.html]]
