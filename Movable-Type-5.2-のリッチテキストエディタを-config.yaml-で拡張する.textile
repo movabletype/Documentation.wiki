@@ -1,0 +1,174 @@
+Movable Type 5.2 で導入されたリッチテキストエディタの API には、エディタの機能を拡張するための方法が2通り用意されています。
+
+1つは「[[Movable Type 5.2 のリッチテキストエディタを拡張する|https://github.com/movabletype/Documentation/wiki/Movable-Type-5.2-%E3%81%AE%E3%83%AA%E3%83%83%E3%83%81%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E3%82%92%E6%8B%A1%E5%BC%B5%E3%81%99%E3%82%8B]]」で説明されている方法で、プラグインからMTMLを挿入して拡張することができます。こちらの方法は任意の JavaScript や CSS を追加することができるので、本格的にカスタマイズをすることができます。
+
+もう1つは config.yaml (正確にはレジストリ) を使う方法です。リッチテキストエディタが最初から持っている設定項目であればこちらの方法で簡単に、JavaScript や CSS を編集することなしに、設定を変更することができます。
+
+このドキュメントでは、後者の config.yaml を使って拡張する方法について説明をします。
+
+
+h2. 設定項目について
+
+config.yaml の書き方の説明に入る前に、前提となるリッチテキストエディタの設定項目について説明をします。
+
+5.2 でデフォルトのリッチテキストエディタとして採用されている TinyMCE には、エディタの振る舞いを変更するするための設定項目が用意されており、これを利用すると「出力されるHTML」や「編集ボタンの挙動」などを変更することができます。
+
+* [[TinyMCE - Configuration|http://www.tinymce.com/wiki.php/Configuration]]
+
+
+h2. config.yaml の書き方
+
+ここからは config.yaml の書き方の説明します。
+例として、改行を入力した際に挿入される要素を p 要素から div 要素に変更するプラグインを作成してみます。TinyMCE 側の設定項目としては forced_root_block という項目があり、ここで div を指定すると変更することができます。
+プラグインの名前を <code>ForceDIVForTinyMCE</code> とすると、config.yaml の設置場所は<code>plugins/ForceDIVForTinyMCE/config.yaml</code> になり、内容は以下の通りになります。
+
+<pre>id: ForceDIVForTinyMCE
+name: ForceDIVForTinyMCE
+version: 1.00
+
+editors:
+  tinymce:
+    config:
+      forced_root_block: div</pre>
+
+この中で今回の設定を行なっているのは最下部の4行になります。拡張する対象のエディタのeditorsで指定されたものと同じキー (ここでは<code>tinymce</code>) の下に、<code>config</code>というキーで設定値を指定することができます。
+
+プラグインを構成するファイルはこの config.yaml だけで、他には何も作成する必要はありません。以下、いくつかの設定例を見ていきます。
+
+
+h3. EnterBrForTinyMCE
+
+Enterキーを押下した際に p 要素ではなく br 要素が挿入されるようにする設定例です。
+
+<pre>id: EnterBrForTinyMCE
+name: EnterBrForTinyMCE
+version: 1.00
+
+editors:
+  tinymce:
+    config:
+      force_br_newlines: true
+      force_p_newlines: ~
+      forced_root_block: ''</pre>
+
+* [[TinyMCE - fooce_br_newlines|http://www.tinymce.com/wiki.php/Configuration:force_br_newlines]]
+
+
+h3. HTML5ForTinyMCE
+
+HTML5 のルールで編集するように強制する設定例です。
+
+<pre>id: HTML5ForTinyMCE
+name: HTML5ForTinyMCE
+version: 1.00
+
+editors:
+  tinymce:
+    config:
+      schema: html5
+      verify_html: true
+      valid_children: ''</pre>
+
+* [[TinyMCE - schema|http://www.tinymce.com/wiki.php/Configuration:schema]]
+* [[TinyMCE - verify_html|http://www.tinymce.com/wiki.php/Configuration:verify_html]]
+* [[TinyMCE - valid_children|http://www.tinymce.com/wiki.php/Configuration:valid_children]]
+
+
+h3. RelativeURLForTinyMCE
+
+画像やアンカーの URL をホストからの相対パスに書き換える設定例です。
+
+<pre>id: RelativeURLForTinyMCE
+name: RelativeURLForTinyMCE
+version: 1.00
+
+editors:
+  tinymce:
+    config:
+      relative_urls: ~
+      convert_urls: true
+      remove_script_host: true</pre>
+
+* [[TinyMCE - relative_urls|http://www.tinymce.com/wiki.php/Configuration:relative_urls]]
+* [[TinyMCE - convert_urls|http://www.tinymce.com/wiki.php/Configuration:convert_urls]]
+* [[TinyMCE - remove_script_host|http://www.tinymce.com/wiki.php/Configuration:remove_script_host]]
+
+
+h2. config.yaml に記載する際の注意点
+
+config.yaml では設定を簡潔に記載することができるのですが、いくつか注意の必要な点があります。
+
+
+h3. false を ~ に置き換える必要がある
+
+ある設定を無効にする場合に、ドキュメントの中のサンプルで false と書かれている場合がありますが、config.yaml に false と書いても無効とは解釈されないため false は ~ に置き換えて指定する必要があります。(厳密に完全に同じ意味になるわけではありませんが、TinyMCE の内部では同じ意味として解釈されます)
+
+
+h3. 追加でなく上書きである
+
+config.yaml で指定した値は追加ではなく、上書きになります。例えば、TinyMCE に含まれている wordcount というプラグインを有効にしようとして以下のように書いた場合には、MT 向けに用意されている他のプラグインが読み込まれなくなってしまいます。
+
+<pre>id: WordcountForTinyMCE
+name: WordcountForTinyMCE
+version: 1.00
+
+editors:
+  tinymce:
+    config:
+      plugins: wordcount</pre>
+
+正しくは、必要になるプラグインを全て含めて以下のように書く必要があります。
+
+<pre>id: WordcountForTinyMCE
+name: WordcountForTinyMCE
+version: 1.00
+
+editors:
+  tinymce:
+    config:
+      plugins: lists,style,mt_inlinepopups,media,paste,mt_fullscreen,xhtmlxtras,mt,wordcount</pre>
+
+ただ <code>plugins</code> についてはこのような書き方をしたとしても、インストールされている他のプラグインでも同様に <code>plugins</code> を上書きしている場合にお互いに上書きしあう形になってしまい、結果として一方の設定しか有効にならないという問題が発生します。そういった問題があるため、追記をするタイプのカスタマイズは config.yaml ではなく「[[Movable Type 5.2 のリッチテキストエディタを拡張する|https://github.com/movabletype/Documentation/wiki/Movable-Type-5.2-%E3%81%AE%E3%83%AA%E3%83%83%E3%83%81%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E3%82%92%E6%8B%A1%E5%BC%B5%E3%81%99%E3%82%8B]]」で説明されている方法で行うことを推奨しています。
+
+
+h3. JavaScript の式は利用できない
+
+config.yaml による拡張は TinyMCE 以外のエディタに対しても利用することができ、この注意点は主に TinyMCE 以外のエディタを拡張する場合に問題になります。TinyMCE のマニュアルを参照しながらカスタマイズを行う場合には問題にならないので、必要の無い方はこの節は飛ばしても大丈夫です。
+例えば CKEditor には [[enterMode|http://docs.cksource.com/ckeditor_api/symbols/CKEDITOR.config.html#.enterMode]] という項目があり、この項目はドキュメントの中サンプルで <code>CKEDITOR.ENTER_BR</code> といった値を指定するように書かれているのですが、ここで <code>CKEDITOR.ENTER_BR</code> は JavaScript の式であるため config.yaml の中でそのまま指定することはできません。ここでは <code>CKEDITOR.ENTER_BR</code> の値である 2 を指定する必要があります。
+
+
+h2. TinyMCE 以外のエディタを config.yaml で拡張する
+
+注意点の中でも少し触れましたが、新しい API では、TinyMCE以外のリッチテキストエディタに差し替える場合も、そのエディタの機能を config.yaml で拡張できることをサポートすることが推奨されています。 エディタを差し替える例として、公開されている [[CKEditor|https://github.com/movabletype/mt-plugin-ckeditor]] と [[CodeMirror|https://github.com/movabletype/mt-plugin-codemirror]] はこの拡張方法をサポートしているので、TinyMCE と同様に以下のような形で指定することができます。
+
+
+h3. EnterBrForCKEditor
+
+CKEditor のための、Enterキーを押下した際に p 要素ではなく br 要素が挿入されるようにする設定例です。
+
+<pre>id: EnterBrForCKEditor
+name: EnterBrForCKEditor
+version: 1.00
+
+editors:
+  ckeditor:
+    config:
+      enterMode: 2</pre>
+
+* [[enterMode|http://docs.cksource.com/ckeditor_api/symbols/CKEDITOR.config.html#.enterMode]]
+
+
+h3. NoLineWrappingForCodeMirror
+
+CodeMirror のための、編集領域で行を折り返す設定を無効にする設定例です。
+
+<pre>id: NoLineWrappingForCodeMirror
+name: NoLineWrappingForCodeMirror
+version: 1.00
+
+editors:
+  codemirror
+    config:
+      lineWrapping: ~</pre>
+
+* [[lineWrapping|http://codemirror.net/doc/manual.html#option_lineWrapping]]
