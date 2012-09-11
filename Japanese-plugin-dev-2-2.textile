@@ -102,7 +102,7 @@ JSON
 #=====
  </pre>
 
-h1. +ファンクションタグ プラグインの開発（Perl）+
+h1. +ブロックタグ プラグインの開発（Perl）+
 
 前章で作成したMyPlugin05を元にプラグインを作成します。
 
@@ -329,7 +329,7 @@ Topの部分に、アーカイブパスへのリンクが付きます。
 
 [[https://github.com/movabletype/Documentation/raw/master/assets/Japanese-plugin-dev/images/02-02-13.png]]
 
-h1. +ファンクションタグ プラグインの開発（PHP）+
+h1. +ブロックタグ プラグインの開発（PHP）+
 
 h2. block.mtcategorybreadcrumbs.php
 
