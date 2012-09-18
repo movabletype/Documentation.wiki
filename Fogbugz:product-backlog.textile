@@ -289,7 +289,7 @@ h2. Mail
 * "79386":http://movabletype.fogbugz.com/default.asp?79386 Ability to use -f switch when using sendmail to send notification e-mails
 * "79391":http://movabletype.fogbugz.com/default.asp?79391 'Share' sender is the entry's writer?
 * "79661":http://movabletype.fogbugz.com/default.asp?79661 E-mail messaging to users
-* "79818":http://movabletype.fogbugz.com/default.asp?79818 Add SMTP authentication support to MT to facilitate use of gmail or google apps
+* (Implemented) "79818":http://movabletype.fogbugz.com/default.asp?79818 Add SMTP authentication support to MT to facilitate use of gmail or google apps
 * "80272":http://movabletype.fogbugz.com/default.asp?80272 More powefull validation check for email address
 * "82217":http://movabletype.fogbugz.com/default.asp?82217 Verification e-mail for anonymous commenters with e-mail required
 * "83410":http://movabletype.fogbugz.com/default.asp?83410 MT::Mail should use TheSchwartz
