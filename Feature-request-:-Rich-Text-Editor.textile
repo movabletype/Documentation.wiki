@@ -1,5 +1,4 @@
 
-
 Replace the existing Rich Text Editor to support latest browsers and to provide more features.
 
 h1. Problem Statement
@@ -27,14 +26,14 @@ h2. P1 Must have
 
 * New text formatting options
 ** Insert table
-** "102667":https://movabletype.fogbugz.com/default.asp?102667 : Color picker for Rich Text Editor
-** Insert heading elements (h1, h2, h3)
-** "100760:":https://movabletype.fogbugz.com/?100760 Enter inserts &lt;br /&gt; and &lt;p&gt; accordingly
+** (Implemented) "102667":https://movabletype.fogbugz.com/default.asp?102667 : Color picker for Rich Text Editor
+** (Implemented) Insert heading elements (h1, h2, h3)
+** (Implemented) "100760:":https://movabletype.fogbugz.com/?100760 Enter inserts &lt;br /&gt; and &lt;p&gt; accordingly
 ** "47519":http://movabletype.fogbugz.com/default.asp?47519 Copy and paste embed objects such as pasting YouTube video in the entry.
 
 
 * Assets
-** Change image alignment, size, class after inserting it. ( relates to "100260":https://movabletype.fogbugz.com/?100260 )
+** (Implemented) Change image alignment, size, class after inserting it. ( relates to "100260":https://movabletype.fogbugz.com/?100260 )
 ** Image and any inserted URL should retain relative path (/assets/example.jpg) even after switching HTML editing mode ( relates to "100260":https://movabletype.fogbugz.com/default.asp?100260 )
 
 
@@ -45,18 +44,18 @@ h2. P1 Must have
 
 
 * Plugin
-** "80716":http://movabletype.fogbugz.com/default.asp?80716 Make switching to third-party editor in compose more usable
+** (Implemented) "80716":http://movabletype.fogbugz.com/default.asp?80716 Make switching to third-party editor in compose more usable
 ** "101121":http://movabletype.fogbugz.com/default.asp?101121 Re-factor DefaultEntryPrefs for extensibility
-** "102237":http://movabletype.fogbugz.com/default.asp?102237 Add custom buttons in the Editor
+** (Implemented) "102237":http://movabletype.fogbugz.com/default.asp?102237 Add custom buttons in the Editor
 
 
 * "80298":http://movabletype.fogbugz.com/default.asp?80298 Have textarea custom fields surface text formatting buttons
-* "93444":http://movabletype.fogbugz.com/default.asp?93444 Replace WYMEditor editor plugin
+* (Implemented) "93444":http://movabletype.fogbugz.com/default.asp?93444 Replace WYMEditor editor plugin
 
 h2. P2 Important
 
-* "102400":https://movabletype.fogbugz.com/?102400 Re-sizing body field and full screen editing.
-* "104066":http://movabletype.fogbugz.com/default.asp?104066 Switching between a simple textarea and Rich text editor
+* (Implemented) "102400":https://movabletype.fogbugz.com/?102400 Re-sizing body field and full screen editing.
+* (Implemented) "104066":http://movabletype.fogbugz.com/default.asp?104066 Switching between a simple textarea and Rich text editor
 * Preview with the current blog CSS style when editing in the rich text mode
 
 
@@ -93,4 +92,3 @@ h2. Not in 5.2
 
 * "107351":https://movabletype.fogbugz.com/default.asp?107351 Notify users when the other users are editing a same entry/page/template - FogBugz
 * "47379":http://movabletype.fogbugz.com/default.asp?47379 Enh/plugin idea: Fogbugz-like keyboard command generated text scraps
-
