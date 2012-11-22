@@ -64,5 +64,5 @@ h3(#theme). テーマ
 
 h2(#deployment). 環境構築
 
-* [[mt.psgiの起動|Ja-dev-bootstrap-mt-psgi]]
+* [[mt.psgiの起動|PSGI-Plack環境でMovable-Typeを動かす]]
 * "FastCGIのインストールと設定":http://www.movabletype.jp/documentation/developer/server/fastcgi.html
