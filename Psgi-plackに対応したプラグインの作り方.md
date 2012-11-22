@@ -1,6 +1,6 @@
 # PSGI/Plackに対応したプラグインの作り方
 <p>Movable Type 5.2 以降のバージョンでは、PSGI/Plackへの正式対応が行われました。本文書では、プラグインや独自アプリケーション（MT::Appベース）をPSGI/Plackに対応させる方法について解説します。</p>
-<p>PSGI/Plack環境上でMovable Type を稼働させる方法については、[[こちら|Ja-dev-bootstrap-mt-psgi]]を参照してください。</p>
+<p>PSGI/Plack環境上でMovable Type を稼働させる方法については、[[こちら|PSGI-Plack環境でMovable-Typeを動かす]]を参照してください。</p>
 
 ## プラグインをPSGI/Plackに対応させる
 
