@@ -33,7 +33,11 @@ h2(#tutorial-plugin). プラグイン開発ガイド
 
 自作プラグインが完成しましたら[[MTQのプラグイン・ディレクトリ|http://communities.movabletype.jp/plugins/]]に登録してみて下さい。
 
-h2(#editor-plugin). リッチテキストエディタ
+h2(#mt51). Movable Type 5.2x の新機能
+
+* [[PSGI/Plackに対応したプラグインの作り方]] (5.2)
+
+h3(#editor-plugin). リッチテキストエディタ
 
 * [[Movable Type 5.2 のリッチテキストエディタを拡張する]] (5.2)
 * [[Movable Type 5.2 のリッチテキストエディタを config.yaml で拡張する]] (5.2)
