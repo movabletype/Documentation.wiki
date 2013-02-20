@@ -36,6 +36,7 @@ h2(#tutorial-plugin). プラグイン開発ガイド
 h2(#mt51). Movable Type 5.2x の新機能
 
 * [[PSGI/Plackに対応したプラグインの作り方]] (5.2)
+* [[Plack::Middleware を Movable Type に適用する]] (5.2.4)
 
 h3(#editor-plugin). リッチテキストエディタ
 
