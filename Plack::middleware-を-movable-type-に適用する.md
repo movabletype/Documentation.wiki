@@ -48,7 +48,7 @@ apply_to の指定が無い場合や、**all**を指定した場合には、全�
 	              sub {
 	                  my $val;
 
-	                  # do something
+	                  # do some thing
 
 	                  return $val;
 	              }

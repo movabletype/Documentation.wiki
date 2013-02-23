@@ -25,6 +25,10 @@ Plug-ins are small pieces of code that adds functionality to your own Movable Ty
 # [[Cooperation with external Web API|English-plugin-dev-5-3]]
 # [[Permissions and Roles|English-plugin-dev-5-4]]
 
+h2(#MT52-new-feature). New Feature on Movable Type 5.2
+
+* [[Running Plack::Middleware in Movable Type ]] (5.2.4)
+
 h2(#editor-plugin). Rich Text Editor
 
 * [[The expansion of Movable Type’s Rich Text Editor]] (5.2)
