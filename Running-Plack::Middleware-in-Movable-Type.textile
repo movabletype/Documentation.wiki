@@ -8,7 +8,8 @@ In order to plug-in Plack::Middleware, you will need to enter certain Plack::Mid
 h3. name (required)
 
 The Plack::Middleware package name is specified in an array. The package name is written after Plack::Middleware::
-Example: Auth::Basic
+Example:
+<pre><code> Auth::Basic</code></pre>
 
 h3. options (optional)
 
