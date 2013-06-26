@@ -3,6 +3,7 @@ We are currently migrating the existing wiki from [[wiki.movabletype.org|Main-Pa
 
 h2. Releases
 
+* [[Movable Type 5.2.7|http://www.movabletype.org/2013/06/release_of_movable_type_527.html]]
 * [[Movable Type 5.2.6, 5.15|http://www.movabletype.org/2013/06/release_of_movable_type_526.html]]
 * [[Movable Type 5.2.3|http://www.movabletype.org/2013/01/movable_type_523.html]]
 * [[Movable Type 5.2.2|http://www.movabletype.org/2012/12/movable_type_522_has_been_released.html]]
