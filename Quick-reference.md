@@ -20,7 +20,7 @@ Method |Endpoint | Description
 
 Method |Endpoint | Description
 -------|----------|------------
-[listByUser](data-api-blogs_listbyuser)|GET https://your-host/your-mt-api.cgi/v1/users/{user_id}/sites|Retrieve a list of blogs by user.
+[listByUser](data-api-blogs-listbyuser)|GET https://your-host/your-mt-api.cgi/v1/users/{user_id}/sites|Retrieve a list of blogs by user.
 [get](data-api-blogs-get)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}|Retrieve a single blog by its ID.
 
 ## Categories
