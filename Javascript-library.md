@@ -11,7 +11,7 @@ Currently, we provide JavaScript library only. We hope to provide other language
 ## Install
 You can install the Movable Type Data API via npm.
 
-    [sudo] npm install git://github.com/movabletype/mt-data-api-js.git
+    [sudo] npm install git://github.com/movabletype/mt-data-api-sdk-js.git
 
 or
 
