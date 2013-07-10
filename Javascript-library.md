@@ -30,7 +30,7 @@ Movable Type Data API SDK for JavaScript already bundled with Movable Type 6. Yo
 ## Reference
 SDK reference see below.
 
-[Movable Type Data API SKD Reference](https://github.com/movabletype/mt-data-api-sdk-js/wiki/DataAPI-SDK-english-MT.DataAPI)
+[Movable Type Data API SDK Reference](https://github.com/movabletype/mt-data-api-sdk-js/wiki/DataAPI-SDK-english-MT.DataAPI)
 
 
 ## License
