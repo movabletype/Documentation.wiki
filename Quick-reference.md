@@ -39,8 +39,7 @@ Method |Endpoint | Description
 [list](data-api-comments-list)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments|Retrieve a list of comments.
 [insert](data-api-comments-insert)|POST https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries/{entry_id}/comments|Create a new comment on an entry.
 [get](data-api-comments-get)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments/{comment_id}|Retrieve a single comment by its ID.
-[delete](data-api-comments-delete)|DELETE https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments/{comment_id}
-|Delete a comment.
+[delete](data-api-comments-delete)|DELETE https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments/{comment_id}|Delete a comment.
 
 ## Entries
 
