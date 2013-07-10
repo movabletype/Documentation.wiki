@@ -3,7 +3,7 @@ The Movable Type Data API is using HTTP protocol and JSON data format. That is s
 
 However, it is too difficult to develop great application. Instead of manually, you can use the Movable Type Data API SDK library. The Movable Type Data API SDK library provides better integration with programming languages,  support for making calls that require user authorization.
 
-**NOTE: **
+**NOTE:**
 Currently, we provide JavaScript library only. We hope to provide other language library later.
 
 
