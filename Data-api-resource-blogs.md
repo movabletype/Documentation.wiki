@@ -64,7 +64,6 @@
 <td> </td>
 <td> Y </td>
 <td> The URL for archive of this site.</td>
-<td></td>
 </tr>
 <tr>
 <td> customFields </td>
