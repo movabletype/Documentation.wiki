@@ -55,12 +55,12 @@ Not available.
 </thead>
 <tbody>
 <tr>
-<td> access_token </td>
+<td> accessToken </td>
 <td> string </td>
 <td> Access token </td>
 </tr>
 <tr>
-<td> expires_in </td>
+<td> expiresIn </td>
 <td> unsigned integer </td>
 <td> This access token will be invalidated automatically after the number of seconds specified here. </td>
 </tr>
