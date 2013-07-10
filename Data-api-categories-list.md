@@ -40,7 +40,7 @@ This method accepts GET only.
 </thead>
 <tbody>
 <tr>
-<td> sort_by </td>
+<td> sortBy </td>
 <td> string </td>
 <td> This is an optional parameter.
 <dl>
@@ -52,7 +52,7 @@ This method accepts GET only.
 </td>
 </tr>
 <tr>
-<td> sort_order </td>
+<td> sortOrder </td>
 <td> string </td>
 <td> This is an optional parameter.
 <dl>
