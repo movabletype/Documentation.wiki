@@ -114,7 +114,3 @@ The status text of this rebuild. <dl><dt>Rebuilding</dt><dd>Not yet completed.<b
     Content-Type: application/json
     Content-length: ...
     X-MT-Next-Phase-URL:/publish/entries?blogId=0&ids=64%2C57%2C8%2C42%2C56%2C46%2C45%2C65%2C44%2C55&startTime=2013-05-20T05%3A21%3A53%2B09%3A00
-
-## TODO
-* Link to more information about fields.
-* Example
