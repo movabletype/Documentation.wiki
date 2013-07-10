@@ -2,9 +2,9 @@
 
 * [[Configuration Parameters - Graph]]
 
-** [[Morris based charts]]
+  * [[Morris based charts]]
 
-** [[Easel based charts]]
+  * [[Easel based charts]]
 
-** [[CSS based charts]]
+  * [[CSS based charts]]
 
