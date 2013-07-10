@@ -26,9 +26,9 @@ Plug-ins are small pieces of code that adds functionality to your own Movable Ty
 # [[Permissions and Roles|English-plugin-dev-5-4]]
 
 h2($mt60-new-feature). New Features on Movable Type 6.0
+
 * [[ Movable Type Data API ]] (6.0)
 * [[ Movable Type Chart API ]] (6.0)
-
 
 h2(#mt52-new-feature). New Features on Movable Type 5.2
 
