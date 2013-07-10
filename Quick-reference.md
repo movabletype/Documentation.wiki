@@ -34,7 +34,7 @@ Method |Endpoint | Description
 Method |Endpoint | Description
 -------|----------|------------
 [update](data-api-comments-update)|PUT https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments/{comment_id}|Update a comment.
-[reply](data-api-comments-reply)|POST https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments/{comment_id}|Reply to specified comment.
+[reply](data-api-comments-reply)|POST https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments/{comment_id}/replies|Reply to specified comment.
 [listByEntries](data-api-comments-listbyentries)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries/{entry_id}/comments|Retrieve a list of categories for an entry.
 [list](data-api-comments-list)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/comments|Retrieve a list of comments.
 [insert](data-api-comments-insert)|POST https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries/{entry_id}/comments|Create a new comment on an entry.
