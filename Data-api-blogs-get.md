@@ -44,7 +44,7 @@ This method accepts GET only.
 <tr>
 <td> fields </td>
 <td> string </td>
-<td> This is an optional parameter. The field list to retrieve as part of the <a href="data-api-resource-blogs">Blogs</a> resource. That list should be separated by comma. If this parameter is not specified, All fields will be returned. See <a href="detail-for-fields.html">here</a> for more information how to specify. </td>
+<td> This is an optional parameter. The field list to retrieve as part of the <a href="data-api-resource-blogs">Blogs</a> resource. That list should be separated by comma. If this parameter is not specified, All fields will be returned.</td>
 </tr>
 </tbody>
 </table>
