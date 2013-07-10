@@ -87,7 +87,7 @@ This method accepts GET only.
 </tr>
 <td> fields </td>
 <td> string </td>
-<td> This is an optional parameter. the field list to retrieve as part of the [Blogs](data-api-resource-blogs) resource. That list should be separated by comma. If this parameter is not specified, All fields will be returned.</td>
+<td> This is an optional parameter. the field list to retrieve as part of the <a href="data-api-resource-blogs">Blogs</a> resource. That list should be separated by comma. If this parameter is not specified, All fields will be returned.</td>
 </tr>
 </tbody>
 </table>
@@ -113,7 +113,7 @@ Do not supply a request body.
 <tr>
 <td> items </td>
 <td> ARRAY </td>
-<td> An array of [Blogs](data-api-resource-blogs) resource. The list will sorted descending by blog name. </td>
+<td> An array of <a href="data-api-resource-blogs">Blogs</a> resource. The list will sorted descending by blog name. </td>
 </tr>
 </tbody>
 </table>
