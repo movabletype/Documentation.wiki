@@ -1,5 +1,3 @@
-# Typical configurations
-
 ## css.hosizontalBar
 Currently, css.hosizontalBar cannot handle multiple yLength.
 
