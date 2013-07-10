@@ -22,7 +22,7 @@ Or, you can clone repository of the Movable Type Data API.
     git clone git@github.com:movabletype/mt-data-api-sdk-js.git
 
 **NOTE:**
-Movable Type Data API SDK for JavaScript has been bundles with Movable Type 6. You do not need to install the SDK.
+Movable Type Data API SDK for JavaScript already bundled with Movable Type 6. You do not need to install the SDK.
 
     /mt-static/data-api/v1/js/mt-data-api.min.js
 
