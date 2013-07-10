@@ -1,3 +1,4 @@
+# Assets: upload
 Upload a file.
 
 Authorization is required.
