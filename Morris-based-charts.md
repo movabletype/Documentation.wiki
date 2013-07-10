@@ -27,7 +27,7 @@ The color of the bar of chart. By default, chartColors will be use.
 #### colors
 The color of the donut. By default, chartColors will be use.
 
-** NOTE: **
+**NOTE:**
 
 * In the standard browser of Android 2.3, Morris is not available
 * In the IE8, the Chart API will be use VML instead of SVG because IE8 does not support SVG. Also, "smooth" option is always set to *true*.
