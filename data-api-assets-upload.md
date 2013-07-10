@@ -68,7 +68,7 @@ Not available.
 </table>
 
 ## Response
-If successful, this method will return an [Assets](data_api_resource_assets) resource as the response body.
+If successful, this method will return an [Assets](data-api-resource-assets) resource as the response body.
 
 ### Status Code
 <table>
