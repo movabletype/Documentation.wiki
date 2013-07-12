@@ -1,5 +1,5 @@
-* [Getting Started](chart_api_getting_started)
+* [Getting Started](chart-api-getting-started)
 
-* [Quick Start](chart_api_quick_start)
+* [Quick Start](chart-api-quick-start)
 
-* [Reference](chart_api_reference)
+* [Reference](chart-api-reference)
