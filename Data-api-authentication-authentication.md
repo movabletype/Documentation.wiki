@@ -41,6 +41,11 @@ Not available.
 <td> The password of the user. </td>
 </tr>
 <tr>
+<td> remember </td>
+<td> boolean </td>
+<td> If true, a new session will be created as a persistent session. </td>
+</tr>
+<tr>
 <td> clientId </td>
 <td> string </td>
 <td> This is not required if you specify session id via "X-MT-Authorization" request header. You can create new access token if you have a session id related to this clientId, although you do not have an access token. </td>
@@ -77,6 +82,11 @@ Not available.
 <td> expiresIn </td>
 <td> unsigned integer </td>
 <td> This access token will be invalidated automatically after the number of seconds specified here. </td>
+</tr>
+<tr>
+<td> remember </td>
+<td> boolean </td>
+<td> If true, a new session has been created as a persistent session. </td>
 </tr>
 </tbody>
 </table>
