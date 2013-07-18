@@ -43,7 +43,7 @@ Not available.
 <tr>
 <td> remember </td>
 <td> boolean </td>
-<td> If true, a new session will be created as a persistent session. </td>
+<td> If true (generally, "1" is specified.), a new session will be created as a persistent session. </td>
 </tr>
 <tr>
 <td> clientId </td>
