@@ -104,6 +104,10 @@ Not available.
 <td> 200 </td>
 <td> no error </td>
 </tr>
+<tr>
+<td> 401 </td>
+<td> Invalid login </td>
+</tr>
 </tbody>
 </table>
 
