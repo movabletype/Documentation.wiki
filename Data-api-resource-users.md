@@ -43,7 +43,7 @@
 <td> value </td>
 <td> string </td>
 <td> mt_author.author_email </td>
-<td> </td>
+<td> Y </td>
 <td> </td>
 <td> The email address for this user.</td>
 </tr>
