@@ -90,7 +90,7 @@ Do not supply a request body.
 <tr>
 <td> items </td>
 <td> ARRAY </td>
-<td> An array of <a href="data-api-resource-statisticspath">Items for date</a> resource. </td>
+<td> An array of <a href="data-api-resource-statisticsdate">Items for date</a> resource. </td>
 </tr>
 <tr>
 <td> totals </td>
