@@ -65,6 +65,7 @@ Method |Endpoint | Description
 [visitsForDate](data-api-statistics-visitsfordate)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/stats/date/visits|Retrieve visits count for each date from provider (e.g. Google Analytics).
 [pageviewsForPath](data-api-statistics-pageviewsforpath)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/stats/path/pageviews|Retrieve pageviews count for each path from provider (e.g. Google Analytics).
 [pageviewsForDate](data-api-statistics-pageviewsfordate)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/stats/date/pageviews|Retrieve pageviews count for each date from provider (e.g. Google Analytics).
+[getProvider](data-api-statistics-getprovider)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/stats/provider|Retrieve a current effective provider.
 
 ## Trackbacks
 
