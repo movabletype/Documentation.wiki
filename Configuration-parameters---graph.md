@@ -102,3 +102,27 @@ The width of the chart. If not specified, Chart API will use width of container.
 
 ### height
 The height of the chart. If not specified, Chart API will use height of container. If height of container is zero, will use default height: 300px.
+
+### donutsFormatter
+It's only for morris.donuts chart.
+
+donutsFormatter is wrapper of formatter option of [Morris Donuts Chart](http://www.oesmith.co.uk/morris.js/donuts.html). You can customize the label showed in the center of the donuts to pass the function object like the following.
+
+```
+  donutsFormatter: function(str, percent){
+    return str + 'MB' + percent;
+  }; 
+```
+
+First argument is the normalized string like '199,789,000', Second one is the percents of total with '%' unit, like '100%'. We also passes the original argument y (morris throws) as the third argument optionally.
+
+If not specified, label shows like the following example.
+
+```
+  10,000,00 (100%)
+```
+
+### noCommaOnYLabel
+It's only for morris.donuts chart.
+
+If you want to remove comma in the number string, set noCommaOnYLabel true.
