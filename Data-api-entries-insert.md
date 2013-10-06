@@ -47,8 +47,8 @@ Not available.
 <tbody>
 <tr>
 <td> entry   </td>
-<td> <a href="data-appi-resource-entries">Entries</a> (JSON) </td>
-<td> An <a href="data-appi-resource-entries">Entries</a> resource for new entry. </td>
+<td> <a href="https://github.com/movabletype/Documentation/wiki/data-api-resource-entries">Entries</a> (JSON) </td>
+<td> An <a href="https://github.com/movabletype/Documentation/wiki/data-api-resource-entries">Entries</a> resource for new entry. </td>
 </tr>
 </tbody>
 </table>
