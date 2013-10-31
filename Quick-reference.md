@@ -47,7 +47,7 @@ Method |Endpoint | Description
 -------|----------|------------
 [update](data-api-entries-update)|PUT https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries/{entry_id}|Update an entry.
 [list](data-api-entries-list)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries|Retrieve a list of entries.
-[insert](data-api-entries-insert)|POST https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entrie|Create a new entry.
+[insert](data-api-entries-insert)|POST https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries|Create a new entry.
 [get](data-api-entries-get)|GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries/{entry_id}|Retrieve a single entry by its ID.
 [delete](data-api-entries-delete)|DELETE https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/entries/{entry_id}|Delete an entry.
 
