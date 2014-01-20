@@ -77,7 +77,7 @@ If successful, this method will return an [Blogs](objects-blogs.html) resource a
 
 ## Example
 
-    GET /mt-api.cgi/sites/1/entries/1/?maxComments=10
+    GET /mt-api.cgi/sites/1
     Host: www.example.com
 
     HTTP/1.0 200 OK
