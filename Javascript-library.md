@@ -1,15 +1,20 @@
 # Movable Type Data API SDK library
-The Movable Type Data API is using HTTP protocol and JSON data format. That is simple, you can try to use with your favorite browser.
+The Movable Type Data API is a REST interface to the Movable Type Content Management System.  It can be accessed using the HTTP protocol and data is returned in the JSON data format. Because the Data API is web-based and very simple, you can try to use it with little more than your favorite web browser.
 
-However, it is too difficult to develop great application. Instead of manually, you can use the Movable Type Data API SDK library. The Movable Type Data API SDK library provides better integration with programming languages,  support for making calls that require user authorization.
+With a little JavaScript programming, you can make use of the Movable Type Data API SDK library. The Movable Type Data API SDK library provides better integration with programming languages and libraries.  The Data API SDK adds support for making API calls that require user authentication.
 
 **NOTE:**
-Currently, we provide JavaScript library only. We hope to provide other language library later.
+Currently, we only provide JavaScript interfaces to the Data API. We hope to provide support for other web development languages later.
 
 
 
-## Install
-You can install the Movable Type Data API via npm.
+## Installation
+**NOTE:**
+Movable Type Data API SDK for JavaScript already bundled with Movable Type 6. You do not need to install the SDK.
+
+    /mt-static/data-api/v1/js/mt-data-api.min.js
+
+For other uses, you can install the Movable Type Data API via npm.
 
     [sudo] npm install git://github.com/movabletype/mt-data-api-sdk-js.git
 
@@ -20,11 +25,6 @@ or
 Or, you can clone repository of the Movable Type Data API.
 
     git clone git@github.com:movabletype/mt-data-api-sdk-js.git
-
-**NOTE:**
-Movable Type Data API SDK for JavaScript already bundled with Movable Type 6. You do not need to install the SDK.
-
-    /mt-static/data-api/v1/js/mt-data-api.min.js
 
 
 ## Reference
