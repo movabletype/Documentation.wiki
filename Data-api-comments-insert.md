@@ -51,14 +51,14 @@ Not available.
 <tbody>
 <tr>
 <td> comment </td>
-<td> <a href="data-api-resource-comment">Comments</a> (JSON) </td>
-<td> A <a href="data-api-resource-comment">Comments</a> resource for new comment. </td>
+<td> [Comments](data-api-resource-comments) (JSON) </td>
+<td> A [Comments](data-api-resource-comments) resource for new comment. </td>
 </tr>
 </tbody>
 </table>
 
 ## Response
-If successful, this method will return an [Comments](data-api-resource-comment) resource as the response body.
+If successful, this method will return an [Comments](data-api-resource-comments) resource as the response body.
 
 ### Status Code
 <table>
