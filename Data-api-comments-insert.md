@@ -51,8 +51,8 @@ Not available.
 <tbody>
 <tr>
 <td> comment </td>
-<td> [Comments](data-api-resource-comments) (JSON) </td>
-<td> A [Comments](data-api-resource-comments) resource for new comment. </td>
+<td> <a href="data-api-resource-comments">Comments</a> (JSON) </td>
+<td> A <a href="data-api-resource-comments">Comments</a> resource for new comment. </td>
 </tr>
 </tbody>
 </table>
