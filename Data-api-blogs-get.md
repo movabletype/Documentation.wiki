@@ -52,7 +52,7 @@ This method accepts GET only.
 Do not supply a request body.
 
 ## Response
-If successful, this method will return an [Blogs](objects-blogs.html) resource as the response body.
+If successful, this method will return an [Blogs](data-api-resource-blogs) resource as the response body.
 
 
 ### Status Code
