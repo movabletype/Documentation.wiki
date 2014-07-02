@@ -49,7 +49,7 @@ This method accepts GET only.
 <tr>
 <td> searchFields </td>
 <td> string </td>
-<td> This is an optional parameter. The comma separated field name list to search..</td>
+<td> This is an optional parameter. The comma separated field name list to search. Default is 'title,body,more,keywords,excerpt,basename'</td>
 </tr>
 <tr>
 <td> status </td>
