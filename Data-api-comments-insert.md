@@ -29,7 +29,7 @@ This method accepts POST only.
 <td> The blog ID. </td>
 </tr>
 <tr>
-<td> comment_id  </td>
+<td> entry_id  </td>
 <td> unsigned integer </td>
 <td> The entry ID.</td>
 </tr>
