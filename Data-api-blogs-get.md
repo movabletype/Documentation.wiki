@@ -8,7 +8,7 @@ Retrieve a single blog by its ID.
 ### HTTP Request
 This method accepts GET only.
 
-    GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}/
+    GET https://your-host/your-mt-api.cgi/v1/sites/{blog_id}
 
 ### Parameters
 
