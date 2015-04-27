@@ -54,7 +54,7 @@ editors:
       force_p_newlines: ~
       forced_root_block: ''</pre>
 
-* [[TinyMCE - fooce_br_newlines|http://www.tinymce.com/wiki.php/Configuration:force_br_newlines]]
+* [[TinyMCE - force_br_newlines|http://www.tinymce.com/wiki.php/Configuration:force_br_newlines]]
 
 
 h3. HTML5ForTinyMCE
