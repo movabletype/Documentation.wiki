@@ -114,7 +114,7 @@ The debug panel popping on the right is useful to inspecting SQL queries and cac
 h1. +Using the Perl Debugger+
 
 It is possible to use the Perl internal debugger to debug MT. There is a blog post about it, but in Japanese.
-Still, if you ignore the Japanese around the code, it is still useful. You should just know that @$DB::signal=1@ statement is telling the debugger to stop the program execution and move to stepping mode. (so put it in the right place)
+Still, if you ignore the Japanese around the code, it is still useful. You should just know that @$DB::single=1@ (not "signal") statement is telling the debugger to stop the program execution and move to stepping mode. (so put it in the right place)
 The rest is just configuring the TTY, (which is your command line box) Apache and MT to talk together.
 
 [[Movable Type のプラグインをperl debuggerでデバッグする（エムロジック放課後プロジェクト）|http://labs.m-logic.jp/2008/04/debugging_plugin_with_perl_debugger.html]]
