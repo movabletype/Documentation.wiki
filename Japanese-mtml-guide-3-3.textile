@@ -27,7 +27,7 @@ h3. foo[n] 形式での作成
 h3. カンマ区切りでの作成方法
 
 <pre>
-<mt:Var name="foo" value="ne", "ushi", "tora">
+<mt:Var name="foo" value="ne","ushi","tora">
 </pre>
 
 h3. push() をつかった入力
