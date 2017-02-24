@@ -29,7 +29,7 @@ The [http://www.movabletype.org/documentation/appendices/tags/subfolderrecurse.h
 <MTSubFolderIsLast></ul></MTSubFolderIsLast>
 </MTTopLevelFolders></pre>
 
-There's simply no such thing as <code><MTSubFolderIsFirst>, <MTSubFolderIsLast> and <MTFolderArchiveLink> (duh?) tags. 
+There's simply no such thing as <pre><MTSubFolderIsFirst>, <MTSubFolderIsLast> and <MTFolderArchiveLink></pre> (duh?) tags. 
 
 === Recipe 1: List all pages and folders in the system ===
 
