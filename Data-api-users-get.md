@@ -2,7 +2,7 @@
 
 Retrieve a single user by its ID.
 
-Authorization is required if you want to retrieve private elemethe.
+Authorization is required if you want to retrieve private properties.
 
 
 ## Request
