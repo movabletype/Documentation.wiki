@@ -37,7 +37,7 @@ h2(#mt8). Movable Type 8.x の新機能
 
 * [[Svelte 環境で変わったコンテンツフィールドの追加方法について|Svelte-環境で変わったコンテンツフィールドの追加方法について]] (8.4.0)
 
-h2(#mt51). Movable Type 5.2x の新機能
+h2(#mt52). Movable Type 5.2x の新機能
 
 * [[PSGI/Plackに対応したプラグインの作り方]] (5.2)
 * [[Plack::Middleware を Movable Type に適用する]] (5.2.4)
