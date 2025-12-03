@@ -15,7 +15,7 @@ https://github.com/movabletype/mt-sample-plugins-for-svelte/tree/main/mt-plugin-
 ## サンプルプラグインの各ファイルの説明
 サンプルプラグインの各ファイルについて、 Svelte 環境への対応に必要な変更点を順に説明します。
 
-### plugins/ContentFieldTypeEmalSvelte/config.yaml
+### plugins/ContentFieldTypeEmailSvelte/config.yaml
 プラグインを登録する config.yaml です。
 
 ``` yaml
@@ -64,7 +64,7 @@ Svelte 環境では、コンテンツタイプ編集画面でコンテンツフ�
 
 上記以外の設定に関しては Riot.js 環境から変更ありません。Riot.js環境とSvelte環境で共通の設定については、[こちらのブログ記事](https://www.movabletype.jp/blog/develop-new-content-field-type.html)で詳しく解説しています。
 
-### plugins/ContentFieldTypeEmalSvelte/tmpl/options_script.tmpl
+### plugins/ContentFieldTypeEmailSvelte/tmpl/options_script.tmpl
 こちらは新しく追加された options_script で指定するテンプレートです。
 
 ``` html
